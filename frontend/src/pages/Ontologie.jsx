@@ -10,16 +10,16 @@ const API_BASE = 'https://raep-kg-rhm-api.univ-fianarantsoa.mg';
 
 const DEFAULT_QUERY = `PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX geo:  <http://www.opengis.net/ont/geosparql#>
-PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 
 SELECT ?infrastructure ?type ?name ?wkt
 WHERE {
   ?infrastructure rdf:type ?type ;
                   geo:hasGeometry/geo:asWKT ?wkt .
-  OPTIONAL { ?infrastructure raep:label ?name . }
-  OPTIONAL { ?infrastructure raep:standpipeReference ?name . }
-  FILTER (?type != owl:NamedIndividual)
+  OPTIONAL { ?infrastructure rdfs:label ?name . }
+  OPTIONAL { ?infrastructure raep:referenceBorne ?name . }
+  FILTER (?type IN (raep:Reservoir, raep:StationTraitement, raep:Captage, raep:Conduite, raep:NoeudJonction))
 }`;
 
 const VALID_TABS = new Set(['classes', 'object_properties', 'data_properties', 'individuals', 'sparql', 'graph']);
@@ -78,6 +78,9 @@ function sparqlFeatureStyle(feature) {
   if (type.includes('CONDUIT') || type.includes('CONDUITE') || type.includes('PIPELINE')) {
     return { color: '#2563EB', weight: 3.5, opacity: 0.95 };
   }
+  if (type.includes('NOEUDJONCTION') || type.includes('JUNCTION')) {
+    return { color: '#DB2777', weight: 2.5, opacity: 0.95, fillColor: '#F472B6', fillOpacity: 0.85 };
+  }
   if (type.includes('COMMUNE') || type.includes('MUNICIPALITY') || type.includes('QUARTIER') || type.includes('NEIGHBORHOOD')) {
     return { color: '#D97706', weight: 2, dashArray: '4 4', fillColor: '#FDE68A', fillOpacity: 0.25 };
   }
@@ -90,7 +93,7 @@ function sparqlPointToLayer(feature, latlng) {
 
   let color = '#0284C7';
   let fillColor = '#38BDF8';
-  let radius = 6;
+  let radius = 5;
 
   if (type.includes('RESERVOIR') || type.includes('WATERRESERVOIR')) {
     color = '#0F766E';
@@ -100,10 +103,14 @@ function sparqlPointToLayer(feature, latlng) {
     color = '#7C3AED';
     fillColor = '#A78BFA';
     radius = 8;
-  } else if (type.includes('BORNE') || type.includes('DISTRIBUTION') || type.includes('STANDPIPE') || type.includes('TAP')) {
+  } else if (type.includes('NOEUDJONCTION') || type.includes('JUNCTION')) {
+    color = '#BE185D';
+    fillColor = '#F472B6';
+    radius = 4.5;
+  } else if (type.includes('BORNE') || type.includes('POINTDISTRIBUTION') || type.includes('DISTRIBUTION') || type.includes('STANDPIPE') || type.includes('TAP')) {
     color = '#EA580C';
     fillColor = '#FB923C';
-    radius = 6;
+    radius = 5.5;
   } else if (type.includes('CAPTAGE') || type.includes('INTAKE') || type.includes('WATERINTAKE')) {
     color = '#16A34A';
     fillColor = '#4ADE80';
@@ -409,46 +416,43 @@ function ConceptualGraph() {
   const svgRef = useRef(null);
   const [draggedNode, setDraggedNode] = useState(null);
   const [classes, setClasses] = useState([
-    { id: 'AdministrativeEntity', label: 'AdministrativeEntity', x: 50, y: 50, group: 'admin' },
-    { id: 'Municipality', label: 'Municipality', x: 50, y: 200, group: 'admin' },
-    { id: 'Neighborhood', label: 'Neighborhood', x: 50, y: 350, group: 'admin' },
-    { id: 'HydraulicInfrastructure', label: 'HydraulicInfrastructure', x: 450, y: 50, group: 'infra' },
-    { id: 'WaterIntake', label: 'WaterIntake', x: 250, y: 200, group: 'infra' },
-    { id: 'WaterTreatmentPlant', label: 'WaterTreatmentPlant', x: 430, y: 200, group: 'infra' },
-    { id: 'WaterReservoir', label: 'WaterReservoir', x: 610, y: 200, group: 'infra' },
-    { id: 'DistributionPoint', label: 'DistributionPoint', x: 790, y: 200, group: 'infra' },
-    { id: 'IntakeConduit', label: 'IntakeConduit', x: 250, y: 350, group: 'infra' },
-    { id: 'AdductionConduit', label: 'AdductionConduit', x: 430, y: 350, group: 'infra' },
-    { id: 'DistributionConduit', label: 'DistributionConduit', x: 650, y: 350, group: 'infra' },
-    { id: 'Observation', label: 'Observation', x: 1000, y: 50, group: 'observation' },
-    { id: 'DistributedWater', label: 'DistributedWater', x: 1000, y: 200, group: 'observation' },
-    { id: 'TreatedWater', label: 'TreatedWater', x: 1000, y: 350, group: 'observation' },
-    { id: 'RawWater', label: 'RawWater', x: 1000, y: 500, group: 'observation' },
+    { id: 'GeoFeature', label: 'geo:Feature', x: 460, y: 20, group: 'external' },
+    { id: 'AdministrativeArea', label: 'schema:AdministrativeArea', x: 60, y: 20, group: 'external' },
+    { id: 'WaterInfrastructure', label: 's4watr:WaterInfrastructure', x: 820, y: 20, group: 'external' },
+    { id: 'AdministrativeEntity', label: 'EntiteAdministrative', x: 60, y: 120, group: 'admin' },
+    { id: 'Region', label: 'Region (1)', x: 30, y: 240, group: 'admin' },
+    { id: 'Municipality', label: 'Commune (92)', x: 30, y: 360, group: 'admin' },
+    { id: 'Neighborhood', label: 'Quartier (787)', x: 30, y: 480, group: 'admin' },
+    { id: 'HydraulicInfrastructure', label: 'InfrastructureHydraulique', x: 560, y: 120, group: 'infra' },
+    { id: 'Conduit', label: 'Conduite (702) [s4watr:Pipe]', x: 330, y: 245, group: 'conduit' },
+    { id: 'NetworkNode', label: 'NoeudReseau [s4watr:WaterAsset]', x: 730, y: 245, group: 'infra' },
+    { id: 'WaterIntake', label: 'Captage (8) [s4watr:Intake]', x: 330, y: 390, group: 'node' },
+    { id: 'WaterTreatmentPlant', label: 'StationTraitement (3)', x: 540, y: 390, group: 'node' },
+    { id: 'WaterReservoir', label: 'Reservoir (6) [s4watr:Tank]', x: 750, y: 390, group: 'node' },
+    { id: 'DistributionPoint', label: 'PointDistribution (11,226)', x: 960, y: 390, group: 'node' },
+    { id: 'HydraulicNode', label: 'NoeudHydraulique (424)', x: 540, y: 510, group: 'node' },
+    { id: 'JunctionNode', label: 'NoeudJonction (178)', x: 770, y: 510, group: 'node' },
   ]);
   const edges = [
-    ['Neighborhood', 'Municipality', 'belongsToMunicipality', false, false],
-    ['HydraulicInfrastructure', 'Neighborhood', 'isLocatedIn', false, true],
-    ['WaterIntake', 'IntakeConduit', 'supplies', false, false],
-    ['IntakeConduit', 'WaterTreatmentPlant', 'connectedTo', false, false],
-    ['WaterTreatmentPlant', 'AdductionConduit', 'supplies', false, false],
-    ['AdductionConduit', 'WaterReservoir', 'connectedTo', false, false],
-    ['WaterReservoir', 'DistributionConduit', 'supplies', false, false],
-    ['DistributionConduit', 'DistributionPoint', 'connectedTo', false, false],
-    ['WaterIntake', 'RawWater', 'records', false, false],
-    ['WaterTreatmentPlant', 'TreatedWater', 'records', false, false],
-    ['DistributionPoint', 'DistributedWater', 'records', false, false],
+    ['AdministrativeEntity', 'AdministrativeArea', '', true, false],
+    ['AdministrativeEntity', 'GeoFeature', '', true, false],
+    ['HydraulicInfrastructure', 'WaterInfrastructure', '', true, false],
+    ['HydraulicInfrastructure', 'GeoFeature', '', true, false],
+    ['HydraulicInfrastructure', 'AdministrativeEntity', 'seSitueDans (geo:sfWithin)', false, true],
+    ['Municipality', 'Region', 'appartientARegion', false, false],
+    ['Neighborhood', 'Municipality', 'appartientACommune', false, false],
+    ['Region', 'AdministrativeEntity', '', true, false],
     ['Municipality', 'AdministrativeEntity', '', true, false],
     ['Neighborhood', 'AdministrativeEntity', '', true, false],
-    ['WaterIntake', 'HydraulicInfrastructure', '', true, false],
-    ['WaterTreatmentPlant', 'HydraulicInfrastructure', '', true, false],
-    ['WaterReservoir', 'HydraulicInfrastructure', '', true, false],
-    ['DistributionPoint', 'HydraulicInfrastructure', '', true, false],
-    ['IntakeConduit', 'HydraulicInfrastructure', '', true, false],
-    ['AdductionConduit', 'HydraulicInfrastructure', '', true, false],
-    ['DistributionConduit', 'HydraulicInfrastructure', '', true, false],
-    ['DistributedWater', 'Observation', '', true, false],
-    ['TreatedWater', 'Observation', '', true, false],
-    ['RawWater', 'Observation', '', true, false],
+    ['Conduit', 'HydraulicInfrastructure', '', true, false],
+    ['NetworkNode', 'HydraulicInfrastructure', '', true, false],
+    ['Conduit', 'NetworkNode', 'noeudAmont / noeudAval', false, false],
+    ['WaterIntake', 'NetworkNode', '', true, false],
+    ['WaterTreatmentPlant', 'NetworkNode', '', true, false],
+    ['WaterReservoir', 'NetworkNode', '', true, false],
+    ['DistributionPoint', 'NetworkNode', '', true, false],
+    ['HydraulicNode', 'NetworkNode', '', true, false],
+    ['JunctionNode', 'NetworkNode', '', true, false],
   ];
   const byId = new Map(classes.map((item) => [item.id, item]));
 
@@ -488,9 +492,11 @@ function ConceptualGraph() {
   };
 
   const getGroupStyle = (group) => {
-    if (group === 'admin') return { fill: '#FFE4C4', stroke: '#F5B041' };
-    if (group === 'infra') return { fill: '#FFF3CD', stroke: '#F4D03F' };
-    if (group === 'observation') return { fill: '#D6EAF8', stroke: '#85C1E9' };
+    if (group === 'external') return { fill: '#F1F5F9', stroke: '#64748B', strokeDasharray: '4,3' };
+    if (group === 'admin') return { fill: '#F3E8FF', stroke: '#9333EA' };
+    if (group === 'conduit') return { fill: '#DCFCE7', stroke: '#16A34A' };
+    if (group === 'node') return { fill: '#E0F2FE', stroke: '#0284C7' };
+    if (group === 'infra') return { fill: '#DBEAFE', stroke: '#2563EB' };
     return { fill: '#ffffff', stroke: '#000000' };
   };
 
@@ -523,10 +529,10 @@ function ConceptualGraph() {
           let markerEnd = isInheritance ? 'url(#inherit-arrow)' : 'url(#assoc-arrow)';
           let strokeDasharray = isDashed ? '5,5' : 'none';
           
-          const x1 = source.x + 85;
-          const y1 = source.y + 30;
-          const x2 = target.x + 85;
-          const y2 = target.y + 30;
+          const x1 = source.x + 97;
+          const y1 = source.y + 29;
+          const x2 = target.x + 97;
+          const y2 = target.y + 29;
           
           return (
             <g key={`${sourceId}-${targetId}-${label}`} className="concept-edge">
@@ -557,9 +563,11 @@ function ConceptualGraph() {
             onPointerDown={(event) => startDrag(event, item)}
             style={{ cursor: 'pointer' }}
           >
-            <rect width="170" height="60" rx="3" style={{ ...getGroupStyle(item.group), strokeWidth: 1.5 }} />
-            <text x="85" y="22" style={{ fontSize: '11px', textAnchor: 'middle', fill: '#334155' }}>«owl: Class»</text>
-            <text x="85" y="42" style={{ fontSize: '12px', fontWeight: 'bold', textAnchor: 'middle', fill: '#0f172a' }}>{item.label || item.id}</text>
+            <rect width="195" height="58" rx="4" style={{ ...getGroupStyle(item.group), strokeWidth: 1.5 }} />
+            <text x="97" y="21" style={{ fontSize: '10.5px', textAnchor: 'middle', fill: '#334155' }}>
+              {item.group === 'external' ? '«reused standard»' : '«owl:Class»'}
+            </text>
+            <text x="97" y="40" style={{ fontSize: '11.5px', fontWeight: 'bold', textAnchor: 'middle', fill: '#0f172a' }}>{item.label || item.id}</text>
           </g>
         ))}
       </svg>
@@ -601,7 +609,7 @@ export default function Ontologie({ isVisible = true }) {
       const nextEntities = await entitiesResponse.json();
       setSummary(nextSummary);
       setEntities(nextEntities);
-      setSelectedClass((current) => current || nextEntities.classes?.find((item) => item.id === 'raep:Municipality' || item.id === 'raep:Commune') || nextEntities.classes?.[0]);
+      setSelectedClass((current) => current || nextEntities.classes?.find((item) => item.id === 'raep:Conduite' || item.id === 'raep:Commune') || nextEntities.classes?.[0]);
       setSelectedObjectProperty((current) => current || nextEntities.object_properties?.[0]);
       setSelectedDataProperty((current) => current || nextEntities.data_properties?.[0]);
     } catch (error) {
@@ -688,7 +696,7 @@ export default function Ontologie({ isVisible = true }) {
       <div className="ontology-toolbar">
         <div>
           <h1 className="page-title">Ontology & Knowledge Graph</h1>
-          <p className="page-subtitle">Exploration of the OWL 2 ontology and RAEP-KG knowledge graph.</p>
+          <p className="page-subtitle">Decomposed drinking water network ontology (OWL 2, ETSI SAREF4WATR, OGC GeoSPARQL CRS84) — Haute Matsiatra, Madagascar.</p>
         </div>
         <button className="btn btn-primary" onClick={loadOntology} disabled={isLoading}>
           <RefreshCw size={16} className={isLoading ? 'animate-spin' : ''} />
@@ -783,6 +791,30 @@ export default function Ontologie({ isVisible = true }) {
                 <RefreshCw size={14} />
                 Reset Query
               </button>
+              {summary?.queries?.map((preset) => (
+                <button
+                  key={preset.id}
+                  className="btn btn-light"
+                  type="button"
+                  disabled={isRunningQuery}
+                  title={preset.description}
+                  onClick={async () => {
+                    setIsRunningQuery(true);
+                    setErrorMsg('');
+                    try {
+                      const res = await fetch(`${API_BASE}/api/ontology/query/${preset.id}`);
+                      if (!res.ok) throw new Error('Preset query failed.');
+                      setQueryResult(await res.json());
+                    } catch (err) {
+                      setErrorMsg(err.message);
+                    } finally {
+                      setIsRunningQuery(false);
+                    }
+                  }}
+                >
+                  {preset.title}
+                </button>
+              ))}
               {queryResult?.geojson?.features?.length > 0 ? (
                 <span className="sparql-geo-badge">
                   <MapPin size={14} /> {queryResult.geojson.features.length} spatial entities displayed on map

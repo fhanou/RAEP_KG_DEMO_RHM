@@ -1,114 +1,149 @@
 PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX geo: <http://www.opengis.net/ont/geosparql#>
-PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 
-################################################################################
-# 1. Spatial Infrastructures with GeoSPARQL WKT Geometries (Interactive Map)
-################################################################################
-
-SELECT ?infrastructure ?type ?name ?wkt
+# CQ1: Exact inventory of domain classes and instance counts in RAEP-KG
+SELECT ?classe (COUNT(DISTINCT ?individu) AS ?nombre)
 WHERE {
-  ?infrastructure rdf:type ?type ;
-                  geo:hasGeometry/geo:asWKT ?wkt .
-  OPTIONAL { ?infrastructure raep:label ?name . }
-  OPTIONAL { ?infrastructure raep:standpipeReference ?name . }
-  FILTER (?type != owl:NamedIndividual)
-}
-LIMIT 100
-
-################################################################################
-# 2. Count Individuals by Conceptual Entity Class
-################################################################################
-
-SELECT ?class (COUNT(?individual) AS ?count)
-WHERE {
-  ?individual rdf:type ?class .
-  VALUES ?class {
-    raep:Municipality
-    raep:Neighborhood
-    raep:WaterIntake
-    raep:WaterTreatmentPlant
-    raep:WaterReservoir
-    raep:DistributionPoint
-    raep:DistributionConduit
-    raep:RawWater
-    raep:TreatedWater
-    raep:DistributedWater
+  ?individu rdf:type ?classe .
+  VALUES ?classe {
+    raep:Region
+    raep:Commune
+    raep:Quartier
+    raep:Captage
+    raep:StationTraitement
+    raep:Reservoir
+    raep:PointDistribution
+    raep:NoeudHydraulique
+    raep:NoeudJonction
+    raep:Conduite
   }
 }
-GROUP BY ?class
-ORDER BY ?class
+GROUP BY ?classe
+ORDER BY DESC(?nombre)
 
-################################################################################
-# 3. List Water Reservoirs with Storage Volume and Administrative Location
-################################################################################
+PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
-SELECT ?reservoir ?reservoirName ?neighborhood ?neighborhoodName ?volume
+# CQ2: Multi-hop downstream reachability & length impacted per storage reservoir
+SELECT ?nomReservoir
+       (COUNT(DISTINCT ?conduite) AS ?nbConduitesAval)
+       (SUM(?longueur) AS ?longueurTotaleMetres)
 WHERE {
-  ?reservoir rdf:type raep:WaterReservoir ;
-             raep:label ?reservoirName ;
-             raep:isLocatedIn ?neighborhood .
-  OPTIONAL { ?reservoir raep:volumeM3 ?volume . }
-  OPTIONAL { ?neighborhood raep:label ?neighborhoodName . }
+  ?res a raep:Reservoir ;
+       rdfs:label ?nomReservoir .
+  ?res (^raep:noeudAmont/raep:noeudAval)* ?noeud .
+  ?conduite a raep:Conduite ;
+            raep:noeudAmont ?noeud ;
+            raep:longueur ?longueur .
 }
-ORDER BY ?reservoir
+GROUP BY ?nomReservoir
+ORDER BY DESC(?nbConduitesAval)
 
-################################################################################
-# 4. Water Intakes (Barrage & Pumping Stations) with Location & Structure Type
-################################################################################
+PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
-SELECT ?intake ?label ?structureType ?neighborhood
+# CQ3: Multi-hop downstream conduit reachability from each water treatment plant
+SELECT ?nomStation
+       (COUNT(DISTINCT ?conduite) AS ?nbConduitesAval)
+       (SUM(?longueur) AS ?longueurTotaleMetres)
 WHERE {
-  ?intake rdf:type raep:WaterIntake ;
-          raep:label ?label ;
-          raep:structureType ?structureType ;
-          raep:isLocatedIn ?neighborhood .
+  ?station a raep:StationTraitement ;
+           rdfs:label ?nomStation .
+  ?station (^raep:noeudAmont/raep:noeudAval)* ?noeud .
+  ?conduite a raep:Conduite ;
+            raep:noeudAmont ?noeud ;
+            raep:longueur ?longueur .
 }
-ORDER BY ?intake
+GROUP BY ?nomStation
+ORDER BY DESC(?nbConduitesAval)
 
-################################################################################
-# 5. List Distribution Standpipes with Monitored Distributed Water Quantities
-################################################################################
+PREFIX raep:    <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
 
-SELECT ?observation ?date ?quantity ?point ?tapRef ?neighborhood
+# CQ4: High-degree topological hubs (degree >= 3) across decomposed vertices
+SELECT ?idNoeud ?typeSommet ?estJonctionCreee ?degreTotal ?degreEntrant ?degreSortant ?elevation
 WHERE {
-  ?observation rdf:type raep:DistributedWater ;
-               raep:observationDate ?date ;
-               raep:quantity ?quantity ;
-               raep:isRecordedBy ?point .
-  OPTIONAL { ?point raep:standpipeReference ?tapRef . }
-  OPTIONAL { ?point raep:isLocatedIn ?neighborhood . }
+  ?noeud dcterms:identifier ?idNoeud ;
+         raep:typeNoeud ?typeSommet ;
+         raep:estJonctionCreee ?estJonctionCreee ;
+         raep:degreConnectivite ?degreTotal ;
+         raep:degreEntrant ?degreEntrant ;
+         raep:degreSortant ?degreSortant .
+  OPTIONAL { ?noeud raep:elevation ?elevation . }
+  FILTER(?degreTotal >= 3)
 }
-ORDER BY ?date ?point
+ORDER BY DESC(?degreTotal) ?idNoeud
 LIMIT 50
 
-################################################################################
-# 6. Hydraulic Network Topology (Conduit and Infrastructure Connections)
-################################################################################
+PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
 
-SELECT ?sourceInfrastructure ?targetInfrastructure
+# CQ5: Conduit orientation rule breakdown, cumulative length, and average elevation drop
+SELECT ?regleOrientation
+       (COUNT(DISTINCT ?c) AS ?nbConduites)
+       (SUM(?longueur) AS ?longueurTotaleM)
+       (AVG(?pente) AS ?deniveleMoyenM)
 WHERE {
-  ?sourceInfrastructure raep:connectedTo ?targetInfrastructure .
+  ?c a raep:Conduite ;
+     raep:sensOrientation ?regleOrientation ;
+     raep:longueur ?longueur ;
+     raep:pente ?pente .
 }
-LIMIT 100
+GROUP BY ?regleOrientation
+ORDER BY DESC(?nbConduites)
 
-################################################################################
-# 7. Hydraulic Water Supply Flow (supplies relation)
-################################################################################
+PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
-SELECT ?supplier ?consumer
+# CQ6: Territorial distribution points and served population aggregated by municipality
+SELECT ?nomCommune
+       (COUNT(DISTINCT ?pt) AS ?nbPointsDistribution)
+       (SUM(COALESCE(?pop, 0)) AS ?populationDesservie)
 WHERE {
-  ?supplier raep:supplies ?consumer .
+  ?pt a raep:PointDistribution ;
+      raep:seSitueDans ?quartier .
+  ?quartier raep:appartientACommune ?commune .
+  ?commune rdfs:label ?nomCommune .
+  OPTIONAL { ?pt raep:population ?pop . }
 }
-LIMIT 100
+GROUP BY ?nomCommune
+ORDER BY DESC(?nbPointsDistribution)
+LIMIT 30
 
-################################################################################
-# 8. Administrative Hierarchy (Neighborhoods belonging to Municipalities)
-################################################################################
+PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX geo:  <http://www.opengis.net/ont/geosparql#>
 
-SELECT ?neighborhood ?municipality
+# CQ7: Extract OGC CRS84 WKT geometries for core infrastructure and junctions
+SELECT ?ouvrage ?typeOuvrage ?nom ?wkt
 WHERE {
-  ?neighborhood raep:belongsToMunicipality ?municipality .
+  ?ouvrage rdf:type ?type ;
+           rdfs:label ?nom ;
+           geo:hasGeometry/geo:asWKT ?wkt .
+  FILTER (?type IN (raep:Reservoir, raep:StationTraitement, raep:Conduite, raep:NoeudJonction))
+  BIND(STRAFTER(STR(?type), "raep-rhm/") AS ?typeOuvrage)
 }
-LIMIT 100
+ORDER BY DESC(?typeOuvrage) ?nom
+
+PREFIX raep:    <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+PREFIX s4watr:  <https://saref.etsi.org/saref4watr/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+# CQ8: Interoperable query leveraging RDFS alignment with ETSI SAREF4WATR
+SELECT ?sarefClasse (COUNT(DISTINCT ?actif) AS ?nbActifs)
+WHERE {
+  VALUES ?sarefClasse {
+    s4watr:Pipe
+    s4watr:Tank
+    s4watr:TreatmentPlant
+    s4watr:Intake
+    s4watr:WaterAsset
+    s4watr:WaterInfrastructure
+  }
+  ?raepClasse rdfs:subClassOf* ?sarefClasse .
+  ?actif a ?raepClasse ;
+         dcterms:identifier ?id .
+}
+GROUP BY ?sarefClasse
+ORDER BY DESC(?nbActifs)
