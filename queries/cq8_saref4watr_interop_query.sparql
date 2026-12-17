@@ -1,0 +1,22 @@
+PREFIX raep:    <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+PREFIX s4watr:  <https://saref.etsi.org/saref4watr/>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+# CQ8: Interoperable query leveraging RDFS alignment with ETSI SAREF4WATR
+SELECT ?sarefClass (COUNT(DISTINCT ?asset) AS ?assetCount)
+WHERE {
+  VALUES ?sarefClass {
+    s4watr:Pipe
+    s4watr:Tank
+    s4watr:TreatmentPlant
+    s4watr:Intake
+    s4watr:WaterAsset
+    s4watr:WaterInfrastructure
+  }
+  ?raepClass rdfs:subClassOf* ?sarefClass .
+  ?asset a ?raepClass ;
+         dcterms:identifier ?id .
+}
+GROUP BY ?sarefClass
+ORDER BY DESC(?assetCount)

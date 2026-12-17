@@ -1,0 +1,17 @@
+PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ6: Territorial distribution points and served population aggregated by municipality
+SELECT ?municipalityName
+       (COUNT(DISTINCT ?pt) AS ?distributionPointsCount)
+       (SUM(COALESCE(?pop, 0)) AS ?servedPopulation)
+WHERE {
+  ?pt a raep:DistributionPoint ;
+      raep:isLocatedIn ?neighborhood .
+  ?neighborhood raep:belongsToMunicipality ?municipality .
+  ?municipality rdfs:label ?municipalityName .
+  OPTIONAL { ?pt raep:population ?pop . }
+}
+GROUP BY ?municipalityName
+ORDER BY DESC(?distributionPointsCount)
+LIMIT 30

@@ -1,0 +1,17 @@
+PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ2: Multi-hop downstream reachability & length impacted per storage reservoir
+SELECT ?reservoirName
+       (COUNT(DISTINCT ?conduit) AS ?downstreamConduitsCount)
+       (SUM(?length) AS ?totalLengthMeters)
+WHERE {
+  ?res a raep:Reservoir ;
+       rdfs:label ?reservoirName .
+  ?res (^raep:upstreamNode/raep:downstreamNode)* ?node .
+  ?conduit a raep:Conduit ;
+           raep:upstreamNode ?node ;
+           raep:length ?length .
+}
+GROUP BY ?reservoirName
+ORDER BY DESC(?downstreamConduitsCount)

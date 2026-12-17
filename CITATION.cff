@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use the RAEP-KG ontology, SHACL shapes, SPARQL queries, or RDF Knowledge Graph, please cite it using these metadata."
+title: "RAEP-KG: Ontology and Geospatial Knowledge Graph for Topologically Reconstructed Drinking Water Supply Networks"
+authors:
+  - family-names: Fanomezantsoa
+    given-names: Lalaina
+    orcid: "https://orcid.org/0009-0003-8928-2461"
+  - family-names: Armant
+    given-names: Vincent
+    orcid: "https://orcid.org/0000-0001-5797-7734"
+  - family-names: Razafindragy
+    given-names: Jacques Aimé
+    orcid: "https://orcid.org/0009-0006-4853-9728"
+  - family-names: Di Pierro
+    given-names: Davide
+    orcid: "https://orcid.org/0000-0002-8081-3292"
+  - family-names: Nomenjanahary
+    given-names: Pierre
+    orcid: "https://orcid.org/0009-0000-9158-7158"
+  - family-names: Hajalalaina
+    given-names: Aimé Richard
+    orcid: "https://orcid.org/0000-0001-5592-6474"
+repository-code: "https://github.com/fhanou/RAEP_KG_DEMO_RHM"
+license: CC-BY-4.0
+version: "2.1.0"
+date-released: "2026-12-17"
+keywords:
+  - ontology
+  - knowledge-graph
+  - geosparql
+  - saref4watr
+  - shacl
+  - water-distribution-network
+  - madagascar

@@ -1,0 +1,451 @@
+{
+  "full_kg_parse_sec": 6.314,
+  "ontometrics": {
+    "tbox_triples": 491,
+    "raep_class_count": 13,
+    "external_reused_class_count": 11,
+    "total_declared_class_count": 24,
+    "raep_object_property_count": 15,
+    "external_reused_object_property_count": 3,
+    "raep_datatype_property_count": 26,
+    "external_reused_datatype_property_count": 2,
+    "annotation_property_count": 15,
+    "subclass_axioms_total": 22,
+    "subclass_axioms_internal": 11,
+    "disjoint_class_groups": 4,
+    "inverse_property_axioms": 14,
+    "functional_property_axioms": 4,
+    "symmetric_property_axioms": 1,
+    "annotation_assertion_axioms_count": 237,
+    "attribute_richness_internal": 2.0,
+    "inheritance_richness_internal": 1.692308,
+    "relationship_richness_internal": 0.405405,
+    "class_relation_ratio_internal": 0.206349,
+    "total_properties_declared": 46
+  },
+  "oops_foops_audit": {
+    "pitfalls_detected": [],
+    "pitfalls_count": 0,
+    "fair_metadata_present": {
+      "owl:versionIRI": true,
+      "owl:versionInfo": true,
+      "dcterms:title": true,
+      "dcterms:description": true,
+      "dcterms:creator": true,
+      "dcterms:created": true,
+      "dcterms:modified": true,
+      "dcterms:license": true,
+      "dcterms:source": true,
+      "vann:preferredNamespacePrefix": true,
+      "vann:preferredNamespaceUri": true,
+      "rdfs:label": true
+    },
+    "fair_metadata_ratio": "12/12"
+  },
+  "consistency_check": {
+    "disjointness_violations": 0,
+    "functional_property_violations": 0,
+    "logically_consistent_local": true
+  },
+  "competency_questions": [
+    {
+      "id": "CQ1",
+      "domain": "Ontology Coverage",
+      "sparql_file": "queries/cq1_class_inventory.sparql",
+      "row_count": 10,
+      "time_ms": 4153.57,
+      "sample_rows": [
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint",
+          "11226"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood",
+          "787"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit",
+          "702"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/HydraulicNode",
+          "424"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/JunctionNode",
+          "178"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality",
+          "92"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterIntake",
+          "8"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Reservoir",
+          "6"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterTreatmentPlant",
+          "3"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Region",
+          "1"
+        ]
+      ]
+    },
+    {
+      "id": "CQ2",
+      "domain": "Topology & Failure Impact",
+      "sparql_file": "queries/cq2_reservoir_downstream_impact.sparql",
+      "row_count": 6,
+      "time_ms": 3571.99,
+      "sample_rows": [
+        [
+          "AMPANENJANANA",
+          "62",
+          "18140.705"
+        ],
+        [
+          "ILAINDASTRA",
+          "56",
+          "7144.848"
+        ],
+        [
+          "CHU TAMBOHOBE",
+          "30",
+          "4070.837"
+        ],
+        [
+          "MAHAMANINA",
+          "28",
+          "4830.343"
+        ],
+        [
+          "MORTHOMME",
+          "21",
+          "5067.461"
+        ],
+        [
+          "ROVA",
+          "18",
+          "1674.913"
+        ]
+      ]
+    },
+    {
+      "id": "CQ3",
+      "domain": "Supply Chain Traceability",
+      "sparql_file": "queries/cq3_treatment_plant_reach.sparql",
+      "row_count": 3,
+      "time_ms": 1140.57,
+      "sample_rows": [
+        [
+          "TOMBANA",
+          "49",
+          "29133.853"
+        ],
+        [
+          "VATOSOLA",
+          "13",
+          "7282.779"
+        ],
+        [
+          "AMBANIMASO",
+          "9",
+          "1021.513"
+        ]
+      ]
+    },
+    {
+      "id": "CQ4",
+      "domain": "Graph Decomposition Audit",
+      "sparql_file": "queries/cq4_topological_junctions_hubs.sparql",
+      "row_count": 50,
+      "time_ms": 451.61,
+      "sample_rows": [
+        [
+          "DG27",
+          "HydraulicNode",
+          "false",
+          "10",
+          "7",
+          "3",
+          "1171.386"
+        ],
+        [
+          "DG30",
+          "HydraulicNode",
+          "false",
+          "5",
+          "3",
+          "2",
+          "1133.019"
+        ],
+        [
+          "DG43",
+          "HydraulicNode",
+          "false",
+          "5",
+          "4",
+          "1",
+          "1171.766"
+        ],
+        [
+          "FE14",
+          "DistributionPoint",
+          "false",
+          "5",
+          "5",
+          "0",
+          "1103.465"
+        ],
+        [
+          "FF20",
+          "HydraulicNode",
+          "false",
+          "5",
+          "0",
+          "5",
+          "1159.681"
+        ],
+        [
+          "FF22",
+          "HydraulicNode",
+          "false",
+          "5",
+          "3",
+          "2",
+          "1105.689"
+        ],
+        [
+          "HG9",
+          "HydraulicNode",
+          "false",
+          "5",
+          "3",
+          "2",
+          "1144.743"
+        ],
+        [
+          "2",
+          "Reservoir",
+          "false",
+          "4",
+          "0",
+          "4",
+          "1258.0"
+        ],
+        [
+          "4",
+          "Reservoir",
+          "false",
+          "4",
+          "0",
+          "4",
+          "1122.783"
+        ],
+        [
+          "5",
+          "Reservoir",
+          "false",
+          "4",
+          "0",
+          "4",
+          "1122.783"
+        ]
+      ]
+    },
+    {
+      "id": "CQ5",
+      "domain": "Hydraulic & Elevation Profile",
+      "sparql_file": "queries/cq5_gravity_elevation_profile.sparql",
+      "row_count": 3,
+      "time_ms": 130.9,
+      "sample_rows": [
+        [
+          "gravity_z",
+          "568",
+          "137348.141",
+          "13.86434859154929577464788732"
+        ],
+        [
+          "facility_hierarchy",
+          "72",
+          "14134.577",
+          "-2.739"
+        ],
+        [
+          "flat",
+          "62",
+          "642.427",
+          "0.0"
+        ]
+      ]
+    },
+    {
+      "id": "CQ6",
+      "domain": "Territorial Coverage",
+      "sparql_file": "queries/cq6_territorial_coverage_standpipes.sparql",
+      "row_count": 14,
+      "time_ms": 2403.49,
+      "sample_rows": [
+        [
+          "FIANARANTSOA",
+          "9388",
+          "0"
+        ],
+        [
+          "ANJOMA",
+          "1053",
+          "0"
+        ],
+        [
+          "BEFETA",
+          "252",
+          "0"
+        ],
+        [
+          "ANDRAINJATO",
+          "165",
+          "0"
+        ],
+        [
+          "SAHAMBAVY",
+          "121",
+          "935"
+        ],
+        [
+          "VOHIPOSA",
+          "94",
+          "0"
+        ],
+        [
+          "TAINDAMBO",
+          "65",
+          "0"
+        ],
+        [
+          "MANANDROY",
+          "46",
+          "0"
+        ],
+        [
+          "IKALALAO",
+          "18",
+          "0"
+        ],
+        [
+          "IVOAMBA",
+          "17",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "CQ7",
+      "domain": "Geospatial Interoperability",
+      "sparql_file": "queries/cq7_geosparql_wkt_extraction.sparql",
+      "row_count": 889,
+      "time_ms": 901.12,
+      "sample_rows": [
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterTreatmentPlant_3",
+          "WaterTreatmentPlant",
+          "AMBANIMASO",
+          "POINT (47.07474142 -21.46356058)"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterTreatmentPlant_2",
+          "WaterTreatmentPlant",
+          "TOMBANA",
+          "POINT (47.17286811 -21.51599588)"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterTreatmentPlant_1",
+          "WaterTreatmentPlant",
+          "VATOSOLA",
+          "POINT (47.03570743 -21.46383000)"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Reservoir_1",
+          "Reservoir",
+          "AMPANENJANANA",
+          "POINT (47.09049615 -21.46432118)"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Reservoir_6",
+          "Reservoir",
+          "CHU TAMBOHOBE",
+          "POINT (47.08393447 -21.44409370)"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Reservoir_4",
+          "Reservoir",
+          "ILAINDASTRA",
+          "POINT (47.08166706 -21.44247596)"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Reservoir_5",
+          "Reservoir",
+          "MAHAMANINA",
+          "POINT (47.09446110 -21.43486205)"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Reservoir_3",
+          "Reservoir",
+          "MORTHOMME",
+          "POINT (47.07851221 -21.45422690)"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Reservoir_2",
+          "Reservoir",
+          "ROVA",
+          "POINT (47.07720243 -21.46126977)"
+        ],
+        [
+          "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0001",
+          "JunctionNode",
+          "NJ_0001",
+          "POINT (47.08717533 -21.44828232)"
+        ]
+      ]
+    },
+    {
+      "id": "CQ8",
+      "domain": "Semantic Alignment (SAREF4WATR)",
+      "sparql_file": "queries/cq8_saref4watr_interop_query.sparql",
+      "row_count": 6,
+      "time_ms": 1346.93,
+      "sample_rows": [
+        [
+          "https://saref.etsi.org/saref4watr/WaterInfrastructure",
+          "12547"
+        ],
+        [
+          "https://saref.etsi.org/saref4watr/WaterAsset",
+          "11845"
+        ],
+        [
+          "https://saref.etsi.org/saref4watr/Pipe",
+          "702"
+        ],
+        [
+          "https://saref.etsi.org/saref4watr/Intake",
+          "8"
+        ],
+        [
+          "https://saref.etsi.org/saref4watr/Tank",
+          "6"
+        ],
+        [
+          "https://saref.etsi.org/saref4watr/TreatmentPlant",
+          "3"
+        ]
+      ]
+    }
+  ]
+}

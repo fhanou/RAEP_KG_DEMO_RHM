@@ -22,17 +22,21 @@
     dcterms:description "Formal OWL 2 ontology modeling heterogeneous drinking water supply networks as a decomposed, elevation-oriented topological graph (hydraulic and junction nodes, unified conduits, storage tanks, treatment plants, intakes, and distribution points) integrated with administrative divisions. Follows the LOT methodology with soft reuse of SAREF4WATR, OGC GeoSPARQL, Schema.org, SKOS, and Dublin Core Terms."@en ,
                         "Ontologie formelle OWL 2 modélisant les réseaux d'adduction d'eau potable hétérogènes sous forme de graphe topologique décomposé et orienté par l'altitude (nœuds hydrauliques et de jonction, conduites unifiées, réservoirs, stations de traitement, captages et points de distribution) intégré au découpage administratif. Suit la méthodologie LOT avec réutilisation ciblée de SAREF4WATR, OGC GeoSPARQL, Schema.org, SKOS et Dublin Core Terms."@fr ;
     dcterms:creator "Lalaina Fanomezantsoa" ,
-                    "Pierre Nomenjanahary" ,
-                    "Jacques Aimé Razafindragy" ,
                     "Vincent Armant" ,
+                    "Jacques Aimé Razafindragy" ,
+                    "Davide Di Pierro" ,
+                    "Pierre Nomenjanahary" ,
                     "Aimé Richard Hajalalaina" ;
     dcterms:created "2026-05-01"^^xsd:date ;
-    dcterms:modified "2026-12-16"^^xsd:date ;
+    dcterms:issued "2026-12-17"^^xsd:date ;
+    dcterms:modified "2026-12-17"^^xsd:date ;
+    dcterms:publisher "University of Fianarantsoa, Madagascar" ;
+    dcterms:bibliographicCitation "Fanomezantsoa, L., Armant, V., Razafindragy, J.A., Di Pierro, D., Nomenjanahary, P., & Hajalalaina, A.R. (2026). RAEP-KG: A Geospatial Ontology and Knowledge Graph for Topologically Reconstructed Drinking Water Supply Networks (v2.1.0)." ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:source <https://github.com/fhanou/RAEP_KG_DEMO_RHM> ;
     vann:preferredNamespacePrefix "raep" ;
     vann:preferredNamespaceUri "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/" ;
-    skos:note "Physical drinking-water network ontology (decomposed topological graph, OGC CRS84, SAREF4WATR alignment)."@en .
+    skos:note "Physical drinking water supply network and administrative territory ontology (v2.1.0, without temporal consumption/production telemetry)."@en .
 
 #################################################################
 #    Annotation Properties (for OWL 2 DL compatibility)
@@ -42,7 +46,10 @@ dcterms:title rdf:type owl:AnnotationProperty .
 dcterms:description rdf:type owl:AnnotationProperty .
 dcterms:creator rdf:type owl:AnnotationProperty .
 dcterms:created rdf:type owl:AnnotationProperty .
+dcterms:issued rdf:type owl:AnnotationProperty .
 dcterms:modified rdf:type owl:AnnotationProperty .
+dcterms:publisher rdf:type owl:AnnotationProperty .
+dcterms:bibliographicCitation rdf:type owl:AnnotationProperty .
 dcterms:license rdf:type owl:AnnotationProperty .
 dcterms:source rdf:type owl:AnnotationProperty .
 vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty .

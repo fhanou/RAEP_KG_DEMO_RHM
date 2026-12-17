@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T17:23:06",
+  "generated_at": "2026-12-17T22:51:46",
   "source": "RAEP-KG (Decomposed Graph + OGC CRS84 + SAREF4WATR, Network Only)",
   "crs": "OGC:CRS84 / EPSG:4326",
-  "triple_count": 110105,
+  "triple_count": 110112,
   "class_counts": [
     {
       "classe": "raep:Region",

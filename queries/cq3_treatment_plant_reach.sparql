@@ -1,0 +1,17 @@
+PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ3: Multi-hop downstream conduit reachability from each water treatment plant
+SELECT ?plantName
+       (COUNT(DISTINCT ?conduit) AS ?downstreamConduitsCount)
+       (SUM(?length) AS ?totalLengthMeters)
+WHERE {
+  ?plant a raep:WaterTreatmentPlant ;
+         rdfs:label ?plantName .
+  ?plant (^raep:upstreamNode/raep:downstreamNode)* ?node .
+  ?conduit a raep:Conduit ;
+           raep:upstreamNode ?node ;
+           raep:length ?length .
+}
+GROUP BY ?plantName
+ORDER BY DESC(?downstreamConduitsCount)

@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-17T22:44:50",
+  "crs": "OGC:CRS84 / EPSG:4326",
+  "tbox_triples": 491,
+  "abox_triples": 109623,
+  "full_kg_triples": 110112,
+  "full_ttl_file": "raep_kg_rhm.ttl",
+  "full_ttl_bytes": 8082526,
+  "individuals_ttl_bytes": 8053852,
+  "wkt_literals": 2322,
+  "invalid_crs_wkt": 0,
+  "total_named_individuals": 13427,
+  "class_counts": {
+    "raep:Region": 1,
+    "raep:Municipality": 92,
+    "raep:Neighborhood": 787,
+    "raep:WaterIntake": 8,
+    "raep:WaterTreatmentPlant": 3,
+    "raep:Reservoir": 6,
+    "raep:DistributionPoint": 11226,
+    "raep:HydraulicNode": 424,
+    "raep:JunctionNode": 178,
+    "raep:Conduit": 702
+  }
+}

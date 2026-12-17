@@ -1,0 +1,12 @@
+{
+  "reasoner": "OWL-RL 7.1.4 (OWL 2 RL Deductive Closure)",
+  "tbox_triples_asserted": 491,
+  "tbox_triples_inferred": 1467,
+  "tbox_time_sec": 0.429,
+  "tbox_unsatisfiable_owl_nothing": 0,
+  "full_kg_triples_asserted": 110112,
+  "full_kg_triples_inferred": 316279,
+  "full_kg_time_sec": 133.07,
+  "full_kg_unsatisfiable_owl_nothing": 0,
+  "consistent": true
+}

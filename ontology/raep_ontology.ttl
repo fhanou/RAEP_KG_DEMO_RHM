@@ -1,0 +1,516 @@
+@prefix : <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/> .
+@prefix raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix s4watr: <https://saref.etsi.org/saref4watr/> .
+@prefix schema: <https://schema.org/> .
+
+<http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm>
+    rdf:type owl:Ontology ;
+    owl:versionIRI <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/2.1.0> ;
+    owl:versionInfo "2.1.0" ;
+    dcterms:title "RAEP-KG Ontology: Drinking Water Supply Network Knowledge Graph Ontology"@en ,
+                  "Ontologie RAEP-KG : Ontologie des réseaux d'adduction d'eau potable"@fr ;
+    rdfs:label "RAEP-KG Ontology"@en ,
+               "Ontologie RAEP-KG"@fr ;
+    dcterms:description "Formal OWL 2 ontology modeling heterogeneous drinking water supply networks as a decomposed, elevation-oriented topological graph (hydraulic and junction nodes, unified conduits, storage tanks, treatment plants, intakes, and distribution points) integrated with administrative divisions. Follows the LOT methodology with soft reuse of SAREF4WATR, OGC GeoSPARQL, Schema.org, SKOS, and Dublin Core Terms."@en ,
+                        "Ontologie formelle OWL 2 modélisant les réseaux d'adduction d'eau potable hétérogènes sous forme de graphe topologique décomposé et orienté par l'altitude (nœuds hydrauliques et de jonction, conduites unifiées, réservoirs, stations de traitement, captages et points de distribution) intégré au découpage administratif. Suit la méthodologie LOT avec réutilisation ciblée de SAREF4WATR, OGC GeoSPARQL, Schema.org, SKOS et Dublin Core Terms."@fr ;
+    dcterms:creator "Lalaina Fanomezantsoa" ,
+                    "Vincent Armant" ,
+                    "Jacques Aimé Razafindragy" ,
+                    "Davide Di Pierro" ,
+                    "Pierre Nomenjanahary" ,
+                    "Aimé Richard Hajalalaina" ;
+    dcterms:created "2026-05-01"^^xsd:date ;
+    dcterms:issued "2026-12-17"^^xsd:date ;
+    dcterms:modified "2026-12-17"^^xsd:date ;
+    dcterms:publisher "University of Fianarantsoa, Madagascar" ;
+    dcterms:bibliographicCitation "Fanomezantsoa, L., Armant, V., Razafindragy, J.A., Di Pierro, D., Nomenjanahary, P., & Hajalalaina, A.R. (2026). RAEP-KG: A Geospatial Ontology and Knowledge Graph for Topologically Reconstructed Drinking Water Supply Networks (v2.1.0)." ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:source <https://github.com/fhanou/RAEP_KG_DEMO_RHM> ;
+    vann:preferredNamespacePrefix "raep" ;
+    vann:preferredNamespaceUri "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/" ;
+    skos:note "Physical drinking water supply network and administrative territory ontology (v2.1.0, without temporal consumption/production telemetry)."@en .
+
+#################################################################
+#    Annotation Properties (for OWL 2 DL compatibility)
+#################################################################
+
+dcterms:title rdf:type owl:AnnotationProperty .
+dcterms:description rdf:type owl:AnnotationProperty .
+dcterms:creator rdf:type owl:AnnotationProperty .
+dcterms:created rdf:type owl:AnnotationProperty .
+dcterms:issued rdf:type owl:AnnotationProperty .
+dcterms:modified rdf:type owl:AnnotationProperty .
+dcterms:publisher rdf:type owl:AnnotationProperty .
+dcterms:bibliographicCitation rdf:type owl:AnnotationProperty .
+dcterms:license rdf:type owl:AnnotationProperty .
+dcterms:source rdf:type owl:AnnotationProperty .
+vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty .
+vann:preferredNamespaceUri rdf:type owl:AnnotationProperty .
+skos:definition rdf:type owl:AnnotationProperty .
+skos:note rdf:type owl:AnnotationProperty .
+skos:closeMatch rdf:type owl:AnnotationProperty .
+
+#################################################################
+#    Datatypes
+#################################################################
+
+xsd:date rdf:type rdfs:Datatype .
+
+#################################################################
+#    External Reused Object Properties & Datatype Properties
+#################################################################
+
+geo:hasGeometry rdf:type owl:ObjectProperty .
+geo:sfWithin rdf:type owl:ObjectProperty .
+geo:sfContains rdf:type owl:ObjectProperty .
+
+geo:asWKT rdf:type owl:DatatypeProperty .
+dcterms:identifier rdf:type owl:DatatypeProperty .
+
+#################################################################
+#    Object Properties (with domains, ranges, inverses, labels)
+#################################################################
+
+raep:upstreamNode rdf:type owl:ObjectProperty , owl:FunctionalProperty ;
+    owl:inverseOf raep:isUpstreamNodeOf ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range raep:NetworkNode ;
+    rdfs:label "upstream node"@en , "nœud amont"@fr ;
+    rdfs:comment "Links an oriented conduit segment to its starting (upstream) network node."@en ,
+                 "Relie un tronçon de conduite orienté à son nœud de départ (amont)."@fr .
+
+raep:isUpstreamNodeOf rdf:type owl:ObjectProperty , owl:InverseFunctionalProperty ;
+    owl:inverseOf raep:upstreamNode ;
+    rdfs:domain raep:NetworkNode ;
+    rdfs:range raep:Conduit ;
+    rdfs:label "is upstream node of"@en , "est nœud amont de"@fr ;
+    rdfs:comment "Inverse of upstreamNode: relates a network node to outgoing conduit segments."@en ,
+                 "Inverse de noeudAmont : relie un nœud du réseau aux conduites sortantes."@fr .
+
+raep:downstreamNode rdf:type owl:ObjectProperty , owl:FunctionalProperty ;
+    owl:inverseOf raep:isDownstreamNodeOf ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range raep:NetworkNode ;
+    rdfs:label "downstream node"@en , "nœud aval"@fr ;
+    rdfs:comment "Links an oriented conduit segment to its ending (downstream) network node."@en ,
+                 "Relie un tronçon de conduite orienté à son nœud d'arrivée (aval)."@fr .
+
+raep:isDownstreamNodeOf rdf:type owl:ObjectProperty , owl:InverseFunctionalProperty ;
+    owl:inverseOf raep:downstreamNode ;
+    rdfs:domain raep:NetworkNode ;
+    rdfs:range raep:Conduit ;
+    rdfs:label "is downstream node of"@en , "est nœud aval de"@fr ;
+    rdfs:comment "Inverse of downstreamNode: relates a network node to incoming conduit segments."@en ,
+                 "Inverse de noeudAval : relie un nœud du réseau aux conduites entrantes."@fr .
+
+raep:supplies rdf:type owl:ObjectProperty ;
+    owl:inverseOf raep:isSuppliedBy ;
+    rdfs:domain raep:HydraulicInfrastructure ;
+    rdfs:range raep:HydraulicInfrastructure ;
+    rdfs:label "supplies"@en , "alimente"@fr ;
+    rdfs:comment "Explicit hydraulic supply relationship from an upstream facility to a downstream asset."@en ,
+                 "Relation d'alimentation hydraulique explicite d'un ouvrage amont vers un ouvrage aval."@fr .
+
+raep:isSuppliedBy rdf:type owl:ObjectProperty ;
+    owl:inverseOf raep:supplies ;
+    rdfs:domain raep:HydraulicInfrastructure ;
+    rdfs:range raep:HydraulicInfrastructure ;
+    rdfs:label "is supplied by"@en , "est alimenté par"@fr ;
+    rdfs:comment "Inverse of supplies: indicates the upstream facility supplying a hydraulic infrastructure."@en ,
+                 "Inverse de alimente : indique l'ouvrage amont alimentant une infrastructure hydraulique."@fr .
+
+raep:connectedTo rdf:type owl:ObjectProperty , owl:SymmetricProperty ;
+    rdfs:domain raep:HydraulicInfrastructure ;
+    rdfs:range raep:HydraulicInfrastructure ;
+    rdfs:label "connected to"@en , "connecté à"@fr ;
+    rdfs:comment "Symmetric topological incidence relation between connected hydraulic network elements."@en ,
+                 "Relation topologique symétrique d'incidence entre éléments connectés du réseau hydraulique."@fr .
+
+raep:transfersToReservoir rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf raep:supplies ;
+    owl:inverseOf raep:receivesTransferFromReservoir ;
+    rdfs:domain raep:Reservoir ;
+    rdfs:range raep:Reservoir ;
+    rdfs:label "transfers to reservoir"@en , "transfère vers réservoir"@fr ;
+    rdfs:comment "Inter-reservoir water transfer link."@en ,
+                 "Lien de transfert hydraulique entre deux réservoirs."@fr .
+
+raep:receivesTransferFromReservoir rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf raep:isSuppliedBy ;
+    owl:inverseOf raep:transfersToReservoir ;
+    rdfs:domain raep:Reservoir ;
+    rdfs:range raep:Reservoir ;
+    rdfs:label "receives transfer from reservoir"@en , "reçoit transfert de réservoir"@fr ;
+    rdfs:comment "Inverse of transfersToReservoir: indicates a source reservoir transferring water."@en ,
+                 "Inverse de transfereVersReservoir : indique le réservoir source d'un transfert."@fr .
+
+raep:isLocatedIn rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf geo:sfWithin ;
+    owl:inverseOf raep:containsInfrastructure ;
+    rdfs:domain raep:HydraulicInfrastructure ;
+    rdfs:range raep:AdministrativeEntity ;
+    rdfs:label "located in"@en , "se situe dans"@fr ;
+    rdfs:comment "Locates a hydraulic infrastructure inside an administrative division (specialized from geo:sfWithin)."@en ,
+                 "Localise une infrastructure hydraulique au sein d'une entité administrative (spécialisation de geo:sfWithin)."@fr .
+
+raep:containsInfrastructure rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf geo:sfContains ;
+    owl:inverseOf raep:isLocatedIn ;
+    rdfs:domain raep:AdministrativeEntity ;
+    rdfs:range raep:HydraulicInfrastructure ;
+    rdfs:label "contains infrastructure"@en , "contient infrastructure"@fr ;
+    rdfs:comment "Inverse of isLocatedIn: relates an administrative entity to its hydraulic infrastructures."@en ,
+                 "Inverse de seSitueDans : relie une entité administrative à ses infrastructures hydrauliques."@fr .
+
+raep:belongsToMunicipality rdf:type owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:subPropertyOf geo:sfWithin ;
+    owl:inverseOf raep:containsNeighborhood ;
+    rdfs:domain raep:Neighborhood ;
+    rdfs:range raep:Municipality ;
+    rdfs:label "belongs to municipality"@en , "appartient à commune"@fr ;
+    rdfs:comment "Hierarchical territorial link from a neighborhood (Fokontany) to its parent municipality."@en ,
+                 "Lien hiérarchique territorial d'un quartier (Fokontany) vers sa commune de rattachement."@fr .
+
+raep:containsNeighborhood rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf geo:sfContains ;
+    owl:inverseOf raep:belongsToMunicipality ;
+    rdfs:domain raep:Municipality ;
+    rdfs:range raep:Neighborhood ;
+    rdfs:label "contains neighborhood"@en , "contient quartier"@fr ;
+    rdfs:comment "Inverse of belongsToMunicipality: relates a municipality to its constituent neighborhoods."@en ,
+                 "Inverse de appartientACommune : relie une commune à ses quartiers constitutifs."@fr .
+
+raep:belongsToRegion rdf:type owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:subPropertyOf geo:sfWithin ;
+    owl:inverseOf raep:containsMunicipality ;
+    rdfs:domain raep:Municipality ;
+    rdfs:range raep:Region ;
+    rdfs:label "belongs to region"@en , "appartient à région"@fr ;
+    rdfs:comment "Hierarchical territorial link from a municipality to its parent region."@en ,
+                 "Lien hiérarchique territorial d'une commune vers sa région d'appartenance."@fr .
+
+raep:containsMunicipality rdf:type owl:ObjectProperty ;
+    rdfs:subPropertyOf geo:sfContains ;
+    owl:inverseOf raep:belongsToRegion ;
+    rdfs:domain raep:Region ;
+    rdfs:range raep:Municipality ;
+    rdfs:label "contains municipality"@en , "contient commune"@fr ;
+    rdfs:comment "Inverse of belongsToRegion: relates a region to its municipalities."@en ,
+                 "Inverse de appartientARegion : relie une région à ses communes."@fr .
+
+#################################################################
+#    Datatype Properties (all with domain, range, labels, comments)
+#################################################################
+
+raep:conduitName rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range rdf:langString ;
+    rdfs:label "conduit name"@en , "nom du conduit"@fr ;
+    rdfs:comment "Operational pipe or line name assigned by the water utility."@en ,
+                 "Nom métier du conduit attribué par l'opérateur d'eau."@fr .
+
+raep:conduitRole rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range xsd:string ;
+    rdfs:label "conduit functional role"@en , "rôle fonctionnel de conduite"@fr ;
+    rdfs:comment "Functional classification of a conduit (e.g., transmission main or distribution pipe)."@en ,
+                 "Rôle fonctionnel d'une conduite (ex. adduction/amenée ou distribution)."@fr .
+
+raep:originalSegmentId rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range xsd:integer ;
+    rdfs:label "original polyline identifier"@en , "identifiant du tronçon d'origine"@fr ;
+    rdfs:comment "Identifier of the parent GIS conduit feature prior to topological graph decomposition."@en ,
+                 "Identifiant du tronçon SIG parent avant décomposition topologique en graphe."@fr .
+
+raep:segmentOrder rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range xsd:integer ;
+    rdfs:label "segment order after decomposition"@en , "ordre du segment après décomposition"@fr ;
+    rdfs:comment "Sequential index of an elementary edge split from a single parent conduit."@en ,
+                 "Indice séquentiel d'une arête élémentaire issue du découpage d'un tronçon parent."@fr .
+
+raep:length rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "length (m)"@en , "longueur (m)"@fr ;
+    rdfs:comment "Geodesic length of the decomposed conduit segment in meters."@en ,
+                 "Longueur métrique du segment de conduite décomposé."@fr .
+
+raep:nominalDiameter rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "nominal diameter (mm)"@en , "diamètre nominal (mm)"@fr ;
+    rdfs:comment "Internal nominal diameter of a pipe in millimeters."@en ,
+                 "Diamètre nominal de la conduite en millimètres."@fr .
+
+raep:roughness rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "roughness coefficient"@en , "coefficient de rugosité"@fr ;
+    rdfs:comment "Hydraulic wall roughness parameter used for head-loss modeling."@en ,
+                 "Coefficient de rugosité hydraulique de la conduite."@fr .
+
+raep:material rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:HydraulicInfrastructure ;
+    rdfs:range xsd:string ;
+    rdfs:label "material"@en , "matériau"@fr ;
+    rdfs:comment "Construction material of a pipe or tank (e.g., PVC, HDPE, cast iron, concrete)."@en ,
+                 "Matériau de construction d'une conduite ou d'un réservoir."@fr .
+
+raep:zStart rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "upstream elevation (m)"@en , "altitude amont (m)"@fr ;
+    rdfs:comment "Ground or invert elevation at the upstream vertex of the conduit (meters above sea level)."@en ,
+                 "Cote altimétrique au sommet amont de la conduite (en mètres)."@fr .
+
+raep:zEnd rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "downstream elevation (m)"@en , "altitude aval (m)"@fr ;
+    rdfs:comment "Ground or invert elevation at the downstream vertex of the conduit (meters above sea level)."@en ,
+                 "Cote altimétrique au sommet aval de la conduite (en mètres)."@fr .
+
+raep:elevationDrop rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "elevation drop (m)"@en , "dénivelé amont-aval (m)"@fr ;
+    rdfs:comment "Signed elevation difference (zStart - zEnd) along the oriented conduit in meters."@en ,
+                 "Dénivelé signé (zStart - zEnd) le long de la conduite orientée en mètres."@fr .
+
+raep:orientationRule rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Conduit ;
+    rdfs:range xsd:string ;
+    rdfs:label "flow orientation rule"@en , "règle d'orientation du flux"@fr ;
+    rdfs:comment "Provenance rule explaining how edge direction was determined (gravity_z, facility_hierarchy, or flat)."@en ,
+                 "Règle utilisée pour orienter l'arête (gravitaire_z, hierarchie_ouvrage ou plat)."@fr .
+
+raep:elevation rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:NetworkNode ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "elevation (m)"@en , "élévation (m)"@fr ;
+    rdfs:comment "Altitude of a network node in meters (from utility survey or Copernicus 30m DEM)."@en ,
+                 "Altitude d'un nœud du réseau en mètres (levé ou MNT COP30)."@fr .
+
+raep:connectivityDegree rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:NetworkNode ;
+    rdfs:range xsd:integer ;
+    rdfs:label "total graph degree"@en , "degré total dans le graphe"@fr ;
+    rdfs:comment "Total number of incident conduit edges at a network vertex."@en ,
+                 "Nombre total de conduites incidentes à un sommet du graphe."@fr .
+
+raep:inDegree rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:NetworkNode ;
+    rdfs:range xsd:integer ;
+    rdfs:label "in-degree"@en , "degré entrant"@fr ;
+    rdfs:comment "Number of incoming oriented conduits at a network vertex."@en ,
+                 "Nombre de conduites orientées entrantes sur un sommet."@fr .
+
+raep:outDegree rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:NetworkNode ;
+    rdfs:range xsd:integer ;
+    rdfs:label "out-degree"@en , "degré sortant"@fr ;
+    rdfs:comment "Number of outgoing oriented conduits from a network vertex."@en ,
+                 "Nombre de conduites orientées sortantes d'un sommet."@fr .
+
+raep:isCreatedJunction rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:NetworkNode ;
+    rdfs:range xsd:boolean ;
+    rdfs:label "is created topological junction"@en , "est jonction créée par décomposition"@fr ;
+    rdfs:comment "Boolean flag true when the vertex was synthesized during graph decomposition at pipe intersections."@en ,
+                 "Indicateur booléen vrai lorsque le sommet a été créé par décomposition aux intersections."@fr .
+
+raep:nodeType rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:NetworkNode ;
+    rdfs:range xsd:string ;
+    rdfs:label "vertex type"@en , "type de sommet"@fr ;
+    rdfs:comment "Role classification of the decomposed graph vertex."@en ,
+                 "Catégorie fonctionnelle du sommet dans le graphe décomposé."@fr .
+
+raep:capacity rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:WaterTreatmentPlant ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "treatment capacity"@en , "capacité de traitement"@fr ;
+    rdfs:comment "Nominal treatment capacity of a water treatment plant."@en ,
+                 "Capacité nominale d'une station de potabilisation."@fr .
+
+raep:flowRate rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:WaterIntake ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "intake flow rate"@en , "débit de captage"@fr ;
+    rdfs:comment "Nominal yield or intake flow rate of a raw-water catchment facility."@en ,
+                 "Débit nominal d'un ouvrage de captage d'eau brute."@fr .
+
+raep:volumeM3 rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Reservoir ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "storage volume (m3)"@en , "volume de stockage (m3)"@fr ;
+    rdfs:comment "Nominal storage capacity of a distribution tank in cubic meters."@en ,
+                 "Capacité de stockage nominale d'un réservoir en mètres cubes."@fr .
+
+raep:utilityReference rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:DistributionPoint ;
+    rdfs:range xsd:string ;
+    rdfs:label "distribution point reference"@en , "référence du point de distribution"@fr ;
+    rdfs:comment "Utility reference code for a public standpipe or household connection point."@en ,
+                 "Code de référence métier d'une borne-fontaine ou d'un branchement."@fr .
+
+raep:facilityType rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:HydraulicInfrastructure ;
+    rdfs:range xsd:string ;
+    rdfs:label "facility subtype"@en , "type d'ouvrage"@fr ;
+    rdfs:comment "Utility subtype label for a hydraulic facility (e.g., source, standpipe, private tap)."@en ,
+                 "Sous-type métier d'un ouvrage hydraulique (ex. source, borne-fontaine, branchement particulier)."@fr .
+
+raep:municipalityCode rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Municipality ;
+    rdfs:range xsd:string ;
+    rdfs:label "municipality code"@en , "code commune"@fr ;
+    rdfs:comment "Official administrative code of a municipality in Madagascar."@en ,
+                 "Code administratif officiel d'une commune."@fr .
+
+raep:neighborhoodCode rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Neighborhood ;
+    rdfs:range xsd:string ;
+    rdfs:label "neighborhood code"@en , "code quartier"@fr ;
+    rdfs:comment "Official administrative code of a Fokontany neighborhood."@en ,
+                 "Code administratif officiel d'un Fokontany (quartier)."@fr .
+
+raep:population rdf:type owl:DatatypeProperty ;
+    rdfs:domain [ rdf:type owl:Class ;
+                  owl:unionOf ( raep:AdministrativeEntity raep:DistributionPoint ) ] ;
+    rdfs:range xsd:integer ;
+    rdfs:label "population"@en , "population"@fr ;
+    rdfs:comment "Number of inhabitants attached to an administrative division or served by a standpipe."@en ,
+                 "Nombre d'habitants rattachés à une entité administrative ou desservis par une borne-fontaine."@fr .
+
+#################################################################
+#    External Reused Classes (referenced in TBox axioms)
+#################################################################
+
+geo:Feature rdf:type owl:Class .
+s4watr:WaterInfrastructure rdf:type owl:Class .
+s4watr:WaterAsset rdf:type owl:Class .
+s4watr:StorageAsset rdf:type owl:Class .
+s4watr:Tank rdf:type owl:Class .
+s4watr:Reservoir rdf:type owl:Class .
+s4watr:TreatmentPlant rdf:type owl:Class .
+s4watr:Intake rdf:type owl:Class .
+s4watr:Pipe rdf:type owl:Class .
+schema:AdministrativeArea rdf:type owl:Class .
+schema:City rdf:type owl:Class .
+
+#################################################################
+#    Domain Classes
+#################################################################
+
+raep:HydraulicInfrastructure rdf:type owl:Class ;
+    rdfs:subClassOf s4watr:WaterInfrastructure , geo:Feature ;
+    owl:disjointWith raep:AdministrativeEntity ;
+    rdfs:label "Hydraulic Infrastructure"@en , "Infrastructure Hydraulique"@fr ;
+    skos:definition "Physical asset or structural node belonging to a drinking water supply network."@en ,
+                    "Ouvrage ou élément physique constitutif d'un réseau d'adduction d'eau potable."@fr .
+
+raep:Conduit rdf:type owl:Class ;
+    rdfs:subClassOf s4watr:Pipe , raep:HydraulicInfrastructure ;
+    owl:disjointWith raep:NetworkNode ;
+    rdfs:label "Conduit"@en , "Conduite"@fr ;
+    skos:definition "Unified elementary directed pipe edge connecting two distinct network vertices after topological decomposition."@en ,
+                    "Arête élémentaire orientée et unifiée reliant deux sommets distincts du réseau après décomposition topologique."@fr .
+
+raep:NetworkNode rdf:type owl:Class ;
+    rdfs:subClassOf s4watr:WaterAsset , raep:HydraulicInfrastructure ;
+    rdfs:label "Network Node"@en , "Nœud de Réseau"@fr ;
+    skos:definition "Topological vertex in the decomposed water network graph."@en ,
+                    "Sommet topologique dans le graphe décomposé du réseau d'eau potable."@fr .
+
+raep:WaterIntake rdf:type owl:Class ;
+    rdfs:subClassOf s4watr:Intake , raep:NetworkNode ;
+    rdfs:label "Water Intake"@en , "Captage"@fr ;
+    skos:definition "Raw-water catchment facility (spring, surface intake, or borehole) feeding the supply system."@en ,
+                    "Ouvrage de prélèvement d'eau brute (source, prise en rivière ou forage)."@fr .
+
+raep:WaterTreatmentPlant rdf:type owl:Class ;
+    rdfs:subClassOf s4watr:TreatmentPlant , raep:NetworkNode ;
+    rdfs:label "Water Treatment Plant"@en , "Station de Traitement"@fr ;
+    skos:definition "Facility treating raw water into potable drinking water before storage and distribution."@en ,
+                    "Usine de potabilisation de l'eau brute avant stockage et distribution."@fr .
+
+raep:Reservoir rdf:type owl:Class ;
+    rdfs:subClassOf s4watr:Tank , s4watr:StorageAsset , raep:NetworkNode ;
+    skos:closeMatch s4watr:Reservoir ;
+    rdfs:label "Storage Tank / Reservoir"@en , "Réservoir de Stockage"@fr ;
+    skos:definition "Elevated or ground storage tank regulating hydraulic pressure and supplying downstream distribution conduits."@en ,
+                    "Ouvrage de stockage d'eau potable régulant la pression hydraulique et alimentant l'aval du réseau."@fr .
+
+raep:DistributionPoint rdf:type owl:Class ;
+    rdfs:subClassOf raep:NetworkNode ;
+    rdfs:label "Distribution Point"@en , "Point de Distribution"@fr ;
+    skos:definition "Terminal delivery asset of the physical network (public standpipe or anonymized household connection)."@en ,
+                    "Point terminal physique de desserte du réseau (borne-fontaine ou branchement particulier anonymisé)."@fr .
+
+raep:HydraulicNode rdf:type owl:Class ;
+    rdfs:subClassOf raep:NetworkNode ;
+    rdfs:label "Hydraulic Node"@en , "Nœud Hydraulique"@fr ;
+    skos:definition "Existing hydraulic vertex from utility surveys (conduit endpoint, valve junction, or co-located JIRAMA node)."@en ,
+                    "Sommet hydraulique issu des levés opérateurs (extrémité de tronçon, vanne ou point co-localisé JIRAMA)."@fr .
+
+raep:JunctionNode rdf:type owl:Class ;
+    rdfs:subClassOf raep:NetworkNode ;
+    rdfs:label "Topological Junction Node"@en , "Nœud Topologique de Jonction"@fr ;
+    skos:definition "Vertex synthesized by the GEOS topological decomposition pipeline at interior pipe-to-pipe or pipe-to-node intersections."@en ,
+                    "Sommet créé automatiquement lors de la décomposition topologique GEOS aux intersections intérieures entre conduites ou ouvrages."@fr .
+
+raep:AdministrativeEntity rdf:type owl:Class ;
+    rdfs:subClassOf schema:AdministrativeArea , geo:Feature ;
+    rdfs:label "Administrative Entity"@en , "Entité Administrative"@fr ;
+    skos:definition "Territorial administrative division of Madagascar used to contextualize water supply coverage."@en ,
+                    "Découpage territorial administratif de Madagascar permettant de contextualiser la desserte en eau."@fr .
+
+raep:Region rdf:type owl:Class ;
+    rdfs:subClassOf raep:AdministrativeEntity ;
+    rdfs:label "Region"@en , "Région"@fr ;
+    skos:definition "Top-level administrative region (Haute Matsiatra)."@en ,
+                    "Région administrative de premier niveau (Haute Matsiatra)."@fr .
+
+raep:Municipality rdf:type owl:Class ;
+    rdfs:subClassOf schema:City , raep:AdministrativeEntity ;
+    rdfs:label "Municipality"@en , "Commune"@fr ;
+    skos:definition "Urban or rural municipality within a region."@en ,
+                    "Commune urbaine ou rurale rattachée à une région."@fr .
+
+raep:Neighborhood rdf:type owl:Class ;
+    rdfs:subClassOf raep:AdministrativeEntity ;
+    rdfs:label "Neighborhood (Fokontany)"@en , "Quartier (Fokontany)"@fr ;
+    skos:definition "Sub-municipal administrative neighborhood (Fokontany)."@en ,
+                    "Subdivision administrative infracommunale (Fokontany)."@fr .
+
+#################################################################
+#    Disjointness Axioms (OWL 2)
+#################################################################
+
+[] rdf:type owl:AllDisjointClasses ;
+   owl:members (
+       raep:WaterIntake
+       raep:WaterTreatmentPlant
+       raep:Reservoir
+       raep:DistributionPoint
+       raep:HydraulicNode
+       raep:JunctionNode
+   ) .
+
+[] rdf:type owl:AllDisjointClasses ;
+   owl:members (
+       raep:Region
+       raep:Municipality
+       raep:Neighborhood
+   ) .

@@ -1,0 +1,15 @@
+PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+
+# CQ5: Conduit orientation rule breakdown, cumulative length, and average elevation drop
+SELECT ?orientationRule
+       (COUNT(DISTINCT ?c) AS ?conduitsCount)
+       (SUM(?length) AS ?totalLengthMeters)
+       (AVG(?drop) AS ?avgElevationDropMeters)
+WHERE {
+  ?c a raep:Conduit ;
+     raep:orientationRule ?orientationRule ;
+     raep:length ?length ;
+     raep:elevationDrop ?drop .
+}
+GROUP BY ?orientationRule
+ORDER BY DESC(?conduitsCount)

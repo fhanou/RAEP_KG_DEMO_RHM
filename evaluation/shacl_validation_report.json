@@ -1,0 +1,14 @@
+{
+  "data_graph": "raep_kg_rhm.ttl",
+  "data_triples": 110112,
+  "parse_time_sec": 6.799,
+  "shacl_time_sec": 14.254,
+  "nominal_conforms": false,
+  "nominal_violations": 0,
+  "nominal_warnings": 1,
+  "nominal_summary_text": "Validation Report\nConforms: False\nResults (1):\nValidation Result in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):\n\tSeverity: sh:Warning\n\tSource Shape: [ sh:datatype xsd:decimal ; sh:message Literal(\"A storage tank should declare a positive storage capacity (raep:volumeM3 > 0).\", lang=en) ; sh:minCount Literal(\"1\", datatype=xsd:integer) ; sh:minInclusive Literal(\"1.0\", datatype=xsd:decimal) ; sh:path raep:volumeM3 ; sh:severity sh:Warning ]\n\tFocus Node: raep:Reservoir_6\n\tResult Path: raep:volumeM3\n\tMessage: A storage tank should declare a positive storage capacity (raep:volumeM3 > 0).",
+  "test_hierarchy_inversion_blocked": true,
+  "test_hierarchy_inversion_violations": 1,
+  "test_self_loop_blocked": true,
+  "test_self_loop_violations": 2
+}

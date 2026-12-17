@@ -1,0 +1,17 @@
+PREFIX raep:    <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+# CQ4: High-degree topological hubs (degree >= 3) across decomposed vertices
+SELECT ?nodeId ?nodeType ?isCreatedJunction ?totalDegree ?inDegree ?outDegree ?elevation
+WHERE {
+  ?node dcterms:identifier ?nodeId ;
+        raep:nodeType ?nodeType ;
+        raep:isCreatedJunction ?isCreatedJunction ;
+        raep:connectivityDegree ?totalDegree ;
+        raep:inDegree ?inDegree ;
+        raep:outDegree ?outDegree .
+  OPTIONAL { ?node raep:elevation ?elevation . }
+  FILTER(?totalDegree >= 3)
+}
+ORDER BY DESC(?totalDegree) ?nodeId
+LIMIT 50

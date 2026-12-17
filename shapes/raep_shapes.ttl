@@ -1,0 +1,219 @@
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix raep:    <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/> .
+@prefix geo:     <http://www.opengis.net/ont/geosparql#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+#################################################################
+# 1. Station de Traitement (Treatment Plant)
+#################################################################
+raep:WaterTreatmentPlantShape
+    a sh:NodeShape ;
+    sh:targetClass raep:WaterTreatmentPlant ;
+    sh:property [
+        sh:path dcterms:identifier ;
+        sh:minCount 1 ;
+        sh:message "Every treatment plant must have a dcterms:identifier."@en ;
+    ] ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:minCount 1 ;
+        sh:message "Every treatment plant must have an rdfs:label."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:elevation ;
+        sh:datatype xsd:decimal ;
+        sh:minCount 1 ;
+        sh:minInclusive 0.0 ;
+        sh:message "A treatment plant must declare a valid elevation (raep:elevation >= 0)."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:capacity ;
+        sh:datatype xsd:decimal ;
+        sh:minCount 1 ;
+        sh:minInclusive 1.0 ;
+        sh:message "A treatment plant must declare a positive nominal capacity."@en ;
+    ] ;
+    sh:property [
+        sh:path geo:hasGeometry ;
+        sh:minCount 1 ;
+        sh:message "Every treatment plant must carry a GeoSPARQL geometry."@en ;
+    ] .
+
+#################################################################
+# 2. Captage (Water Intake)
+#################################################################
+raep:WaterIntakeShape
+    a sh:NodeShape ;
+    sh:targetClass raep:WaterIntake ;
+    sh:property [
+        sh:path dcterms:identifier ;
+        sh:minCount 1 ;
+        sh:message "Every intake facility must have a dcterms:identifier."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:isLocatedIn ;
+        sh:class raep:Neighborhood ;
+        sh:minCount 1 ;
+        sh:message "Every intake facility must be linked to an administrative neighborhood (raep:Neighborhood)."@en ;
+    ] ;
+    sh:property [
+        sh:path geo:hasGeometry ;
+        sh:minCount 1 ;
+        sh:message "Every intake facility must carry a GeoSPARQL geometry."@en ;
+    ] .
+
+#################################################################
+# 3. Reservoir (Storage Tank)
+#################################################################
+raep:ReservoirShape
+    a sh:NodeShape ;
+    sh:targetClass raep:Reservoir ;
+    sh:property [
+        sh:path dcterms:identifier ;
+        sh:minCount 1 ;
+        sh:message "Every storage tank must have a dcterms:identifier."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:volumeM3 ;
+        sh:datatype xsd:decimal ;
+        sh:minCount 1 ;
+        sh:minInclusive 1.0 ;
+        sh:severity sh:Warning ;
+        sh:message "A storage tank should declare a positive storage capacity (raep:volumeM3 > 0)."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:isLocatedIn ;
+        sh:class raep:Neighborhood ;
+        sh:minCount 1 ;
+        sh:message "Every storage tank must be located inside a neighborhood (raep:Neighborhood)."@en ;
+    ] ;
+    sh:property [
+        sh:path geo:hasGeometry ;
+        sh:minCount 1 ;
+        sh:message "Every storage tank must carry a GeoSPARQL geometry."@en ;
+    ] .
+
+#################################################################
+# 4. Point de Distribution (Terminal Distribution Point)
+#################################################################
+raep:DistributionPointShape
+    a sh:NodeShape ;
+    sh:targetClass raep:DistributionPoint ;
+    sh:property [
+        sh:path dcterms:identifier ;
+        sh:minCount 1 ;
+        sh:message "Every distribution point must have a dcterms:identifier."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:utilityReference ;
+        sh:datatype xsd:string ;
+        sh:minCount 1 ;
+        sh:severity sh:Warning ;
+        sh:message "A distribution point should declare a utility reference code (raep:utilityReference)."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:population ;
+        sh:datatype xsd:integer ;
+        sh:minInclusive 0 ;
+        sh:message "Served population on a distribution point must be >= 0."@en ;
+    ] .
+
+#################################################################
+# 5. Conduite Unifiee (Directed Edge in Decomposed Graph)
+#################################################################
+raep:ConduitShape
+    a sh:NodeShape ;
+    sh:targetClass raep:Conduit ;
+    sh:property [
+        sh:path dcterms:identifier ;
+        sh:minCount 1 ;
+        sh:message "Every decomposed conduit must have a dcterms:identifier."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:upstreamNode ;
+        sh:class raep:NetworkNode ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Every decomposed conduit must have exactly one upstream vertex (raep:upstreamNode)."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:downstreamNode ;
+        sh:class raep:NetworkNode ;
+        sh:minCount 1 ;
+        sh:maxCount 1 ;
+        sh:severity sh:Violation ;
+        sh:message "Every decomposed conduit must have exactly one downstream vertex (raep:downstreamNode)."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:length ;
+        sh:datatype xsd:decimal ;
+        sh:minCount 1 ;
+        sh:minExclusive 0.0 ;
+        sh:message "Every decomposed conduit must have a strictly positive length (raep:length > 0)."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:zStart ;
+        sh:datatype xsd:decimal ;
+        sh:minCount 1 ;
+        sh:message "Every decomposed conduit must declare its upstream elevation (raep:zStart)."@en ;
+    ] ;
+    sh:property [
+        sh:path raep:zEnd ;
+        sh:datatype xsd:decimal ;
+        sh:minCount 1 ;
+        sh:message "Every decomposed conduit must declare its downstream elevation (raep:zEnd)."@en ;
+    ] ;
+    sh:property [
+        sh:path geo:hasGeometry ;
+        sh:minCount 1 ;
+        sh:message "Every decomposed conduit must carry a GeoSPARQL CRS84 geometry."@en ;
+    ] ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "Reflexive self-loop forbidden: raep:upstreamNode and raep:downstreamNode must be distinct on {$this}."@en ;
+        sh:severity sh:Violation ;
+        sh:select """
+            PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+            SELECT $this
+            WHERE {
+                $this raep:upstreamNode ?n ;
+                      raep:downstreamNode  ?n .
+            }
+        """ ;
+    ] .
+
+#################################################################
+# 6. GeoSPARQL CRS84 Compliance Shape
+#################################################################
+raep:GeoGeometryShape
+    a sh:NodeShape ;
+    sh:targetObjectsOf geo:hasGeometry ;
+    sh:property [
+        sh:path geo:asWKT ;
+        sh:datatype geo:wktLiteral ;
+        sh:minCount 1 ;
+        sh:message "Every geo:hasGeometry node must carry a typed geo:wktLiteral value."@en ;
+    ] .
+
+#################################################################
+# 7. Hydraulic Flow Hierarchy Constraint (SHACL-SPARQL)
+#################################################################
+raep:HydraulicHierarchyShape
+    a sh:NodeShape ;
+    sh:targetClass raep:Reservoir , raep:WaterTreatmentPlant , raep:WaterIntake ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "Hydraulic hierarchy violation: downstream point {?downstream} cannot supply upstream asset {$this}."@en ;
+        sh:severity sh:Violation ;
+        sh:select """
+            PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
+            SELECT $this (?downstream AS ?value)
+            WHERE {
+                $this (^raep:supplies|^raep:downstreamNode/raep:upstreamNode)+ ?downstream .
+                ?downstream a raep:DistributionPoint .
+            }
+        """ ;
+    ] .

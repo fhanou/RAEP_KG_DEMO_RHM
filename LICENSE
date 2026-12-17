@@ -1,0 +1,11 @@
+Dual License for RAEP-KG
+
+1. Ontology, Knowledge Graph Data, Competency Questions, Schemas, and Documentation:
+   Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/
+
+2. Pipeline Scripts, Web Application, SHACL Validation Suite, and Evaluation Code:
+   MIT License
+
+Copyright (c) 2026 Lalaina Fanomezantsoa, Vincent Armant, Jacques Aimé Razafindragy,
+Davide Di Pierro, Pierre Nomenjanahary, and Aimé Richard Hajalalaina.
