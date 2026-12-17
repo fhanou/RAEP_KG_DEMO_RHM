@@ -422,7 +422,7 @@ function ConceptualGraph() {
     { id: 'AdministrativeEntity', label: 'AdministrativeEntity', x: 60, y: 120, group: 'admin' },
     { id: 'Region', label: 'Region (1)', x: 30, y: 240, group: 'admin' },
     { id: 'Municipality', label: 'Municipality (92)', x: 30, y: 360, group: 'admin' },
-    { id: 'Neighborhood', label: 'District (787)', x: 30, y: 480, group: 'admin' },
+    { id: 'Neighborhood', label: 'Neighborhood (787)', x: 30, y: 480, group: 'admin' },
     { id: 'HydraulicInfrastructure', label: 'HydraulicInfrastructure', x: 560, y: 120, group: 'infra' },
     { id: 'Conduit', label: 'Conduit (702) [s4watr:Pipe]', x: 330, y: 245, group: 'conduit' },
     { id: 'NetworkNode', label: 'NetworkNode [s4watr:WaterAsset]', x: 730, y: 245, group: 'infra' },

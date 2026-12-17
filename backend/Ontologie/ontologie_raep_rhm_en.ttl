@@ -165,20 +165,20 @@ raep:containsInfrastructure rdf:type owl:ObjectProperty ;
 
 raep:belongsToMunicipality rdf:type owl:ObjectProperty , owl:FunctionalProperty ;
     rdfs:subPropertyOf geo:sfWithin ;
-    owl:inverseOf raep:containsDistrict ;
-    rdfs:domain raep:District ;
+    owl:inverseOf raep:containsNeighborhood ;
+    rdfs:domain raep:Neighborhood ;
     rdfs:range raep:Municipality ;
     rdfs:label "belongs to municipality"@en , "appartient à commune"@fr ;
-    rdfs:comment "Hierarchical territorial link from a district (Fokontany) to its parent municipality."@en ,
+    rdfs:comment "Hierarchical territorial link from a neighborhood (Fokontany) to its parent municipality."@en ,
                  "Lien hiérarchique territorial d'un quartier (Fokontany) vers sa commune de rattachement."@fr .
 
-raep:containsDistrict rdf:type owl:ObjectProperty ;
+raep:containsNeighborhood rdf:type owl:ObjectProperty ;
     rdfs:subPropertyOf geo:sfContains ;
     owl:inverseOf raep:belongsToMunicipality ;
     rdfs:domain raep:Municipality ;
-    rdfs:range raep:District ;
-    rdfs:label "contains district"@en , "contient quartier"@fr ;
-    rdfs:comment "Inverse of belongsToMunicipality: relates a municipality to its constituent districts."@en ,
+    rdfs:range raep:Neighborhood ;
+    rdfs:label "contains neighborhood"@en , "contient quartier"@fr ;
+    rdfs:comment "Inverse of belongsToMunicipality: relates a municipality to its constituent neighborhoods."@en ,
                  "Inverse de appartientACommune : relie une commune à ses quartiers constitutifs."@fr .
 
 raep:belongsToRegion rdf:type owl:ObjectProperty , owl:FunctionalProperty ;
@@ -371,11 +371,11 @@ raep:municipalityCode rdf:type owl:DatatypeProperty ;
     rdfs:comment "Official administrative code of a municipality in Madagascar."@en ,
                  "Code administratif officiel d'une commune."@fr .
 
-raep:districtCode rdf:type owl:DatatypeProperty ;
-    rdfs:domain raep:District ;
+raep:neighborhoodCode rdf:type owl:DatatypeProperty ;
+    rdfs:domain raep:Neighborhood ;
     rdfs:range xsd:string ;
-    rdfs:label "district code"@en , "code quartier"@fr ;
-    rdfs:comment "Official administrative code of a Fokontany district."@en ,
+    rdfs:label "neighborhood code"@en , "code quartier"@fr ;
+    rdfs:comment "Official administrative code of a Fokontany neighborhood."@en ,
                  "Code administratif officiel d'un Fokontany (quartier)."@fr .
 
 raep:population rdf:type owl:DatatypeProperty ;
@@ -481,10 +481,10 @@ raep:Municipality rdf:type owl:Class ;
     skos:definition "Urban or rural municipality within a region."@en ,
                     "Commune urbaine ou rurale rattachée à une région."@fr .
 
-raep:District rdf:type owl:Class ;
+raep:Neighborhood rdf:type owl:Class ;
     rdfs:subClassOf raep:AdministrativeEntity ;
-    rdfs:label "District (Fokontany)"@en , "Quartier (Fokontany)"@fr ;
-    skos:definition "Sub-municipal administrative district (Fokontany)."@en ,
+    rdfs:label "Neighborhood (Fokontany)"@en , "Quartier (Fokontany)"@fr ;
+    skos:definition "Sub-municipal administrative neighborhood (Fokontany)."@en ,
                     "Subdivision administrative infracommunale (Fokontany)."@fr .
 
 #################################################################
@@ -505,5 +505,5 @@ raep:District rdf:type owl:Class ;
    owl:members (
        raep:Region
        raep:Municipality
-       raep:District
+       raep:Neighborhood
    ) .

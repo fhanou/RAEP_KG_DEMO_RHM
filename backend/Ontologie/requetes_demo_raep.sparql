@@ -8,7 +8,7 @@ WHERE {
   VALUES ?class {
     raep:Region
     raep:Municipality
-    raep:District
+    raep:Neighborhood
     raep:WaterIntake
     raep:WaterTreatmentPlant
     raep:Reservoir
@@ -100,8 +100,8 @@ SELECT ?municipalityName
        (SUM(COALESCE(?pop, 0)) AS ?servedPopulation)
 WHERE {
   ?pt a raep:DistributionPoint ;
-      raep:isLocatedIn ?district .
-  ?district raep:belongsToMunicipality ?municipality .
+      raep:isLocatedIn ?neighborhood .
+  ?neighborhood raep:belongsToMunicipality ?municipality .
   ?municipality rdfs:label ?municipalityName .
   OPTIONAL { ?pt raep:population ?pop . }
 }

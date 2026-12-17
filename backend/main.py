@@ -42,7 +42,7 @@ SCHEMA_PREFIX = "https://schema.org/"
 MCD_CLASS_IDS = {
     "raep:Region",
     "raep:Municipality",
-    "raep:District",
+    "raep:Neighborhood",
     "raep:WaterIntake",
     "raep:WaterTreatmentPlant",
     "raep:Reservoir",
@@ -70,7 +70,7 @@ MCD_CLASS_GROUPS = {
         "children": [
             "raep:Region",
             "raep:Municipality",
-            "raep:District",
+            "raep:Neighborhood",
         ],
     },
 }
@@ -97,7 +97,7 @@ MCD_OBJECT_PROPERTY_GROUPS = {
             "raep:isLocatedIn",
             "raep:containsInfrastructure",
             "raep:belongsToMunicipality",
-            "raep:containsDistrict",
+            "raep:containsNeighborhood",
             "raep:belongsToRegion",
             "raep:containsMunicipality",
         ],
@@ -147,7 +147,7 @@ MCD_DATA_PROPERTY_GROUPS = {
         "children": [
             "dcterms:identifier",
             "raep:municipalityCode",
-            "raep:districtCode",
+            "raep:neighborhoodCode",
             "raep:population",
             "geo:asWKT",
         ],
@@ -179,7 +179,7 @@ ONTOLOGY_QUERIES = {
               VALUES ?class {
                 raep:Region
                 raep:Municipality
-                raep:District
+                raep:Neighborhood
                 raep:WaterIntake
                 raep:WaterTreatmentPlant
                 raep:Reservoir

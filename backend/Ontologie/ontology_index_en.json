@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:46:27",
+  "generated_at": "2026-12-17T17:23:06",
   "source": "RAEP-KG (Decomposed Graph + OGC CRS84 + SAREF4WATR, Network Only)",
   "crs": "OGC:CRS84 / EPSG:4326",
   "triple_count": 110105,
@@ -13,7 +13,7 @@
       "nombre": 92
     },
     {
-      "classe": "raep:District",
+      "classe": "raep:Neighborhood",
       "nombre": 787
     },
     {
@@ -468,410 +468,410 @@
       ]
     },
     {
-      "class": "raep:District",
-      "label": "District (Fokontany)",
+      "class": "raep:Neighborhood",
+      "label": "Neighborhood (Fokontany)",
       "group": "AdministrativeDivisions",
       "count": 787,
       "individuals": [
         {
-          "id": "raep:District_1",
+          "id": "raep:Neighborhood_1",
           "label": "FKT TSARANORO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_1"
         },
         {
-          "id": "raep:District_10",
+          "id": "raep:Neighborhood_10",
           "label": "FKT AMBOHITSOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_10"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_10"
         },
         {
-          "id": "raep:District_100",
+          "id": "raep:Neighborhood_100",
           "label": "FKT FIVANONA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_100"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_100"
         },
         {
-          "id": "raep:District_101",
+          "id": "raep:Neighborhood_101",
           "label": "FKT TAMIA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_101"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_101"
         },
         {
-          "id": "raep:District_102",
+          "id": "raep:Neighborhood_102",
           "label": "FKT VINANY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_102"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_102"
         },
         {
-          "id": "raep:District_103",
+          "id": "raep:Neighborhood_103",
           "label": "FKT MANANDRAMBATO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_103"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_103"
         },
         {
-          "id": "raep:District_104",
+          "id": "raep:Neighborhood_104",
           "label": "FKT IHARIHARY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_104"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_104"
         },
         {
-          "id": "raep:District_105",
+          "id": "raep:Neighborhood_105",
           "label": "FKT SAKAVIRO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_105"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_105"
         },
         {
-          "id": "raep:District_106",
+          "id": "raep:Neighborhood_106",
           "label": "FKT FIRAISANTSOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_106"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_106"
         },
         {
-          "id": "raep:District_107",
+          "id": "raep:Neighborhood_107",
           "label": "FKT MIARAMANDROSO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_107"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_107"
         },
         {
-          "id": "raep:District_108",
+          "id": "raep:Neighborhood_108",
           "label": "FKT TANANOMBY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_108"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_108"
         },
         {
-          "id": "raep:District_109",
+          "id": "raep:Neighborhood_109",
           "label": "FKT ANJA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_109"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_109"
         },
         {
-          "id": "raep:District_11",
+          "id": "raep:Neighborhood_11",
           "label": "FKT ALATSINAINY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_11"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_11"
         },
         {
-          "id": "raep:District_110",
+          "id": "raep:Neighborhood_110",
           "label": "FKT MANAMPY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_110"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_110"
         },
         {
-          "id": "raep:District_111",
+          "id": "raep:Neighborhood_111",
           "label": "FKT LALANGINA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_111"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_111"
         },
         {
-          "id": "raep:District_112",
+          "id": "raep:Neighborhood_112",
           "label": "FKT AMBALAVAO HODITAVY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_112"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_112"
         },
         {
-          "id": "raep:District_113",
+          "id": "raep:Neighborhood_113",
           "label": "FKT FIHAIHANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_113"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_113"
         },
         {
-          "id": "raep:District_114",
+          "id": "raep:Neighborhood_114",
           "label": "FKT MANAMIHANDRO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_114"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_114"
         },
         {
-          "id": "raep:District_115",
+          "id": "raep:Neighborhood_115",
           "label": "FKT TSIMAITOHASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_115"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_115"
         },
         {
-          "id": "raep:District_116",
+          "id": "raep:Neighborhood_116",
           "label": "FKT VOHIDAHY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_116"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_116"
         },
         {
-          "id": "raep:District_117",
+          "id": "raep:Neighborhood_117",
           "label": "FKT KIRANO FIRAISANTSOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_117"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_117"
         },
         {
-          "id": "raep:District_118",
+          "id": "raep:Neighborhood_118",
           "label": "FKT ANTOKOLAVA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_118"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_118"
         },
         {
-          "id": "raep:District_119",
+          "id": "raep:Neighborhood_119",
           "label": "FKT TSARASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_119"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_119"
         },
         {
-          "id": "raep:District_12",
+          "id": "raep:Neighborhood_12",
           "label": "FKT EZAKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_12"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_12"
         },
         {
-          "id": "raep:District_120",
+          "id": "raep:Neighborhood_120",
           "label": "FKT SAHATSIOTA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_120"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_120"
         },
         {
-          "id": "raep:District_121",
+          "id": "raep:Neighborhood_121",
           "label": "FKT VOHITSOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_121"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_121"
         },
         {
-          "id": "raep:District_122",
+          "id": "raep:Neighborhood_122",
           "label": "FKT ANKIAZOLAHIVATO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_122"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_122"
         },
         {
-          "id": "raep:District_123",
+          "id": "raep:Neighborhood_123",
           "label": "FKT AMPANGABE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_123"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_123"
         },
         {
-          "id": "raep:District_124",
+          "id": "raep:Neighborhood_124",
           "label": "FKT AMBOHIMAHASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_124"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_124"
         },
         {
-          "id": "raep:District_125",
+          "id": "raep:Neighborhood_125",
           "label": "FKT ANKOLA NORD",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_125"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_125"
         },
         {
-          "id": "raep:District_126",
+          "id": "raep:Neighborhood_126",
           "label": "FKT AMBALAMAHASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_126"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_126"
         },
         {
-          "id": "raep:District_127",
+          "id": "raep:Neighborhood_127",
           "label": "FKT AMBOHIDROA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_127"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_127"
         },
         {
-          "id": "raep:District_128",
+          "id": "raep:Neighborhood_128",
           "label": "FKT AMBOHIJAFY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_128"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_128"
         },
         {
-          "id": "raep:District_129",
+          "id": "raep:Neighborhood_129",
           "label": "FKT ALATSINAINY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_129"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_129"
         },
         {
-          "id": "raep:District_13",
+          "id": "raep:Neighborhood_13",
           "label": "FKT ATSINANAMANDA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_13"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_13"
         },
         {
-          "id": "raep:District_130",
+          "id": "raep:Neighborhood_130",
           "label": "FKT MANAMISOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_130"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_130"
         },
         {
-          "id": "raep:District_131",
+          "id": "raep:Neighborhood_131",
           "label": "FKT FENOARIVO II",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_131"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_131"
         },
         {
-          "id": "raep:District_132",
+          "id": "raep:Neighborhood_132",
           "label": "FKT VOHITRARIVO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_132"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_132"
         },
         {
-          "id": "raep:District_133",
+          "id": "raep:Neighborhood_133",
           "label": "FKT IMBATO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_133"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_133"
         },
         {
-          "id": "raep:District_134",
+          "id": "raep:Neighborhood_134",
           "label": "FKT TAMBOHONIERANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_134"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_134"
         },
         {
-          "id": "raep:District_135",
+          "id": "raep:Neighborhood_135",
           "label": "FKT FIEHANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_135"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_135"
         },
         {
-          "id": "raep:District_136",
+          "id": "raep:Neighborhood_136",
           "label": "FKT AMPANGABE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_136"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_136"
         },
         {
-          "id": "raep:District_137",
+          "id": "raep:Neighborhood_137",
           "label": "FKT ANGALAMPONA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_137"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_137"
         },
         {
-          "id": "raep:District_138",
+          "id": "raep:Neighborhood_138",
           "label": "FKT VATANAMASO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_138"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_138"
         },
         {
-          "id": "raep:District_139",
+          "id": "raep:Neighborhood_139",
           "label": "FKT VOHIBOAY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_139"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_139"
         },
         {
-          "id": "raep:District_14",
+          "id": "raep:Neighborhood_14",
           "label": "FKT AMBALAMAHASOA NORD",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_14"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_14"
         },
         {
-          "id": "raep:District_140",
+          "id": "raep:Neighborhood_140",
           "label": "FKT MIARINARIVO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_140"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_140"
         },
         {
-          "id": "raep:District_141",
+          "id": "raep:Neighborhood_141",
           "label": "FKT SOAMANANDRARINY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_141"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_141"
         },
         {
-          "id": "raep:District_142",
+          "id": "raep:Neighborhood_142",
           "label": "FKT AMBALAFENO NAMBOARINA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_142"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_142"
         },
         {
-          "id": "raep:District_143",
+          "id": "raep:Neighborhood_143",
           "label": "FKT NAMOLY EST",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_143"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_143"
         },
         {
-          "id": "raep:District_144",
+          "id": "raep:Neighborhood_144",
           "label": "FKT BEANANA SAHAFATRA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_144"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_144"
         },
         {
-          "id": "raep:District_145",
+          "id": "raep:Neighborhood_145",
           "label": "FKT MAROAKOHO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_145"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_145"
         },
         {
-          "id": "raep:District_146",
+          "id": "raep:Neighborhood_146",
           "label": "FKT BEANANA CENTRE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_146"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_146"
         },
         {
-          "id": "raep:District_147",
+          "id": "raep:Neighborhood_147",
           "label": "FKT VONDROKELY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_147"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_147"
         },
         {
-          "id": "raep:District_148",
+          "id": "raep:Neighborhood_148",
           "label": "FKT KILONJY IAVA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_148"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_148"
         },
         {
-          "id": "raep:District_149",
+          "id": "raep:Neighborhood_149",
           "label": "FKT KILONJY IRAY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_149"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_149"
         },
         {
-          "id": "raep:District_15",
+          "id": "raep:Neighborhood_15",
           "label": "FKT SAHAMASY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_15"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_15"
         },
         {
-          "id": "raep:District_150",
+          "id": "raep:Neighborhood_150",
           "label": "FKT MANAKONY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_150"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_150"
         },
         {
-          "id": "raep:District_151",
+          "id": "raep:Neighborhood_151",
           "label": "FKT MORONARIVO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_151"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_151"
         },
         {
-          "id": "raep:District_152",
+          "id": "raep:Neighborhood_152",
           "label": "FKT MORAFENO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_152"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_152"
         },
         {
-          "id": "raep:District_153",
+          "id": "raep:Neighborhood_153",
           "label": "FKT AMINDRANJAMANONY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_153"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_153"
         },
         {
-          "id": "raep:District_154",
+          "id": "raep:Neighborhood_154",
           "label": "FKT FIVANONA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_154"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_154"
         },
         {
-          "id": "raep:District_155",
+          "id": "raep:Neighborhood_155",
           "label": "FKT NAMOLY MAHAVELO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_155"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_155"
         },
         {
-          "id": "raep:District_156",
+          "id": "raep:Neighborhood_156",
           "label": "FKT MAHASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_156"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_156"
         },
         {
-          "id": "raep:District_157",
+          "id": "raep:Neighborhood_157",
           "label": "FKT NAMOLY OUEST",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_157"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_157"
         },
         {
-          "id": "raep:District_158",
+          "id": "raep:Neighborhood_158",
           "label": "FKT NAMOLY CENTRE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_158"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_158"
         },
         {
-          "id": "raep:District_159",
+          "id": "raep:Neighborhood_159",
           "label": "FKT ITSITO ANKALAMBATO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_159"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_159"
         },
         {
-          "id": "raep:District_16",
+          "id": "raep:Neighborhood_16",
           "label": "FKT ANKOFIKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_16"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_16"
         },
         {
-          "id": "raep:District_160",
+          "id": "raep:Neighborhood_160",
           "label": "FKT TANANARIVOKELY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_160"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_160"
         },
         {
-          "id": "raep:District_161",
+          "id": "raep:Neighborhood_161",
           "label": "FKT ANARA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_161"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_161"
         },
         {
-          "id": "raep:District_162",
+          "id": "raep:Neighborhood_162",
           "label": "FKT SOASERANANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_162"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_162"
         },
         {
-          "id": "raep:District_163",
+          "id": "raep:Neighborhood_163",
           "label": "FKT AMBOHIMANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_163"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_163"
         },
         {
-          "id": "raep:District_164",
+          "id": "raep:Neighborhood_164",
           "label": "FKT SOAMIARADIA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_164"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_164"
         },
         {
-          "id": "raep:District_165",
+          "id": "raep:Neighborhood_165",
           "label": "FKT KIPASE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_165"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_165"
         },
         {
-          "id": "raep:District_166",
+          "id": "raep:Neighborhood_166",
           "label": "FKT SOAVAHINY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_166"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_166"
         },
         {
-          "id": "raep:District_167",
+          "id": "raep:Neighborhood_167",
           "label": "FKT MORARANO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_167"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_167"
         },
         {
-          "id": "raep:District_168",
+          "id": "raep:Neighborhood_168",
           "label": "FKT SOAMAHATAMANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_168"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_168"
         },
         {
-          "id": "raep:District_169",
+          "id": "raep:Neighborhood_169",
           "label": "FKT ITSITO AMBALATSIMIEDIKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_169"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_169"
         },
         {
-          "id": "raep:District_17",
+          "id": "raep:Neighborhood_17",
           "label": "FKT ANDROKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_17"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_17"
         },
         {
-          "id": "raep:District_170",
+          "id": "raep:Neighborhood_170",
           "label": "FKT ISAKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_170"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Neighborhood_170"
         }
       ]
     },
