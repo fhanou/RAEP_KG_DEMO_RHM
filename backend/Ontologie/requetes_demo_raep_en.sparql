@@ -2,111 +2,111 @@ PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 
 # CQ1: Exact inventory of domain classes and instance counts in RAEP-KG
-SELECT ?classe (COUNT(DISTINCT ?individu) AS ?nombre)
+SELECT ?class (COUNT(DISTINCT ?individual) AS ?count)
 WHERE {
-  ?individu rdf:type ?classe .
-  VALUES ?classe {
+  ?individual rdf:type ?class .
+  VALUES ?class {
     raep:Region
-    raep:Commune
-    raep:Quartier
-    raep:Captage
-    raep:StationTraitement
+    raep:Municipality
+    raep:District
+    raep:WaterIntake
+    raep:WaterTreatmentPlant
     raep:Reservoir
-    raep:PointDistribution
-    raep:NoeudHydraulique
-    raep:NoeudJonction
-    raep:Conduite
+    raep:DistributionPoint
+    raep:HydraulicNode
+    raep:JunctionNode
+    raep:Conduit
   }
 }
-GROUP BY ?classe
-ORDER BY DESC(?nombre)
+GROUP BY ?class
+ORDER BY DESC(?count)
 
 PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 # CQ2: Multi-hop downstream reachability & length impacted per storage reservoir
-SELECT ?nomReservoir
-       (COUNT(DISTINCT ?conduite) AS ?nbConduitesAval)
-       (SUM(?longueur) AS ?longueurTotaleMetres)
+SELECT ?reservoirName
+       (COUNT(DISTINCT ?conduit) AS ?downstreamConduitsCount)
+       (SUM(?length) AS ?totalLengthMeters)
 WHERE {
   ?res a raep:Reservoir ;
-       rdfs:label ?nomReservoir .
-  ?res (^raep:noeudAmont/raep:noeudAval)* ?noeud .
-  ?conduite a raep:Conduite ;
-            raep:noeudAmont ?noeud ;
-            raep:longueur ?longueur .
+       rdfs:label ?reservoirName .
+  ?res (^raep:upstreamNode/raep:downstreamNode)* ?node .
+  ?conduit a raep:Conduit ;
+           raep:upstreamNode ?node ;
+           raep:length ?length .
 }
-GROUP BY ?nomReservoir
-ORDER BY DESC(?nbConduitesAval)
+GROUP BY ?reservoirName
+ORDER BY DESC(?downstreamConduitsCount)
 
 PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 # CQ3: Multi-hop downstream conduit reachability from each water treatment plant
-SELECT ?nomStation
-       (COUNT(DISTINCT ?conduite) AS ?nbConduitesAval)
-       (SUM(?longueur) AS ?longueurTotaleMetres)
+SELECT ?plantName
+       (COUNT(DISTINCT ?conduit) AS ?downstreamConduitsCount)
+       (SUM(?length) AS ?totalLengthMeters)
 WHERE {
-  ?station a raep:StationTraitement ;
-           rdfs:label ?nomStation .
-  ?station (^raep:noeudAmont/raep:noeudAval)* ?noeud .
-  ?conduite a raep:Conduite ;
-            raep:noeudAmont ?noeud ;
-            raep:longueur ?longueur .
+  ?plant a raep:WaterTreatmentPlant ;
+         rdfs:label ?plantName .
+  ?plant (^raep:upstreamNode/raep:downstreamNode)* ?node .
+  ?conduit a raep:Conduit ;
+           raep:upstreamNode ?node ;
+           raep:length ?length .
 }
-GROUP BY ?nomStation
-ORDER BY DESC(?nbConduitesAval)
+GROUP BY ?plantName
+ORDER BY DESC(?downstreamConduitsCount)
 
 PREFIX raep:    <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 
 # CQ4: High-degree topological hubs (degree >= 3) across decomposed vertices
-SELECT ?idNoeud ?typeSommet ?estJonctionCreee ?degreTotal ?degreEntrant ?degreSortant ?elevation
+SELECT ?nodeId ?nodeType ?isCreatedJunction ?totalDegree ?inDegree ?outDegree ?elevation
 WHERE {
-  ?noeud dcterms:identifier ?idNoeud ;
-         raep:typeNoeud ?typeSommet ;
-         raep:estJonctionCreee ?estJonctionCreee ;
-         raep:degreConnectivite ?degreTotal ;
-         raep:degreEntrant ?degreEntrant ;
-         raep:degreSortant ?degreSortant .
-  OPTIONAL { ?noeud raep:elevation ?elevation . }
-  FILTER(?degreTotal >= 3)
+  ?node dcterms:identifier ?nodeId ;
+        raep:nodeType ?nodeType ;
+        raep:isCreatedJunction ?isCreatedJunction ;
+        raep:connectivityDegree ?totalDegree ;
+        raep:inDegree ?inDegree ;
+        raep:outDegree ?outDegree .
+  OPTIONAL { ?node raep:elevation ?elevation . }
+  FILTER(?totalDegree >= 3)
 }
-ORDER BY DESC(?degreTotal) ?idNoeud
+ORDER BY DESC(?totalDegree) ?nodeId
 LIMIT 50
 
 PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
 
 # CQ5: Conduit orientation rule breakdown, cumulative length, and average elevation drop
-SELECT ?regleOrientation
-       (COUNT(DISTINCT ?c) AS ?nbConduites)
-       (SUM(?longueur) AS ?longueurTotaleM)
-       (AVG(?pente) AS ?deniveleMoyenM)
+SELECT ?orientationRule
+       (COUNT(DISTINCT ?c) AS ?conduitsCount)
+       (SUM(?length) AS ?totalLengthMeters)
+       (AVG(?drop) AS ?avgElevationDropMeters)
 WHERE {
-  ?c a raep:Conduite ;
-     raep:sensOrientation ?regleOrientation ;
-     raep:longueur ?longueur ;
-     raep:pente ?pente .
+  ?c a raep:Conduit ;
+     raep:orientationRule ?orientationRule ;
+     raep:length ?length ;
+     raep:elevationDrop ?drop .
 }
-GROUP BY ?regleOrientation
-ORDER BY DESC(?nbConduites)
+GROUP BY ?orientationRule
+ORDER BY DESC(?conduitsCount)
 
 PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 
 # CQ6: Territorial distribution points and served population aggregated by municipality
-SELECT ?nomCommune
-       (COUNT(DISTINCT ?pt) AS ?nbPointsDistribution)
-       (SUM(COALESCE(?pop, 0)) AS ?populationDesservie)
+SELECT ?municipalityName
+       (COUNT(DISTINCT ?pt) AS ?distributionPointsCount)
+       (SUM(COALESCE(?pop, 0)) AS ?servedPopulation)
 WHERE {
-  ?pt a raep:PointDistribution ;
-      raep:seSitueDans ?quartier .
-  ?quartier raep:appartientACommune ?commune .
-  ?commune rdfs:label ?nomCommune .
+  ?pt a raep:DistributionPoint ;
+      raep:isLocatedIn ?district .
+  ?district raep:belongsToMunicipality ?municipality .
+  ?municipality rdfs:label ?municipalityName .
   OPTIONAL { ?pt raep:population ?pop . }
 }
-GROUP BY ?nomCommune
-ORDER BY DESC(?nbPointsDistribution)
+GROUP BY ?municipalityName
+ORDER BY DESC(?distributionPointsCount)
 LIMIT 30
 
 PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
@@ -115,15 +115,15 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX geo:  <http://www.opengis.net/ont/geosparql#>
 
 # CQ7: Extract OGC CRS84 WKT geometries for core infrastructure and junctions
-SELECT ?ouvrage ?typeOuvrage ?nom ?wkt
+SELECT ?asset ?assetType ?name ?wkt
 WHERE {
-  ?ouvrage rdf:type ?type ;
-           rdfs:label ?nom ;
-           geo:hasGeometry/geo:asWKT ?wkt .
-  FILTER (?type IN (raep:Reservoir, raep:StationTraitement, raep:Conduite, raep:NoeudJonction))
-  BIND(STRAFTER(STR(?type), "raep-rhm/") AS ?typeOuvrage)
+  ?asset rdf:type ?type ;
+         rdfs:label ?name ;
+         geo:hasGeometry/geo:asWKT ?wkt .
+  FILTER (?type IN (raep:Reservoir, raep:WaterTreatmentPlant, raep:Conduit, raep:JunctionNode))
+  BIND(STRAFTER(STR(?type), "raep-rhm/") AS ?assetType)
 }
-ORDER BY DESC(?typeOuvrage) ?nom
+ORDER BY DESC(?assetType) ?name
 
 PREFIX raep:    <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
 PREFIX s4watr:  <https://saref.etsi.org/saref4watr/>
@@ -131,9 +131,9 @@ PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX dcterms: <http://purl.org/dc/terms/>
 
 # CQ8: Interoperable query leveraging RDFS alignment with ETSI SAREF4WATR
-SELECT ?sarefClasse (COUNT(DISTINCT ?actif) AS ?nbActifs)
+SELECT ?sarefClass (COUNT(DISTINCT ?asset) AS ?assetCount)
 WHERE {
-  VALUES ?sarefClasse {
+  VALUES ?sarefClass {
     s4watr:Pipe
     s4watr:Tank
     s4watr:TreatmentPlant
@@ -141,9 +141,9 @@ WHERE {
     s4watr:WaterAsset
     s4watr:WaterInfrastructure
   }
-  ?raepClasse rdfs:subClassOf* ?sarefClasse .
-  ?actif a ?raepClasse ;
+  ?raepClass rdfs:subClassOf* ?sarefClass .
+  ?asset a ?raepClass ;
          dcterms:identifier ?id .
 }
-GROUP BY ?sarefClasse
-ORDER BY DESC(?nbActifs)
+GROUP BY ?sarefClass
+ORDER BY DESC(?assetCount)

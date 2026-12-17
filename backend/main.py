@@ -41,36 +41,36 @@ SCHEMA_PREFIX = "https://schema.org/"
 
 MCD_CLASS_IDS = {
     "raep:Region",
-    "raep:Commune",
-    "raep:Quartier",
-    "raep:Captage",
-    "raep:StationTraitement",
+    "raep:Municipality",
+    "raep:District",
+    "raep:WaterIntake",
+    "raep:WaterTreatmentPlant",
     "raep:Reservoir",
-    "raep:PointDistribution",
-    "raep:NoeudHydraulique",
-    "raep:NoeudJonction",
-    "raep:Conduite",
+    "raep:DistributionPoint",
+    "raep:HydraulicNode",
+    "raep:JunctionNode",
+    "raep:Conduit",
 }
 
 MCD_CLASS_GROUPS = {
     "group:HydraulicInfrastructure": {
         "label": "Hydraulic Infrastructure (SAREF4WATR / GeoSPARQL)",
         "children": [
-            "raep:Captage",
-            "raep:StationTraitement",
+            "raep:WaterIntake",
+            "raep:WaterTreatmentPlant",
             "raep:Reservoir",
-            "raep:PointDistribution",
-            "raep:NoeudHydraulique",
-            "raep:NoeudJonction",
-            "raep:Conduite",
+            "raep:DistributionPoint",
+            "raep:HydraulicNode",
+            "raep:JunctionNode",
+            "raep:Conduit",
         ],
     },
     "group:AdministrativeDivisions": {
         "label": "Administrative Divisions (Schema.org / GeoSPARQL)",
         "children": [
             "raep:Region",
-            "raep:Commune",
-            "raep:Quartier",
+            "raep:Municipality",
+            "raep:District",
         ],
     },
 }
@@ -79,27 +79,27 @@ MCD_OBJECT_PROPERTY_GROUPS = {
     "group:NetworkTopology": {
         "label": "Network Topology & Hydraulic Flow",
         "children": [
-            "raep:noeudAmont",
-            "raep:estNoeudAmontDe",
-            "raep:noeudAval",
-            "raep:estNoeudAvalDe",
-            "raep:connecteA",
-            "raep:alimente",
-            "raep:estAlimentePar",
-            "raep:transfereVersReservoir",
-            "raep:recoitTransfertDeReservoir",
+            "raep:upstreamNode",
+            "raep:isUpstreamNodeOf",
+            "raep:downstreamNode",
+            "raep:isDownstreamNodeOf",
+            "raep:connectedTo",
+            "raep:supplies",
+            "raep:isSuppliedBy",
+            "raep:transfersToReservoir",
+            "raep:receivesTransferFromReservoir",
         ],
     },
     "group:SpatialContainment": {
         "label": "Spatial & Administrative Containment (GeoSPARQL)",
         "children": [
             "geo:hasGeometry",
-            "raep:seSitueDans",
-            "raep:contientInfrastructure",
-            "raep:appartientACommune",
-            "raep:contientQuartier",
-            "raep:appartientARegion",
-            "raep:contientCommune",
+            "raep:isLocatedIn",
+            "raep:containsInfrastructure",
+            "raep:belongsToMunicipality",
+            "raep:containsDistrict",
+            "raep:belongsToRegion",
+            "raep:containsMunicipality",
         ],
     },
 }
@@ -109,18 +109,18 @@ MCD_DATA_PROPERTY_GROUPS = {
         "label": "Conduits (Decomposed Edges)",
         "children": [
             "dcterms:identifier",
-            "raep:nomConduit",
-            "raep:roleConduite",
-            "raep:idOrigine",
-            "raep:ordreSegment",
-            "raep:longueur",
-            "raep:diametreNominal",
-            "raep:materiau",
-            "raep:rugosite",
-            "raep:zDebut",
-            "raep:zFin",
-            "raep:pente",
-            "raep:sensOrientation",
+            "raep:conduitName",
+            "raep:conduitRole",
+            "raep:originalSegmentId",
+            "raep:segmentOrder",
+            "raep:length",
+            "raep:nominalDiameter",
+            "raep:material",
+            "raep:roughness",
+            "raep:zStart",
+            "raep:zEnd",
+            "raep:elevationDrop",
+            "raep:orientationRule",
             "geo:asWKT",
         ],
     },
@@ -128,17 +128,17 @@ MCD_DATA_PROPERTY_GROUPS = {
         "label": "Network Nodes & Facilities",
         "children": [
             "dcterms:identifier",
-            "raep:typeNoeud",
-            "raep:estJonctionCreee",
+            "raep:nodeType",
+            "raep:isCreatedJunction",
             "raep:elevation",
-            "raep:degreConnectivite",
-            "raep:degreEntrant",
-            "raep:degreSortant",
-            "raep:debit",
-            "raep:capacite",
+            "raep:connectivityDegree",
+            "raep:inDegree",
+            "raep:outDegree",
+            "raep:flowRate",
+            "raep:capacity",
             "raep:volumeM3",
-            "raep:referenceBorne",
-            "raep:typeOuvrage",
+            "raep:utilityReference",
+            "raep:facilityType",
             "geo:asWKT",
         ],
     },
@@ -146,8 +146,8 @@ MCD_DATA_PROPERTY_GROUPS = {
         "label": "Administrative Divisions",
         "children": [
             "dcterms:identifier",
-            "raep:codeCommune",
-            "raep:codeQuartier",
+            "raep:municipalityCode",
+            "raep:districtCode",
             "raep:population",
             "geo:asWKT",
         ],
@@ -178,15 +178,15 @@ ONTOLOGY_QUERIES = {
               ?individual rdf:type ?class .
               VALUES ?class {
                 raep:Region
-                raep:Commune
-                raep:Quartier
-                raep:Captage
-                raep:StationTraitement
+                raep:Municipality
+                raep:District
+                raep:WaterIntake
+                raep:WaterTreatmentPlant
                 raep:Reservoir
-                raep:PointDistribution
-                raep:NoeudHydraulique
-                raep:NoeudJonction
-                raep:Conduite
+                raep:DistributionPoint
+                raep:HydraulicNode
+                raep:JunctionNode
+                raep:Conduit
               }
             }
             GROUP BY ?class
@@ -199,17 +199,17 @@ ONTOLOGY_QUERIES = {
         "sparql": """
             PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
             PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-            SELECT ?reservoirName (COUNT(DISTINCT ?conduite) AS ?downstreamPipes) (SUM(?length) AS ?totalLengthM)
+            SELECT ?reservoirName (COUNT(DISTINCT ?conduit) AS ?downstreamConduits) (SUM(?length) AS ?totalLengthM)
             WHERE {
               ?res a raep:Reservoir ;
                    rdfs:label ?reservoirName .
-              ?res (^raep:noeudAmont/raep:noeudAval)* ?noeud .
-              ?conduite a raep:Conduite ;
-                        raep:noeudAmont ?noeud ;
-                        raep:longueur ?length .
+              ?res (^raep:upstreamNode/raep:downstreamNode)* ?node .
+              ?conduit a raep:Conduit ;
+                       raep:upstreamNode ?node ;
+                       raep:length ?length .
             }
             GROUP BY ?reservoirName
-            ORDER BY DESC(?downstreamPipes)
+            ORDER BY DESC(?downstreamConduits)
         """,
     },
     "treatment_plants": {
@@ -218,17 +218,17 @@ ONTOLOGY_QUERIES = {
         "sparql": """
             PREFIX raep: <http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/>
             PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-            SELECT ?plantName (COUNT(DISTINCT ?conduite) AS ?downstreamPipes) (SUM(?length) AS ?totalLengthM)
+            SELECT ?plantName (COUNT(DISTINCT ?conduit) AS ?downstreamConduits) (SUM(?length) AS ?totalLengthM)
             WHERE {
-              ?plant a raep:StationTraitement ;
+              ?plant a raep:WaterTreatmentPlant ;
                      rdfs:label ?plantName .
-              ?plant (^raep:noeudAmont/raep:noeudAval)* ?noeud .
-              ?conduite a raep:Conduite ;
-                        raep:noeudAmont ?noeud ;
-                        raep:longueur ?length .
+              ?plant (^raep:upstreamNode/raep:downstreamNode)* ?node .
+              ?conduit a raep:Conduit ;
+                       raep:upstreamNode ?node ;
+                       raep:length ?length .
             }
             GROUP BY ?plantName
-            ORDER BY DESC(?downstreamPipes)
+            ORDER BY DESC(?downstreamConduits)
         """,
     },
     "geometries": {
@@ -244,7 +244,7 @@ ONTOLOGY_QUERIES = {
               ?infrastructure rdf:type ?type ;
                               rdfs:label ?name ;
                               geo:hasGeometry/geo:asWKT ?wkt .
-              FILTER (?type IN (raep:Reservoir, raep:StationTraitement, raep:Conduite, raep:NoeudJonction))
+              FILTER (?type IN (raep:Reservoir, raep:WaterTreatmentPlant, raep:Conduit, raep:JunctionNode))
             }
             ORDER BY ?type ?name
         """,

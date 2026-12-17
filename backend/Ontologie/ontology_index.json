@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T07:21:17",
-  "source": "RAEP-KG (Decomposed Graph + OGC CRS84 + SAREF4WATR)",
+  "generated_at": "2026-12-17T16:46:27",
+  "source": "RAEP-KG (Decomposed Graph + OGC CRS84 + SAREF4WATR, Network Only)",
   "crs": "OGC:CRS84 / EPSG:4326",
   "triple_count": 110105,
   "class_counts": [
@@ -9,19 +9,19 @@
       "nombre": 1
     },
     {
-      "classe": "raep:Commune",
+      "classe": "raep:Municipality",
       "nombre": 92
     },
     {
-      "classe": "raep:Quartier",
+      "classe": "raep:District",
       "nombre": 787
     },
     {
-      "classe": "raep:Captage",
+      "classe": "raep:WaterIntake",
       "nombre": 8
     },
     {
-      "classe": "raep:StationTraitement",
+      "classe": "raep:WaterTreatmentPlant",
       "nombre": 3
     },
     {
@@ -29,19 +29,19 @@
       "nombre": 6
     },
     {
-      "classe": "raep:PointDistribution",
+      "classe": "raep:DistributionPoint",
       "nombre": 11226
     },
     {
-      "classe": "raep:NoeudHydraulique",
+      "classe": "raep:HydraulicNode",
       "nombre": 424
     },
     {
-      "classe": "raep:NoeudJonction",
+      "classe": "raep:JunctionNode",
       "nombre": 178
     },
     {
-      "classe": "raep:Conduite",
+      "classe": "raep:Conduit",
       "nombre": 702
     }
   ],
@@ -60,889 +60,889 @@
       ]
     },
     {
-      "class": "raep:Commune",
+      "class": "raep:Municipality",
       "label": "Municipality",
       "group": "AdministrativeDivisions",
       "count": 92,
       "individuals": [
         {
-          "id": "raep:Commune_1",
+          "id": "raep:Municipality_1",
           "label": "AMBALAVAO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_1"
         },
         {
-          "id": "raep:Commune_10",
+          "id": "raep:Municipality_10",
           "label": "ANKARAMENA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_10"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_10"
         },
         {
-          "id": "raep:Commune_11",
+          "id": "raep:Municipality_11",
           "label": "BESOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_11"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_11"
         },
         {
-          "id": "raep:Commune_12",
+          "id": "raep:Municipality_12",
           "label": "FENOARIVO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_12"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_12"
         },
         {
-          "id": "raep:Commune_13",
+          "id": "raep:Municipality_13",
           "label": "MAHAZONY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_13"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_13"
         },
         {
-          "id": "raep:Commune_14",
+          "id": "raep:Municipality_14",
           "label": "MANAMISOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_14"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_14"
         },
         {
-          "id": "raep:Commune_15",
+          "id": "raep:Municipality_15",
           "label": "NASANDRATRONY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_15"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_15"
         },
         {
-          "id": "raep:Commune_16",
+          "id": "raep:Municipality_16",
           "label": "MIARINARIVO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_16"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_16"
         },
         {
-          "id": "raep:Commune_17",
+          "id": "raep:Municipality_17",
           "label": "SENDRISOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_17"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_17"
         },
         {
-          "id": "raep:Commune_18",
+          "id": "raep:Municipality_18",
           "label": "VOHITSAOKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_18"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_18"
         },
         {
-          "id": "raep:Commune_19",
+          "id": "raep:Municipality_19",
           "label": "NAMOLY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_19"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_19"
         },
         {
-          "id": "raep:Commune_2",
+          "id": "raep:Municipality_2",
           "label": "AMBINANINDOVOKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_2"
         },
         {
-          "id": "raep:Commune_20",
+          "id": "raep:Municipality_20",
           "label": "VOLAMENA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_20"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_20"
         },
         {
-          "id": "raep:Commune_21",
+          "id": "raep:Municipality_21",
           "label": "IARINTSENA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_21"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_21"
         },
         {
-          "id": "raep:Commune_22",
+          "id": "raep:Municipality_22",
           "label": "AMBALAKINDRESY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_22"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_22"
         },
         {
-          "id": "raep:Commune_23",
+          "id": "raep:Municipality_23",
           "label": "SOATANANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_23"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_23"
         },
         {
-          "id": "raep:Commune_24",
+          "id": "raep:Municipality_24",
           "label": "AMBATOSOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_24"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_24"
         },
         {
-          "id": "raep:Commune_25",
+          "id": "raep:Municipality_25",
           "label": "AMBALAMIDERA AMBOHIMANANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_25"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_25"
         },
         {
-          "id": "raep:Commune_26",
+          "id": "raep:Municipality_26",
           "label": "AMBOHIMAHASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_26"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_26"
         },
         {
-          "id": "raep:Commune_27",
+          "id": "raep:Municipality_27",
           "label": "AMBOHINAMBOARINA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_27"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_27"
         },
         {
-          "id": "raep:Commune_28",
+          "id": "raep:Municipality_28",
           "label": "AMPITANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_28"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_28"
         },
         {
-          "id": "raep:Commune_29",
+          "id": "raep:Municipality_29",
           "label": "ANKERANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_29"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_29"
         },
         {
-          "id": "raep:Commune_3",
+          "id": "raep:Municipality_3",
           "label": "AMBINANIROA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_3"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_3"
         },
         {
-          "id": "raep:Commune_30",
+          "id": "raep:Municipality_30",
           "label": "BEFETA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_30"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_30"
         },
         {
-          "id": "raep:Commune_31",
+          "id": "raep:Municipality_31",
           "label": "CAMP ROBIN",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_31"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_31"
         },
         {
-          "id": "raep:Commune_32",
+          "id": "raep:Municipality_32",
           "label": "ISAKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_32"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_32"
         },
         {
-          "id": "raep:Commune_33",
+          "id": "raep:Municipality_33",
           "label": "IKALALAO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_33"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_33"
         },
         {
-          "id": "raep:Commune_34",
+          "id": "raep:Municipality_34",
           "label": "MORAFENO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_34"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_34"
         },
         {
-          "id": "raep:Commune_35",
+          "id": "raep:Municipality_35",
           "label": "SAHATONA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_35"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_35"
         },
         {
-          "id": "raep:Commune_36",
+          "id": "raep:Municipality_36",
           "label": "SAHAVE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_36"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_36"
         },
         {
-          "id": "raep:Commune_37",
+          "id": "raep:Municipality_37",
           "label": "VOHIPOSA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_37"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_37"
         },
         {
-          "id": "raep:Commune_38",
+          "id": "raep:Municipality_38",
           "label": "VOHITRARIVO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_38"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_38"
         },
         {
-          "id": "raep:Commune_39",
+          "id": "raep:Municipality_39",
           "label": "ANKAFINA TSARAFIDY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_39"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_39"
         },
         {
-          "id": "raep:Commune_4",
+          "id": "raep:Municipality_4",
           "label": "AMBOHIMAHAMASINA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_4"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_4"
         },
         {
-          "id": "raep:Commune_40",
+          "id": "raep:Municipality_40",
           "label": "FIADANANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_40"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_40"
         },
         {
-          "id": "raep:Commune_41",
+          "id": "raep:Municipality_41",
           "label": "MANANDROY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_41"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_41"
         },
         {
-          "id": "raep:Commune_42",
+          "id": "raep:Municipality_42",
           "label": "FIANARANTSOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_42"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_42"
         },
         {
-          "id": "raep:Commune_43",
+          "id": "raep:Municipality_43",
           "label": "AMBATOMAINTY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_43"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_43"
         },
         {
-          "id": "raep:Commune_44",
+          "id": "raep:Municipality_44",
           "label": "FITAMPITO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_44"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_44"
         },
         {
-          "id": "raep:Commune_45",
+          "id": "raep:Municipality_45",
           "label": "IKALAMAVONY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_45"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_45"
         },
         {
-          "id": "raep:Commune_46",
+          "id": "raep:Municipality_46",
           "label": "MANGIDY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_46"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_46"
         },
         {
-          "id": "raep:Commune_47",
+          "id": "raep:Municipality_47",
           "label": "TANAMARINA SAKAY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_47"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_47"
         },
         {
-          "id": "raep:Commune_48",
+          "id": "raep:Municipality_48",
           "label": "SOLILA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_48"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_48"
         },
         {
-          "id": "raep:Commune_49",
+          "id": "raep:Municipality_49",
           "label": "TANAMARINA BEKISOPA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_49"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_49"
         },
         {
-          "id": "raep:Commune_5",
+          "id": "raep:Municipality_5",
           "label": "KIRANO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_5"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_5"
         },
         {
-          "id": "raep:Commune_50",
+          "id": "raep:Municipality_50",
           "label": "TSITONDROINA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_50"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_50"
         },
         {
-          "id": "raep:Commune_51",
+          "id": "raep:Municipality_51",
           "label": "AMBALAMIDERA II",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_51"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_51"
         },
         {
-          "id": "raep:Commune_52",
+          "id": "raep:Municipality_52",
           "label": "AMBONDRONA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_52"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_52"
         },
         {
-          "id": "raep:Commune_53",
+          "id": "raep:Municipality_53",
           "label": "ANDOHARANOMAITSO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_53"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_53"
         },
         {
-          "id": "raep:Commune_54",
+          "id": "raep:Municipality_54",
           "label": "ANJOMA ITSARA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_54"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_54"
         },
         {
-          "id": "raep:Commune_55",
+          "id": "raep:Municipality_55",
           "label": "ANKARINARIVO MANIRISOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_55"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_55"
         },
         {
-          "id": "raep:Commune_56",
+          "id": "raep:Municipality_56",
           "label": "FANJAKANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_56"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_56"
         },
         {
-          "id": "raep:Commune_57",
+          "id": "raep:Municipality_57",
           "label": "IAVONOMBY VOHIBOLA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_57"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_57"
         },
         {
-          "id": "raep:Commune_58",
+          "id": "raep:Municipality_58",
           "label": "ISORANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_58"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_58"
         },
         {
-          "id": "raep:Commune_59",
+          "id": "raep:Municipality_59",
           "label": "ANDREAMALAMA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_59"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_59"
         },
         {
-          "id": "raep:Commune_6",
+          "id": "raep:Municipality_6",
           "label": "AMBOHIMANDROSO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_6"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_6"
         },
         {
-          "id": "raep:Commune_60",
+          "id": "raep:Municipality_60",
           "label": "SAFATA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_60"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_60"
         },
         {
-          "id": "raep:Commune_61",
+          "id": "raep:Municipality_61",
           "label": "ALAKAMISY AMBOHIMAHA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_61"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_61"
         },
         {
-          "id": "raep:Commune_62",
+          "id": "raep:Municipality_62",
           "label": "ALATSINAINY IALAMARINA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_62"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_62"
         },
         {
-          "id": "raep:Commune_63",
+          "id": "raep:Municipality_63",
           "label": "AMBALAKELY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_63"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_63"
         },
         {
-          "id": "raep:Commune_64",
+          "id": "raep:Municipality_64",
           "label": "AMBALAMAHASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_64"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_64"
         },
         {
-          "id": "raep:Commune_65",
+          "id": "raep:Municipality_65",
           "label": "ANDRAINJATO CENTRE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_65"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_65"
         },
         {
-          "id": "raep:Commune_66",
+          "id": "raep:Municipality_66",
           "label": "ANDRAINJATO EST",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_66"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_66"
         },
         {
-          "id": "raep:Commune_67",
+          "id": "raep:Municipality_67",
           "label": "ANDROY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_67"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_67"
         },
         {
-          "id": "raep:Commune_68",
+          "id": "raep:Municipality_68",
           "label": "FANDRANDAVA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_68"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_68"
         },
         {
-          "id": "raep:Commune_69",
+          "id": "raep:Municipality_69",
           "label": "IALANANINDRO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_69"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_69"
         },
         {
-          "id": "raep:Commune_7",
+          "id": "raep:Municipality_7",
           "label": "ANDRAINJATO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_7"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_7"
         },
         {
-          "id": "raep:Commune_70",
+          "id": "raep:Municipality_70",
           "label": "MAHATSINJONY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_70"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_70"
         },
         {
-          "id": "raep:Commune_71",
+          "id": "raep:Municipality_71",
           "label": "SAHAMBAVY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_71"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_71"
         },
         {
-          "id": "raep:Commune_72",
+          "id": "raep:Municipality_72",
           "label": "IVOAMBA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_72"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_72"
         },
         {
-          "id": "raep:Commune_73",
+          "id": "raep:Municipality_73",
           "label": "VINANINORO ANDREFANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_73"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_73"
         },
         {
-          "id": "raep:Commune_74",
+          "id": "raep:Municipality_74",
           "label": "AMPATSY AMPANGABE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_74"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_74"
         },
         {
-          "id": "raep:Commune_75",
+          "id": "raep:Municipality_75",
           "label": "TAINDAMBO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_75"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_75"
         },
         {
-          "id": "raep:Commune_76",
+          "id": "raep:Municipality_76",
           "label": "ANDRANOMIDITRA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_76"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_76"
         },
         {
-          "id": "raep:Commune_77",
+          "id": "raep:Municipality_77",
           "label": "ANDRANOVORIVATO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_77"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_77"
         },
         {
-          "id": "raep:Commune_78",
+          "id": "raep:Municipality_78",
           "label": "MAHADITRA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_78"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_78"
         },
         {
-          "id": "raep:Commune_79",
+          "id": "raep:Municipality_79",
           "label": "MAHASOABE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_79"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_79"
         },
         {
-          "id": "raep:Commune_8",
+          "id": "raep:Municipality_8",
           "label": "MAHAZOARIVO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_8"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_8"
         },
         {
-          "id": "raep:Commune_80",
+          "id": "raep:Municipality_80",
           "label": "MANEVA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_80"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_80"
         },
         {
-          "id": "raep:Commune_81",
+          "id": "raep:Municipality_81",
           "label": "SOAINDRANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Commune_81"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Municipality_81"
         }
       ]
     },
     {
-      "class": "raep:Quartier",
+      "class": "raep:District",
       "label": "District (Fokontany)",
       "group": "AdministrativeDivisions",
       "count": 787,
       "individuals": [
         {
-          "id": "raep:Quartier_1",
+          "id": "raep:District_1",
           "label": "FKT TSARANORO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_1"
         },
         {
-          "id": "raep:Quartier_10",
+          "id": "raep:District_10",
           "label": "FKT AMBOHITSOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_10"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_10"
         },
         {
-          "id": "raep:Quartier_100",
+          "id": "raep:District_100",
           "label": "FKT FIVANONA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_100"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_100"
         },
         {
-          "id": "raep:Quartier_101",
+          "id": "raep:District_101",
           "label": "FKT TAMIA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_101"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_101"
         },
         {
-          "id": "raep:Quartier_102",
+          "id": "raep:District_102",
           "label": "FKT VINANY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_102"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_102"
         },
         {
-          "id": "raep:Quartier_103",
+          "id": "raep:District_103",
           "label": "FKT MANANDRAMBATO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_103"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_103"
         },
         {
-          "id": "raep:Quartier_104",
+          "id": "raep:District_104",
           "label": "FKT IHARIHARY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_104"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_104"
         },
         {
-          "id": "raep:Quartier_105",
+          "id": "raep:District_105",
           "label": "FKT SAKAVIRO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_105"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_105"
         },
         {
-          "id": "raep:Quartier_106",
+          "id": "raep:District_106",
           "label": "FKT FIRAISANTSOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_106"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_106"
         },
         {
-          "id": "raep:Quartier_107",
+          "id": "raep:District_107",
           "label": "FKT MIARAMANDROSO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_107"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_107"
         },
         {
-          "id": "raep:Quartier_108",
+          "id": "raep:District_108",
           "label": "FKT TANANOMBY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_108"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_108"
         },
         {
-          "id": "raep:Quartier_109",
+          "id": "raep:District_109",
           "label": "FKT ANJA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_109"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_109"
         },
         {
-          "id": "raep:Quartier_11",
+          "id": "raep:District_11",
           "label": "FKT ALATSINAINY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_11"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_11"
         },
         {
-          "id": "raep:Quartier_110",
+          "id": "raep:District_110",
           "label": "FKT MANAMPY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_110"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_110"
         },
         {
-          "id": "raep:Quartier_111",
+          "id": "raep:District_111",
           "label": "FKT LALANGINA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_111"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_111"
         },
         {
-          "id": "raep:Quartier_112",
+          "id": "raep:District_112",
           "label": "FKT AMBALAVAO HODITAVY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_112"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_112"
         },
         {
-          "id": "raep:Quartier_113",
+          "id": "raep:District_113",
           "label": "FKT FIHAIHANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_113"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_113"
         },
         {
-          "id": "raep:Quartier_114",
+          "id": "raep:District_114",
           "label": "FKT MANAMIHANDRO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_114"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_114"
         },
         {
-          "id": "raep:Quartier_115",
+          "id": "raep:District_115",
           "label": "FKT TSIMAITOHASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_115"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_115"
         },
         {
-          "id": "raep:Quartier_116",
+          "id": "raep:District_116",
           "label": "FKT VOHIDAHY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_116"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_116"
         },
         {
-          "id": "raep:Quartier_117",
+          "id": "raep:District_117",
           "label": "FKT KIRANO FIRAISANTSOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_117"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_117"
         },
         {
-          "id": "raep:Quartier_118",
+          "id": "raep:District_118",
           "label": "FKT ANTOKOLAVA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_118"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_118"
         },
         {
-          "id": "raep:Quartier_119",
+          "id": "raep:District_119",
           "label": "FKT TSARASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_119"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_119"
         },
         {
-          "id": "raep:Quartier_12",
+          "id": "raep:District_12",
           "label": "FKT EZAKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_12"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_12"
         },
         {
-          "id": "raep:Quartier_120",
+          "id": "raep:District_120",
           "label": "FKT SAHATSIOTA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_120"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_120"
         },
         {
-          "id": "raep:Quartier_121",
+          "id": "raep:District_121",
           "label": "FKT VOHITSOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_121"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_121"
         },
         {
-          "id": "raep:Quartier_122",
+          "id": "raep:District_122",
           "label": "FKT ANKIAZOLAHIVATO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_122"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_122"
         },
         {
-          "id": "raep:Quartier_123",
+          "id": "raep:District_123",
           "label": "FKT AMPANGABE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_123"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_123"
         },
         {
-          "id": "raep:Quartier_124",
+          "id": "raep:District_124",
           "label": "FKT AMBOHIMAHASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_124"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_124"
         },
         {
-          "id": "raep:Quartier_125",
+          "id": "raep:District_125",
           "label": "FKT ANKOLA NORD",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_125"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_125"
         },
         {
-          "id": "raep:Quartier_126",
+          "id": "raep:District_126",
           "label": "FKT AMBALAMAHASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_126"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_126"
         },
         {
-          "id": "raep:Quartier_127",
+          "id": "raep:District_127",
           "label": "FKT AMBOHIDROA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_127"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_127"
         },
         {
-          "id": "raep:Quartier_128",
+          "id": "raep:District_128",
           "label": "FKT AMBOHIJAFY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_128"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_128"
         },
         {
-          "id": "raep:Quartier_129",
+          "id": "raep:District_129",
           "label": "FKT ALATSINAINY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_129"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_129"
         },
         {
-          "id": "raep:Quartier_13",
+          "id": "raep:District_13",
           "label": "FKT ATSINANAMANDA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_13"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_13"
         },
         {
-          "id": "raep:Quartier_130",
+          "id": "raep:District_130",
           "label": "FKT MANAMISOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_130"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_130"
         },
         {
-          "id": "raep:Quartier_131",
+          "id": "raep:District_131",
           "label": "FKT FENOARIVO II",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_131"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_131"
         },
         {
-          "id": "raep:Quartier_132",
+          "id": "raep:District_132",
           "label": "FKT VOHITRARIVO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_132"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_132"
         },
         {
-          "id": "raep:Quartier_133",
+          "id": "raep:District_133",
           "label": "FKT IMBATO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_133"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_133"
         },
         {
-          "id": "raep:Quartier_134",
+          "id": "raep:District_134",
           "label": "FKT TAMBOHONIERANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_134"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_134"
         },
         {
-          "id": "raep:Quartier_135",
+          "id": "raep:District_135",
           "label": "FKT FIEHANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_135"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_135"
         },
         {
-          "id": "raep:Quartier_136",
+          "id": "raep:District_136",
           "label": "FKT AMPANGABE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_136"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_136"
         },
         {
-          "id": "raep:Quartier_137",
+          "id": "raep:District_137",
           "label": "FKT ANGALAMPONA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_137"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_137"
         },
         {
-          "id": "raep:Quartier_138",
+          "id": "raep:District_138",
           "label": "FKT VATANAMASO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_138"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_138"
         },
         {
-          "id": "raep:Quartier_139",
+          "id": "raep:District_139",
           "label": "FKT VOHIBOAY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_139"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_139"
         },
         {
-          "id": "raep:Quartier_14",
+          "id": "raep:District_14",
           "label": "FKT AMBALAMAHASOA NORD",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_14"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_14"
         },
         {
-          "id": "raep:Quartier_140",
+          "id": "raep:District_140",
           "label": "FKT MIARINARIVO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_140"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_140"
         },
         {
-          "id": "raep:Quartier_141",
+          "id": "raep:District_141",
           "label": "FKT SOAMANANDRARINY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_141"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_141"
         },
         {
-          "id": "raep:Quartier_142",
+          "id": "raep:District_142",
           "label": "FKT AMBALAFENO NAMBOARINA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_142"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_142"
         },
         {
-          "id": "raep:Quartier_143",
+          "id": "raep:District_143",
           "label": "FKT NAMOLY EST",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_143"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_143"
         },
         {
-          "id": "raep:Quartier_144",
+          "id": "raep:District_144",
           "label": "FKT BEANANA SAHAFATRA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_144"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_144"
         },
         {
-          "id": "raep:Quartier_145",
+          "id": "raep:District_145",
           "label": "FKT MAROAKOHO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_145"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_145"
         },
         {
-          "id": "raep:Quartier_146",
+          "id": "raep:District_146",
           "label": "FKT BEANANA CENTRE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_146"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_146"
         },
         {
-          "id": "raep:Quartier_147",
+          "id": "raep:District_147",
           "label": "FKT VONDROKELY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_147"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_147"
         },
         {
-          "id": "raep:Quartier_148",
+          "id": "raep:District_148",
           "label": "FKT KILONJY IAVA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_148"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_148"
         },
         {
-          "id": "raep:Quartier_149",
+          "id": "raep:District_149",
           "label": "FKT KILONJY IRAY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_149"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_149"
         },
         {
-          "id": "raep:Quartier_15",
+          "id": "raep:District_15",
           "label": "FKT SAHAMASY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_15"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_15"
         },
         {
-          "id": "raep:Quartier_150",
+          "id": "raep:District_150",
           "label": "FKT MANAKONY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_150"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_150"
         },
         {
-          "id": "raep:Quartier_151",
+          "id": "raep:District_151",
           "label": "FKT MORONARIVO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_151"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_151"
         },
         {
-          "id": "raep:Quartier_152",
+          "id": "raep:District_152",
           "label": "FKT MORAFENO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_152"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_152"
         },
         {
-          "id": "raep:Quartier_153",
+          "id": "raep:District_153",
           "label": "FKT AMINDRANJAMANONY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_153"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_153"
         },
         {
-          "id": "raep:Quartier_154",
+          "id": "raep:District_154",
           "label": "FKT FIVANONA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_154"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_154"
         },
         {
-          "id": "raep:Quartier_155",
+          "id": "raep:District_155",
           "label": "FKT NAMOLY MAHAVELO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_155"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_155"
         },
         {
-          "id": "raep:Quartier_156",
+          "id": "raep:District_156",
           "label": "FKT MAHASOA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_156"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_156"
         },
         {
-          "id": "raep:Quartier_157",
+          "id": "raep:District_157",
           "label": "FKT NAMOLY OUEST",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_157"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_157"
         },
         {
-          "id": "raep:Quartier_158",
+          "id": "raep:District_158",
           "label": "FKT NAMOLY CENTRE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_158"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_158"
         },
         {
-          "id": "raep:Quartier_159",
+          "id": "raep:District_159",
           "label": "FKT ITSITO ANKALAMBATO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_159"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_159"
         },
         {
-          "id": "raep:Quartier_16",
+          "id": "raep:District_16",
           "label": "FKT ANKOFIKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_16"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_16"
         },
         {
-          "id": "raep:Quartier_160",
+          "id": "raep:District_160",
           "label": "FKT TANANARIVOKELY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_160"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_160"
         },
         {
-          "id": "raep:Quartier_161",
+          "id": "raep:District_161",
           "label": "FKT ANARA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_161"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_161"
         },
         {
-          "id": "raep:Quartier_162",
+          "id": "raep:District_162",
           "label": "FKT SOASERANANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_162"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_162"
         },
         {
-          "id": "raep:Quartier_163",
+          "id": "raep:District_163",
           "label": "FKT AMBOHIMANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_163"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_163"
         },
         {
-          "id": "raep:Quartier_164",
+          "id": "raep:District_164",
           "label": "FKT SOAMIARADIA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_164"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_164"
         },
         {
-          "id": "raep:Quartier_165",
+          "id": "raep:District_165",
           "label": "FKT KIPASE",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_165"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_165"
         },
         {
-          "id": "raep:Quartier_166",
+          "id": "raep:District_166",
           "label": "FKT SOAVAHINY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_166"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_166"
         },
         {
-          "id": "raep:Quartier_167",
+          "id": "raep:District_167",
           "label": "FKT MORARANO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_167"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_167"
         },
         {
-          "id": "raep:Quartier_168",
+          "id": "raep:District_168",
           "label": "FKT SOAMAHATAMANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_168"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_168"
         },
         {
-          "id": "raep:Quartier_169",
+          "id": "raep:District_169",
           "label": "FKT ITSITO AMBALATSIMIEDIKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_169"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_169"
         },
         {
-          "id": "raep:Quartier_17",
+          "id": "raep:District_17",
           "label": "FKT ANDROKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_17"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_17"
         },
         {
-          "id": "raep:Quartier_170",
+          "id": "raep:District_170",
           "label": "FKT ISAKA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Quartier_170"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/District_170"
         }
       ]
     },
     {
-      "class": "raep:Captage",
+      "class": "raep:WaterIntake",
       "label": "Water Intake",
       "group": "HydraulicInfrastructure",
       "count": 8,
       "individuals": [
         {
-          "id": "raep:Captage_1",
+          "id": "raep:WaterIntake_1",
           "label": "ANTARAMBIBY",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Captage_1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterIntake_1"
         },
         {
-          "id": "raep:Captage_2",
+          "id": "raep:WaterIntake_2",
           "label": "BARRAGE 6 - VATOSOLA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Captage_2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterIntake_2"
         },
         {
-          "id": "raep:Captage_3",
+          "id": "raep:WaterIntake_3",
           "label": "BARRAGE 5 - VATOSOLA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Captage_3"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterIntake_3"
         },
         {
-          "id": "raep:Captage_4",
+          "id": "raep:WaterIntake_4",
           "label": "BARRAGE 2 - VATOSOLA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Captage_4"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterIntake_4"
         },
         {
-          "id": "raep:Captage_5",
+          "id": "raep:WaterIntake_5",
           "label": "BARRAGE 4 - VATOSOLA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Captage_5"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterIntake_5"
         },
         {
-          "id": "raep:Captage_6",
+          "id": "raep:WaterIntake_6",
           "label": "BARRAGE 3 - VATOSOLA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Captage_6"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterIntake_6"
         },
         {
-          "id": "raep:Captage_7",
+          "id": "raep:WaterIntake_7",
           "label": "ANKIDONA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Captage_7"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterIntake_7"
         },
         {
-          "id": "raep:Captage_8",
+          "id": "raep:WaterIntake_8",
           "label": "BARRAGE 1 - VATOSOLA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Captage_8"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterIntake_8"
         }
       ]
     },
     {
-      "class": "raep:StationTraitement",
+      "class": "raep:WaterTreatmentPlant",
       "label": "Water Treatment Plant",
       "group": "HydraulicInfrastructure",
       "count": 3,
       "individuals": [
         {
-          "id": "raep:StationTraitement_1",
+          "id": "raep:WaterTreatmentPlant_1",
           "label": "VATOSOLA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/StationTraitement_1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterTreatmentPlant_1"
         },
         {
-          "id": "raep:StationTraitement_2",
+          "id": "raep:WaterTreatmentPlant_2",
           "label": "TOMBANA",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/StationTraitement_2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterTreatmentPlant_2"
         },
         {
-          "id": "raep:StationTraitement_3",
+          "id": "raep:WaterTreatmentPlant_3",
           "label": "AMBANIMASO",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/StationTraitement_3"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/WaterTreatmentPlant_3"
         }
       ]
     },
@@ -985,1634 +985,1634 @@
       ]
     },
     {
-      "class": "raep:PointDistribution",
+      "class": "raep:DistributionPoint",
       "label": "Distribution Point",
       "group": "HydraulicInfrastructure",
       "count": 11226,
       "individuals": [
         {
-          "id": "raep:PointDistribution_1",
+          "id": "raep:DistributionPoint_1",
           "label": "B150",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_1"
         },
         {
-          "id": "raep:PointDistribution_10",
+          "id": "raep:DistributionPoint_10",
           "label": "B199",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10"
         },
         {
-          "id": "raep:PointDistribution_100",
+          "id": "raep:DistributionPoint_100",
           "label": "B290",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_100"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_100"
         },
         {
-          "id": "raep:PointDistribution_1000",
+          "id": "raep:DistributionPoint_1000",
           "label": "JF878",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_1000"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_1000"
         },
         {
-          "id": "raep:PointDistribution_10000",
+          "id": "raep:DistributionPoint_10000",
           "label": "JF9878",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10000"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10000"
         },
         {
-          "id": "raep:PointDistribution_10001",
+          "id": "raep:DistributionPoint_10001",
           "label": "JF9879",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10001"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10001"
         },
         {
-          "id": "raep:PointDistribution_10002",
+          "id": "raep:DistributionPoint_10002",
           "label": "JF9880",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10002"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10002"
         },
         {
-          "id": "raep:PointDistribution_10003",
+          "id": "raep:DistributionPoint_10003",
           "label": "JF9881",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10003"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10003"
         },
         {
-          "id": "raep:PointDistribution_10004",
+          "id": "raep:DistributionPoint_10004",
           "label": "JF9882",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10004"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10004"
         },
         {
-          "id": "raep:PointDistribution_10005",
+          "id": "raep:DistributionPoint_10005",
           "label": "JF9883",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10005"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10005"
         },
         {
-          "id": "raep:PointDistribution_10006",
+          "id": "raep:DistributionPoint_10006",
           "label": "JF9884",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10006"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10006"
         },
         {
-          "id": "raep:PointDistribution_10007",
+          "id": "raep:DistributionPoint_10007",
           "label": "JF9885",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10007"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10007"
         },
         {
-          "id": "raep:PointDistribution_10008",
+          "id": "raep:DistributionPoint_10008",
           "label": "JF9886",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10008"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10008"
         },
         {
-          "id": "raep:PointDistribution_10009",
+          "id": "raep:DistributionPoint_10009",
           "label": "JF9887",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10009"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10009"
         },
         {
-          "id": "raep:PointDistribution_1001",
+          "id": "raep:DistributionPoint_1001",
           "label": "JF879",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_1001"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_1001"
         },
         {
-          "id": "raep:PointDistribution_10010",
+          "id": "raep:DistributionPoint_10010",
           "label": "JF9888",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10010"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10010"
         },
         {
-          "id": "raep:PointDistribution_10011",
+          "id": "raep:DistributionPoint_10011",
           "label": "JF9889",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10011"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10011"
         },
         {
-          "id": "raep:PointDistribution_10012",
+          "id": "raep:DistributionPoint_10012",
           "label": "JF9890",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10012"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10012"
         },
         {
-          "id": "raep:PointDistribution_10013",
+          "id": "raep:DistributionPoint_10013",
           "label": "JF9891",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10013"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10013"
         },
         {
-          "id": "raep:PointDistribution_10014",
+          "id": "raep:DistributionPoint_10014",
           "label": "JF9892",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10014"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10014"
         },
         {
-          "id": "raep:PointDistribution_10015",
+          "id": "raep:DistributionPoint_10015",
           "label": "JF9893",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10015"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10015"
         },
         {
-          "id": "raep:PointDistribution_10016",
+          "id": "raep:DistributionPoint_10016",
           "label": "JF9894",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10016"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10016"
         },
         {
-          "id": "raep:PointDistribution_10017",
+          "id": "raep:DistributionPoint_10017",
           "label": "JF9895",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10017"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10017"
         },
         {
-          "id": "raep:PointDistribution_10018",
+          "id": "raep:DistributionPoint_10018",
           "label": "JF9896",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10018"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10018"
         },
         {
-          "id": "raep:PointDistribution_10019",
+          "id": "raep:DistributionPoint_10019",
           "label": "JF9897",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10019"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10019"
         },
         {
-          "id": "raep:PointDistribution_1002",
+          "id": "raep:DistributionPoint_1002",
           "label": "JF880",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_1002"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_1002"
         },
         {
-          "id": "raep:PointDistribution_10020",
+          "id": "raep:DistributionPoint_10020",
           "label": "JF9898",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10020"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10020"
         },
         {
-          "id": "raep:PointDistribution_10021",
+          "id": "raep:DistributionPoint_10021",
           "label": "JF9899",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10021"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10021"
         },
         {
-          "id": "raep:PointDistribution_10022",
+          "id": "raep:DistributionPoint_10022",
           "label": "JF9900",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10022"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10022"
         },
         {
-          "id": "raep:PointDistribution_10023",
+          "id": "raep:DistributionPoint_10023",
           "label": "JF9901",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10023"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10023"
         },
         {
-          "id": "raep:PointDistribution_10024",
+          "id": "raep:DistributionPoint_10024",
           "label": "JF9902",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10024"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10024"
         },
         {
-          "id": "raep:PointDistribution_10025",
+          "id": "raep:DistributionPoint_10025",
           "label": "JF9903",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10025"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10025"
         },
         {
-          "id": "raep:PointDistribution_10026",
+          "id": "raep:DistributionPoint_10026",
           "label": "JF9904",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10026"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10026"
         },
         {
-          "id": "raep:PointDistribution_10027",
+          "id": "raep:DistributionPoint_10027",
           "label": "JF9905",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10027"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10027"
         },
         {
-          "id": "raep:PointDistribution_10028",
+          "id": "raep:DistributionPoint_10028",
           "label": "JF9906",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10028"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10028"
         },
         {
-          "id": "raep:PointDistribution_10029",
+          "id": "raep:DistributionPoint_10029",
           "label": "JF9907",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10029"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10029"
         },
         {
-          "id": "raep:PointDistribution_1003",
+          "id": "raep:DistributionPoint_1003",
           "label": "JF881",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_1003"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_1003"
         },
         {
-          "id": "raep:PointDistribution_10030",
+          "id": "raep:DistributionPoint_10030",
           "label": "JF9908",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10030"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10030"
         },
         {
-          "id": "raep:PointDistribution_10031",
+          "id": "raep:DistributionPoint_10031",
           "label": "JF9909",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10031"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10031"
         },
         {
-          "id": "raep:PointDistribution_10032",
+          "id": "raep:DistributionPoint_10032",
           "label": "JF9910",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10032"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10032"
         },
         {
-          "id": "raep:PointDistribution_10033",
+          "id": "raep:DistributionPoint_10033",
           "label": "JF9911",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10033"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10033"
         },
         {
-          "id": "raep:PointDistribution_10034",
+          "id": "raep:DistributionPoint_10034",
           "label": "JF9912",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10034"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10034"
         },
         {
-          "id": "raep:PointDistribution_10035",
+          "id": "raep:DistributionPoint_10035",
           "label": "JF9913",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10035"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10035"
         },
         {
-          "id": "raep:PointDistribution_10036",
+          "id": "raep:DistributionPoint_10036",
           "label": "JF9914",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10036"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10036"
         },
         {
-          "id": "raep:PointDistribution_10037",
+          "id": "raep:DistributionPoint_10037",
           "label": "JF9915",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10037"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10037"
         },
         {
-          "id": "raep:PointDistribution_10038",
+          "id": "raep:DistributionPoint_10038",
           "label": "JF9916",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10038"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10038"
         },
         {
-          "id": "raep:PointDistribution_10039",
+          "id": "raep:DistributionPoint_10039",
           "label": "JF9917",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10039"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10039"
         },
         {
-          "id": "raep:PointDistribution_1004",
+          "id": "raep:DistributionPoint_1004",
           "label": "JF882",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_1004"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_1004"
         },
         {
-          "id": "raep:PointDistribution_10040",
+          "id": "raep:DistributionPoint_10040",
           "label": "JF9918",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10040"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10040"
         },
         {
-          "id": "raep:PointDistribution_10041",
+          "id": "raep:DistributionPoint_10041",
           "label": "JF9919",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10041"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10041"
         },
         {
-          "id": "raep:PointDistribution_10042",
+          "id": "raep:DistributionPoint_10042",
           "label": "JF9920",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10042"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10042"
         },
         {
-          "id": "raep:PointDistribution_10043",
+          "id": "raep:DistributionPoint_10043",
           "label": "JF9921",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10043"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10043"
         },
         {
-          "id": "raep:PointDistribution_10044",
+          "id": "raep:DistributionPoint_10044",
           "label": "JF9922",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10044"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10044"
         },
         {
-          "id": "raep:PointDistribution_10045",
+          "id": "raep:DistributionPoint_10045",
           "label": "JF9923",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10045"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10045"
         },
         {
-          "id": "raep:PointDistribution_10046",
+          "id": "raep:DistributionPoint_10046",
           "label": "JF9924",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10046"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10046"
         },
         {
-          "id": "raep:PointDistribution_10047",
+          "id": "raep:DistributionPoint_10047",
           "label": "JF9925",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10047"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10047"
         },
         {
-          "id": "raep:PointDistribution_10048",
+          "id": "raep:DistributionPoint_10048",
           "label": "JF9926",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10048"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10048"
         },
         {
-          "id": "raep:PointDistribution_10049",
+          "id": "raep:DistributionPoint_10049",
           "label": "JF9927",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10049"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10049"
         },
         {
-          "id": "raep:PointDistribution_1005",
+          "id": "raep:DistributionPoint_1005",
           "label": "JF883",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_1005"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_1005"
         },
         {
-          "id": "raep:PointDistribution_10050",
+          "id": "raep:DistributionPoint_10050",
           "label": "JF9928",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10050"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10050"
         },
         {
-          "id": "raep:PointDistribution_10051",
+          "id": "raep:DistributionPoint_10051",
           "label": "JF9929",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10051"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10051"
         },
         {
-          "id": "raep:PointDistribution_10052",
+          "id": "raep:DistributionPoint_10052",
           "label": "JF9930",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10052"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10052"
         },
         {
-          "id": "raep:PointDistribution_10053",
+          "id": "raep:DistributionPoint_10053",
           "label": "JF9931",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10053"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10053"
         },
         {
-          "id": "raep:PointDistribution_10054",
+          "id": "raep:DistributionPoint_10054",
           "label": "JF9932",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10054"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10054"
         },
         {
-          "id": "raep:PointDistribution_10055",
+          "id": "raep:DistributionPoint_10055",
           "label": "JF9933",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10055"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10055"
         },
         {
-          "id": "raep:PointDistribution_10056",
+          "id": "raep:DistributionPoint_10056",
           "label": "JF9934",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10056"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10056"
         },
         {
-          "id": "raep:PointDistribution_10057",
+          "id": "raep:DistributionPoint_10057",
           "label": "JF9935",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10057"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10057"
         },
         {
-          "id": "raep:PointDistribution_10058",
+          "id": "raep:DistributionPoint_10058",
           "label": "JF9936",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10058"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10058"
         },
         {
-          "id": "raep:PointDistribution_10059",
+          "id": "raep:DistributionPoint_10059",
           "label": "JF9937",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10059"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10059"
         },
         {
-          "id": "raep:PointDistribution_1006",
+          "id": "raep:DistributionPoint_1006",
           "label": "JF884",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_1006"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_1006"
         },
         {
-          "id": "raep:PointDistribution_10060",
+          "id": "raep:DistributionPoint_10060",
           "label": "JF9938",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10060"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10060"
         },
         {
-          "id": "raep:PointDistribution_10061",
+          "id": "raep:DistributionPoint_10061",
           "label": "JF9939",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10061"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10061"
         },
         {
-          "id": "raep:PointDistribution_10062",
+          "id": "raep:DistributionPoint_10062",
           "label": "JF9940",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10062"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10062"
         },
         {
-          "id": "raep:PointDistribution_10063",
+          "id": "raep:DistributionPoint_10063",
           "label": "JF9941",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10063"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10063"
         },
         {
-          "id": "raep:PointDistribution_10064",
+          "id": "raep:DistributionPoint_10064",
           "label": "JF9942",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10064"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10064"
         },
         {
-          "id": "raep:PointDistribution_10065",
+          "id": "raep:DistributionPoint_10065",
           "label": "JF9943",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10065"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10065"
         },
         {
-          "id": "raep:PointDistribution_10066",
+          "id": "raep:DistributionPoint_10066",
           "label": "JF9944",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10066"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10066"
         },
         {
-          "id": "raep:PointDistribution_10067",
+          "id": "raep:DistributionPoint_10067",
           "label": "JF9945",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10067"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10067"
         },
         {
-          "id": "raep:PointDistribution_10068",
+          "id": "raep:DistributionPoint_10068",
           "label": "JF9946",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10068"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10068"
         },
         {
-          "id": "raep:PointDistribution_10069",
+          "id": "raep:DistributionPoint_10069",
           "label": "JF9947",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/PointDistribution_10069"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/DistributionPoint_10069"
         }
       ]
     },
     {
-      "class": "raep:NoeudHydraulique",
+      "class": "raep:HydraulicNode",
       "label": "Hydraulic Node",
       "group": "HydraulicInfrastructure",
       "count": 424,
       "individuals": [
         {
-          "id": "raep:Noeud_BH0",
+          "id": "raep:Node_BH0",
           "label": "BH0",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_BH0"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_BH0"
         },
         {
-          "id": "raep:Noeud_BH00",
+          "id": "raep:Node_BH00",
           "label": "BH00",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_BH00"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_BH00"
         },
         {
-          "id": "raep:Noeud_BH0_2",
+          "id": "raep:Node_BH0_2",
           "label": "BH0_2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_BH0_2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_BH0_2"
         },
         {
-          "id": "raep:Noeud_BH1",
+          "id": "raep:Node_BH1",
           "label": "BH1",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_BH1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_BH1"
         },
         {
-          "id": "raep:Noeud_BH2",
+          "id": "raep:Node_BH2",
           "label": "BH2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_BH2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_BH2"
         },
         {
-          "id": "raep:Noeud_BI1",
+          "id": "raep:Node_BI1",
           "label": "BI1",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_BI1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_BI1"
         },
         {
-          "id": "raep:Noeud_BI2",
+          "id": "raep:Node_BI2",
           "label": "BI2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_BI2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_BI2"
         },
         {
-          "id": "raep:Noeud_CG1",
+          "id": "raep:Node_CG1",
           "label": "CG1",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CG1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CG1"
         },
         {
-          "id": "raep:Noeud_CG2",
+          "id": "raep:Node_CG2",
           "label": "CG2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CG2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CG2"
         },
         {
-          "id": "raep:Noeud_CG3",
+          "id": "raep:Node_CG3",
           "label": "CG3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CG3"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CG3"
         },
         {
-          "id": "raep:Noeud_CH1",
+          "id": "raep:Node_CH1",
           "label": "CH1",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH1"
         },
         {
-          "id": "raep:Noeud_CH11",
+          "id": "raep:Node_CH11",
           "label": "CH11",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH11"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH11"
         },
         {
-          "id": "raep:Noeud_CH12",
+          "id": "raep:Node_CH12",
           "label": "CH12",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH12"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH12"
         },
         {
-          "id": "raep:Noeud_CH13",
+          "id": "raep:Node_CH13",
           "label": "CH13",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH13"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH13"
         },
         {
-          "id": "raep:Noeud_CH14",
+          "id": "raep:Node_CH14",
           "label": "CH14",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH14"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH14"
         },
         {
-          "id": "raep:Noeud_CH15",
+          "id": "raep:Node_CH15",
           "label": "CH15",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH15"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH15"
         },
         {
-          "id": "raep:Noeud_CH2",
+          "id": "raep:Node_CH2",
           "label": "CH2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH2"
         },
         {
-          "id": "raep:Noeud_CH3",
+          "id": "raep:Node_CH3",
           "label": "CH3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH3"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH3"
         },
         {
-          "id": "raep:Noeud_CH4",
+          "id": "raep:Node_CH4",
           "label": "CH4",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH4"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH4"
         },
         {
-          "id": "raep:Noeud_CH4_2",
+          "id": "raep:Node_CH4_2",
           "label": "CH4_2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH4_2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH4_2"
         },
         {
-          "id": "raep:Noeud_CH5",
+          "id": "raep:Node_CH5",
           "label": "CH5",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH5"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH5"
         },
         {
-          "id": "raep:Noeud_CH7",
+          "id": "raep:Node_CH7",
           "label": "CH7",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH7"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH7"
         },
         {
-          "id": "raep:Noeud_CH8",
+          "id": "raep:Node_CH8",
           "label": "CH8",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH8"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH8"
         },
         {
-          "id": "raep:Noeud_CH9",
+          "id": "raep:Node_CH9",
           "label": "CH9",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CH9"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CH9"
         },
         {
-          "id": "raep:Noeud_CI1",
+          "id": "raep:Node_CI1",
           "label": "CI1",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CI1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CI1"
         },
         {
-          "id": "raep:Noeud_CI2",
+          "id": "raep:Node_CI2",
           "label": "CI2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CI2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CI2"
         },
         {
-          "id": "raep:Noeud_CI3",
+          "id": "raep:Node_CI3",
           "label": "CI3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CI3"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CI3"
         },
         {
-          "id": "raep:Noeud_CI4",
+          "id": "raep:Node_CI4",
           "label": "CI4",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_CI4"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_CI4"
         },
         {
-          "id": "raep:Noeud_DF1",
+          "id": "raep:Node_DF1",
           "label": "DF1",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DF1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DF1"
         },
         {
-          "id": "raep:Noeud_DF2",
+          "id": "raep:Node_DF2",
           "label": "DF2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DF2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DF2"
         },
         {
-          "id": "raep:Noeud_DF2_2",
+          "id": "raep:Node_DF2_2",
           "label": "DF2_2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DF2_2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DF2_2"
         },
         {
-          "id": "raep:Noeud_DF3",
+          "id": "raep:Node_DF3",
           "label": "DF3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DF3"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DF3"
         },
         {
-          "id": "raep:Noeud_DG10",
+          "id": "raep:Node_DG10",
           "label": "DG10",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG10"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG10"
         },
         {
-          "id": "raep:Noeud_DG12",
+          "id": "raep:Node_DG12",
           "label": "DG12",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG12"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG12"
         },
         {
-          "id": "raep:Noeud_DG13",
+          "id": "raep:Node_DG13",
           "label": "DG13",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG13"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG13"
         },
         {
-          "id": "raep:Noeud_DG14",
+          "id": "raep:Node_DG14",
           "label": "DG14",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG14"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG14"
         },
         {
-          "id": "raep:Noeud_DG15",
+          "id": "raep:Node_DG15",
           "label": "DG15",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG15"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG15"
         },
         {
-          "id": "raep:Noeud_DG16",
+          "id": "raep:Node_DG16",
           "label": "DG16",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG16"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG16"
         },
         {
-          "id": "raep:Noeud_DG17",
+          "id": "raep:Node_DG17",
           "label": "DG17",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG17"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG17"
         },
         {
-          "id": "raep:Noeud_DG18",
+          "id": "raep:Node_DG18",
           "label": "DG18",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG18"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG18"
         },
         {
-          "id": "raep:Noeud_DG24",
+          "id": "raep:Node_DG24",
           "label": "DG24",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG24"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG24"
         },
         {
-          "id": "raep:Noeud_DG25",
+          "id": "raep:Node_DG25",
           "label": "DG25",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG25"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG25"
         },
         {
-          "id": "raep:Noeud_DG26",
+          "id": "raep:Node_DG26",
           "label": "DG26",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG26"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG26"
         },
         {
-          "id": "raep:Noeud_DG27",
+          "id": "raep:Node_DG27",
           "label": "DG27",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG27"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG27"
         },
         {
-          "id": "raep:Noeud_DG29",
+          "id": "raep:Node_DG29",
           "label": "DG29",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG29"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG29"
         },
         {
-          "id": "raep:Noeud_DG30",
+          "id": "raep:Node_DG30",
           "label": "DG30",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG30"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG30"
         },
         {
-          "id": "raep:Noeud_DG31",
+          "id": "raep:Node_DG31",
           "label": "DG31",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG31"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG31"
         },
         {
-          "id": "raep:Noeud_DG32",
+          "id": "raep:Node_DG32",
           "label": "DG32",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG32"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG32"
         },
         {
-          "id": "raep:Noeud_DG33",
+          "id": "raep:Node_DG33",
           "label": "DG33",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG33"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG33"
         },
         {
-          "id": "raep:Noeud_DG35",
+          "id": "raep:Node_DG35",
           "label": "DG35",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG35"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG35"
         },
         {
-          "id": "raep:Noeud_DG36",
+          "id": "raep:Node_DG36",
           "label": "DG36",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG36"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG36"
         },
         {
-          "id": "raep:Noeud_DG37",
+          "id": "raep:Node_DG37",
           "label": "DG37",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG37"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG37"
         },
         {
-          "id": "raep:Noeud_DG38",
+          "id": "raep:Node_DG38",
           "label": "DG38",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG38"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG38"
         },
         {
-          "id": "raep:Noeud_DG39",
+          "id": "raep:Node_DG39",
           "label": "DG39",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG39"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG39"
         },
         {
-          "id": "raep:Noeud_DG40",
+          "id": "raep:Node_DG40",
           "label": "DG40",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG40"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG40"
         },
         {
-          "id": "raep:Noeud_DG41",
+          "id": "raep:Node_DG41",
           "label": "DG41",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG41"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG41"
         },
         {
-          "id": "raep:Noeud_DG42",
+          "id": "raep:Node_DG42",
           "label": "DG42",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG42"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG42"
         },
         {
-          "id": "raep:Noeud_DG43",
+          "id": "raep:Node_DG43",
           "label": "DG43",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG43"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG43"
         },
         {
-          "id": "raep:Noeud_DG44",
+          "id": "raep:Node_DG44",
           "label": "DG44",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG44"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG44"
         },
         {
-          "id": "raep:Noeud_DG45",
+          "id": "raep:Node_DG45",
           "label": "DG45",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG45"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG45"
         },
         {
-          "id": "raep:Noeud_DG47",
+          "id": "raep:Node_DG47",
           "label": "DG47",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG47"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG47"
         },
         {
-          "id": "raep:Noeud_DG5",
+          "id": "raep:Node_DG5",
           "label": "DG5",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG5"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG5"
         },
         {
-          "id": "raep:Noeud_DG51",
+          "id": "raep:Node_DG51",
           "label": "DG51",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG51"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG51"
         },
         {
-          "id": "raep:Noeud_DG6",
+          "id": "raep:Node_DG6",
           "label": "DG6",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG6"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG6"
         },
         {
-          "id": "raep:Noeud_DG7",
+          "id": "raep:Node_DG7",
           "label": "DG7",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG7"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG7"
         },
         {
-          "id": "raep:Noeud_DG8",
+          "id": "raep:Node_DG8",
           "label": "DG8",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG8"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG8"
         },
         {
-          "id": "raep:Noeud_DG9",
+          "id": "raep:Node_DG9",
           "label": "DG9",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DG9"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DG9"
         },
         {
-          "id": "raep:Noeud_DH1",
+          "id": "raep:Node_DH1",
           "label": "DH1",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DH1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DH1"
         },
         {
-          "id": "raep:Noeud_DH2",
+          "id": "raep:Node_DH2",
           "label": "DH2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DH2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DH2"
         },
         {
-          "id": "raep:Noeud_DH3",
+          "id": "raep:Node_DH3",
           "label": "DH3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DH3"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DH3"
         },
         {
-          "id": "raep:Noeud_DH4",
+          "id": "raep:Node_DH4",
           "label": "DH4",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DH4"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DH4"
         },
         {
-          "id": "raep:Noeud_DH5",
+          "id": "raep:Node_DH5",
           "label": "DH5",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DH5"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DH5"
         },
         {
-          "id": "raep:Noeud_DH6",
+          "id": "raep:Node_DH6",
           "label": "DH6",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_DH6"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_DH6"
         },
         {
-          "id": "raep:Noeud_EE1",
+          "id": "raep:Node_EE1",
           "label": "EE1",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_EE1"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_EE1"
         },
         {
-          "id": "raep:Noeud_EE2",
+          "id": "raep:Node_EE2",
           "label": "EE2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_EE2"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_EE2"
         },
         {
-          "id": "raep:Noeud_EE3",
+          "id": "raep:Node_EE3",
           "label": "EE3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_EE3"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_EE3"
         },
         {
-          "id": "raep:Noeud_EE4",
+          "id": "raep:Node_EE4",
           "label": "EE4",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_EE4"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_EE4"
         },
         {
-          "id": "raep:Noeud_EE5",
+          "id": "raep:Node_EE5",
           "label": "EE5",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_EE5"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_EE5"
         },
         {
-          "id": "raep:Noeud_EE6",
+          "id": "raep:Node_EE6",
           "label": "EE6",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_EE6"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_EE6"
         },
         {
-          "id": "raep:Noeud_EE7",
+          "id": "raep:Node_EE7",
           "label": "EE7",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_EE7"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_EE7"
         }
       ]
     },
     {
-      "class": "raep:NoeudJonction",
+      "class": "raep:JunctionNode",
       "label": "Topological Junction Node",
       "group": "HydraulicInfrastructure",
       "count": 178,
       "individuals": [
         {
-          "id": "raep:Noeud_NJ_0001",
+          "id": "raep:Node_NJ_0001",
           "label": "NJ_0001",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0001"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0001"
         },
         {
-          "id": "raep:Noeud_NJ_0002",
+          "id": "raep:Node_NJ_0002",
           "label": "NJ_0002",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0002"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0002"
         },
         {
-          "id": "raep:Noeud_NJ_0003",
+          "id": "raep:Node_NJ_0003",
           "label": "NJ_0003",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0003"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0003"
         },
         {
-          "id": "raep:Noeud_NJ_0004",
+          "id": "raep:Node_NJ_0004",
           "label": "NJ_0004",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0004"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0004"
         },
         {
-          "id": "raep:Noeud_NJ_0005",
+          "id": "raep:Node_NJ_0005",
           "label": "NJ_0005",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0005"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0005"
         },
         {
-          "id": "raep:Noeud_NJ_0006",
+          "id": "raep:Node_NJ_0006",
           "label": "NJ_0006",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0006"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0006"
         },
         {
-          "id": "raep:Noeud_NJ_0007",
+          "id": "raep:Node_NJ_0007",
           "label": "NJ_0007",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0007"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0007"
         },
         {
-          "id": "raep:Noeud_NJ_0008",
+          "id": "raep:Node_NJ_0008",
           "label": "NJ_0008",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0008"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0008"
         },
         {
-          "id": "raep:Noeud_NJ_0009",
+          "id": "raep:Node_NJ_0009",
           "label": "NJ_0009",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0009"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0009"
         },
         {
-          "id": "raep:Noeud_NJ_0010",
+          "id": "raep:Node_NJ_0010",
           "label": "NJ_0010",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0010"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0010"
         },
         {
-          "id": "raep:Noeud_NJ_0011",
+          "id": "raep:Node_NJ_0011",
           "label": "NJ_0011",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0011"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0011"
         },
         {
-          "id": "raep:Noeud_NJ_0012",
+          "id": "raep:Node_NJ_0012",
           "label": "NJ_0012",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0012"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0012"
         },
         {
-          "id": "raep:Noeud_NJ_0013",
+          "id": "raep:Node_NJ_0013",
           "label": "NJ_0013",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0013"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0013"
         },
         {
-          "id": "raep:Noeud_NJ_0014",
+          "id": "raep:Node_NJ_0014",
           "label": "NJ_0014",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0014"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0014"
         },
         {
-          "id": "raep:Noeud_NJ_0015",
+          "id": "raep:Node_NJ_0015",
           "label": "NJ_0015",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0015"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0015"
         },
         {
-          "id": "raep:Noeud_NJ_0016",
+          "id": "raep:Node_NJ_0016",
           "label": "NJ_0016",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0016"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0016"
         },
         {
-          "id": "raep:Noeud_NJ_0017",
+          "id": "raep:Node_NJ_0017",
           "label": "NJ_0017",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0017"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0017"
         },
         {
-          "id": "raep:Noeud_NJ_0018",
+          "id": "raep:Node_NJ_0018",
           "label": "NJ_0018",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0018"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0018"
         },
         {
-          "id": "raep:Noeud_NJ_0019",
+          "id": "raep:Node_NJ_0019",
           "label": "NJ_0019",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0019"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0019"
         },
         {
-          "id": "raep:Noeud_NJ_0020",
+          "id": "raep:Node_NJ_0020",
           "label": "NJ_0020",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0020"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0020"
         },
         {
-          "id": "raep:Noeud_NJ_0021",
+          "id": "raep:Node_NJ_0021",
           "label": "NJ_0021",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0021"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0021"
         },
         {
-          "id": "raep:Noeud_NJ_0022",
+          "id": "raep:Node_NJ_0022",
           "label": "NJ_0022",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0022"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0022"
         },
         {
-          "id": "raep:Noeud_NJ_0023",
+          "id": "raep:Node_NJ_0023",
           "label": "NJ_0023",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0023"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0023"
         },
         {
-          "id": "raep:Noeud_NJ_0024",
+          "id": "raep:Node_NJ_0024",
           "label": "NJ_0024",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0024"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0024"
         },
         {
-          "id": "raep:Noeud_NJ_0025",
+          "id": "raep:Node_NJ_0025",
           "label": "NJ_0025",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0025"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0025"
         },
         {
-          "id": "raep:Noeud_NJ_0026",
+          "id": "raep:Node_NJ_0026",
           "label": "NJ_0026",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0026"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0026"
         },
         {
-          "id": "raep:Noeud_NJ_0027",
+          "id": "raep:Node_NJ_0027",
           "label": "NJ_0027",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0027"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0027"
         },
         {
-          "id": "raep:Noeud_NJ_0028",
+          "id": "raep:Node_NJ_0028",
           "label": "NJ_0028",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0028"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0028"
         },
         {
-          "id": "raep:Noeud_NJ_0029",
+          "id": "raep:Node_NJ_0029",
           "label": "NJ_0029",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0029"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0029"
         },
         {
-          "id": "raep:Noeud_NJ_0030",
+          "id": "raep:Node_NJ_0030",
           "label": "NJ_0030",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0030"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0030"
         },
         {
-          "id": "raep:Noeud_NJ_0032",
+          "id": "raep:Node_NJ_0032",
           "label": "NJ_0032",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0032"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0032"
         },
         {
-          "id": "raep:Noeud_NJ_0033",
+          "id": "raep:Node_NJ_0033",
           "label": "NJ_0033",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0033"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0033"
         },
         {
-          "id": "raep:Noeud_NJ_0034",
+          "id": "raep:Node_NJ_0034",
           "label": "NJ_0034",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0034"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0034"
         },
         {
-          "id": "raep:Noeud_NJ_0035",
+          "id": "raep:Node_NJ_0035",
           "label": "NJ_0035",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0035"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0035"
         },
         {
-          "id": "raep:Noeud_NJ_0036",
+          "id": "raep:Node_NJ_0036",
           "label": "NJ_0036",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0036"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0036"
         },
         {
-          "id": "raep:Noeud_NJ_0037",
+          "id": "raep:Node_NJ_0037",
           "label": "NJ_0037",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0037"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0037"
         },
         {
-          "id": "raep:Noeud_NJ_0038",
+          "id": "raep:Node_NJ_0038",
           "label": "NJ_0038",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0038"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0038"
         },
         {
-          "id": "raep:Noeud_NJ_0039",
+          "id": "raep:Node_NJ_0039",
           "label": "NJ_0039",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0039"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0039"
         },
         {
-          "id": "raep:Noeud_NJ_0040",
+          "id": "raep:Node_NJ_0040",
           "label": "NJ_0040",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0040"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0040"
         },
         {
-          "id": "raep:Noeud_NJ_0041",
+          "id": "raep:Node_NJ_0041",
           "label": "NJ_0041",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0041"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0041"
         },
         {
-          "id": "raep:Noeud_NJ_0042",
+          "id": "raep:Node_NJ_0042",
           "label": "NJ_0042",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0042"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0042"
         },
         {
-          "id": "raep:Noeud_NJ_0043",
+          "id": "raep:Node_NJ_0043",
           "label": "NJ_0043",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0043"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0043"
         },
         {
-          "id": "raep:Noeud_NJ_0044",
+          "id": "raep:Node_NJ_0044",
           "label": "NJ_0044",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0044"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0044"
         },
         {
-          "id": "raep:Noeud_NJ_0045",
+          "id": "raep:Node_NJ_0045",
           "label": "NJ_0045",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0045"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0045"
         },
         {
-          "id": "raep:Noeud_NJ_0046",
+          "id": "raep:Node_NJ_0046",
           "label": "NJ_0046",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0046"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0046"
         },
         {
-          "id": "raep:Noeud_NJ_0047",
+          "id": "raep:Node_NJ_0047",
           "label": "NJ_0047",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0047"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0047"
         },
         {
-          "id": "raep:Noeud_NJ_0048",
+          "id": "raep:Node_NJ_0048",
           "label": "NJ_0048",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0048"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0048"
         },
         {
-          "id": "raep:Noeud_NJ_0049",
+          "id": "raep:Node_NJ_0049",
           "label": "NJ_0049",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0049"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0049"
         },
         {
-          "id": "raep:Noeud_NJ_0050",
+          "id": "raep:Node_NJ_0050",
           "label": "NJ_0050",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0050"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0050"
         },
         {
-          "id": "raep:Noeud_NJ_0051",
+          "id": "raep:Node_NJ_0051",
           "label": "NJ_0051",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0051"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0051"
         },
         {
-          "id": "raep:Noeud_NJ_0052",
+          "id": "raep:Node_NJ_0052",
           "label": "NJ_0052",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0052"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0052"
         },
         {
-          "id": "raep:Noeud_NJ_0053",
+          "id": "raep:Node_NJ_0053",
           "label": "NJ_0053",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0053"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0053"
         },
         {
-          "id": "raep:Noeud_NJ_0055",
+          "id": "raep:Node_NJ_0055",
           "label": "NJ_0055",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0055"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0055"
         },
         {
-          "id": "raep:Noeud_NJ_0056",
+          "id": "raep:Node_NJ_0056",
           "label": "NJ_0056",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0056"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0056"
         },
         {
-          "id": "raep:Noeud_NJ_0057",
+          "id": "raep:Node_NJ_0057",
           "label": "NJ_0057",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0057"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0057"
         },
         {
-          "id": "raep:Noeud_NJ_0058",
+          "id": "raep:Node_NJ_0058",
           "label": "NJ_0058",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0058"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0058"
         },
         {
-          "id": "raep:Noeud_NJ_0059",
+          "id": "raep:Node_NJ_0059",
           "label": "NJ_0059",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0059"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0059"
         },
         {
-          "id": "raep:Noeud_NJ_0060",
+          "id": "raep:Node_NJ_0060",
           "label": "NJ_0060",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0060"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0060"
         },
         {
-          "id": "raep:Noeud_NJ_0061",
+          "id": "raep:Node_NJ_0061",
           "label": "NJ_0061",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0061"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0061"
         },
         {
-          "id": "raep:Noeud_NJ_0062",
+          "id": "raep:Node_NJ_0062",
           "label": "NJ_0062",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0062"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0062"
         },
         {
-          "id": "raep:Noeud_NJ_0063",
+          "id": "raep:Node_NJ_0063",
           "label": "NJ_0063",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0063"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0063"
         },
         {
-          "id": "raep:Noeud_NJ_0064",
+          "id": "raep:Node_NJ_0064",
           "label": "NJ_0064",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0064"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0064"
         },
         {
-          "id": "raep:Noeud_NJ_0065",
+          "id": "raep:Node_NJ_0065",
           "label": "NJ_0065",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0065"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0065"
         },
         {
-          "id": "raep:Noeud_NJ_0066",
+          "id": "raep:Node_NJ_0066",
           "label": "NJ_0066",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0066"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0066"
         },
         {
-          "id": "raep:Noeud_NJ_0067",
+          "id": "raep:Node_NJ_0067",
           "label": "NJ_0067",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0067"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0067"
         },
         {
-          "id": "raep:Noeud_NJ_0068",
+          "id": "raep:Node_NJ_0068",
           "label": "NJ_0068",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0068"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0068"
         },
         {
-          "id": "raep:Noeud_NJ_0070",
+          "id": "raep:Node_NJ_0070",
           "label": "NJ_0070",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0070"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0070"
         },
         {
-          "id": "raep:Noeud_NJ_0071",
+          "id": "raep:Node_NJ_0071",
           "label": "NJ_0071",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0071"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0071"
         },
         {
-          "id": "raep:Noeud_NJ_0072",
+          "id": "raep:Node_NJ_0072",
           "label": "NJ_0072",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0072"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0072"
         },
         {
-          "id": "raep:Noeud_NJ_0073",
+          "id": "raep:Node_NJ_0073",
           "label": "NJ_0073",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0073"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0073"
         },
         {
-          "id": "raep:Noeud_NJ_0074",
+          "id": "raep:Node_NJ_0074",
           "label": "NJ_0074",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0074"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0074"
         },
         {
-          "id": "raep:Noeud_NJ_0075",
+          "id": "raep:Node_NJ_0075",
           "label": "NJ_0075",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0075"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0075"
         },
         {
-          "id": "raep:Noeud_NJ_0076",
+          "id": "raep:Node_NJ_0076",
           "label": "NJ_0076",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0076"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0076"
         },
         {
-          "id": "raep:Noeud_NJ_0077",
+          "id": "raep:Node_NJ_0077",
           "label": "NJ_0077",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0077"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0077"
         },
         {
-          "id": "raep:Noeud_NJ_0078",
+          "id": "raep:Node_NJ_0078",
           "label": "NJ_0078",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0078"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0078"
         },
         {
-          "id": "raep:Noeud_NJ_0079",
+          "id": "raep:Node_NJ_0079",
           "label": "NJ_0079",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0079"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0079"
         },
         {
-          "id": "raep:Noeud_NJ_0080",
+          "id": "raep:Node_NJ_0080",
           "label": "NJ_0080",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0080"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0080"
         },
         {
-          "id": "raep:Noeud_NJ_0081",
+          "id": "raep:Node_NJ_0081",
           "label": "NJ_0081",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0081"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0081"
         },
         {
-          "id": "raep:Noeud_NJ_0082",
+          "id": "raep:Node_NJ_0082",
           "label": "NJ_0082",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0082"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0082"
         },
         {
-          "id": "raep:Noeud_NJ_0083",
+          "id": "raep:Node_NJ_0083",
           "label": "NJ_0083",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Noeud_NJ_0083"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Node_NJ_0083"
         }
       ]
     },
     {
-      "class": "raep:Conduite",
+      "class": "raep:Conduit",
       "label": "Conduit",
       "group": "HydraulicInfrastructure",
       "count": 702,
       "individuals": [
         {
-          "id": "raep:Conduite_0001",
+          "id": "raep:Conduit_0001",
           "label": "EF1->EF36",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0001"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0001"
         },
         {
-          "id": "raep:Conduite_0002",
+          "id": "raep:Conduit_0002",
           "label": "EF7->EF6",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0002"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0002"
         },
         {
-          "id": "raep:Conduite_0003",
+          "id": "raep:Conduit_0003",
           "label": "EF18->EF22",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0003"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0003"
         },
         {
-          "id": "raep:Conduite_0004",
+          "id": "raep:Conduit_0004",
           "label": "EF17->EF21",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0004"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0004"
         },
         {
-          "id": "raep:Conduite_0005",
+          "id": "raep:Conduit_0005",
           "label": "EF22->EF21",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0005"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0005"
         },
         {
-          "id": "raep:Conduite_0006",
+          "id": "raep:Conduit_0006",
           "label": "EF3->EF34",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0006"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0006"
         },
         {
-          "id": "raep:Conduite_0007",
+          "id": "raep:Conduit_0007",
           "label": "EF33->FF28",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0007"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0007"
         },
         {
-          "id": "raep:Conduite_0008",
+          "id": "raep:Conduit_0008",
           "label": "EF34->FF28",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0008"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0008"
         },
         {
-          "id": "raep:Conduite_0009",
+          "id": "raep:Conduit_0009",
           "label": "EF13->FF10",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0009"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0009"
         },
         {
-          "id": "raep:Conduite_0010",
+          "id": "raep:Conduit_0010",
           "label": "FF32->FF12",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0010"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0010"
         },
         {
-          "id": "raep:Conduite_0011",
+          "id": "raep:Conduit_0011",
           "label": "EF8->EF7",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0011"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0011"
         },
         {
-          "id": "raep:Conduite_0012",
+          "id": "raep:Conduit_0012",
           "label": "FF9->FF8",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0012"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0012"
         },
         {
-          "id": "raep:Conduite_0013",
+          "id": "raep:Conduit_0013",
           "label": "FF9->FF8",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0013"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0013"
         },
         {
-          "id": "raep:Conduite_0014",
+          "id": "raep:Conduit_0014",
           "label": "EF36->FF38",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0014"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0014"
         },
         {
-          "id": "raep:Conduite_0015",
+          "id": "raep:Conduit_0015",
           "label": "FF1->FF27",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0015"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0015"
         },
         {
-          "id": "raep:Conduite_0016",
+          "id": "raep:Conduit_0016",
           "label": "EF22->EF23",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0016"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0016"
         },
         {
-          "id": "raep:Conduite_0017",
+          "id": "raep:Conduit_0017",
           "label": "EF22->EF23",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0017"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0017"
         },
         {
-          "id": "raep:Conduite_0018",
+          "id": "raep:Conduit_0018",
           "label": "EF36->EF3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0018"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0018"
         },
         {
-          "id": "raep:Conduite_0019",
+          "id": "raep:Conduit_0019",
           "label": "EF36->EF3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0019"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0019"
         },
         {
-          "id": "raep:Conduite_0020",
+          "id": "raep:Conduit_0020",
           "label": "EF36->EF3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0020"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0020"
         },
         {
-          "id": "raep:Conduite_0021",
+          "id": "raep:Conduit_0021",
           "label": "EF36->EF3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0021"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0021"
         },
         {
-          "id": "raep:Conduite_0022",
+          "id": "raep:Conduit_0022",
           "label": "EF15->EF14",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0022"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0022"
         },
         {
-          "id": "raep:Conduite_0023",
+          "id": "raep:Conduit_0023",
           "label": "EF23->EF27",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0023"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0023"
         },
         {
-          "id": "raep:Conduite_0024",
+          "id": "raep:Conduit_0024",
           "label": "EF30->EF31",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0024"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0024"
         },
         {
-          "id": "raep:Conduite_0025",
+          "id": "raep:Conduit_0025",
           "label": "EF28->EF31",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0025"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0025"
         },
         {
-          "id": "raep:Conduite_0026",
+          "id": "raep:Conduit_0026",
           "label": "EF29->EF22",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0026"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0026"
         },
         {
-          "id": "raep:Conduite_0027",
+          "id": "raep:Conduit_0027",
           "label": "EF24->EF26",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0027"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0027"
         },
         {
-          "id": "raep:Conduite_0028",
+          "id": "raep:Conduit_0028",
           "label": "EF20->FF18",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0028"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0028"
         },
         {
-          "id": "raep:Conduite_0029",
+          "id": "raep:Conduit_0029",
           "label": "EF20->FF18",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0029"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0029"
         },
         {
-          "id": "raep:Conduite_0030",
+          "id": "raep:Conduit_0030",
           "label": "EF20->FF18",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0030"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0030"
         },
         {
-          "id": "raep:Conduite_0031",
+          "id": "raep:Conduit_0031",
           "label": "EF16->EF20",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0031"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0031"
         },
         {
-          "id": "raep:Conduite_0032",
+          "id": "raep:Conduit_0032",
           "label": "EF16->EF20",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0032"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0032"
         },
         {
-          "id": "raep:Conduite_0033",
+          "id": "raep:Conduit_0033",
           "label": "EF16->EF20",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0033"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0033"
         },
         {
-          "id": "raep:Conduite_0034",
+          "id": "raep:Conduit_0034",
           "label": "EF23->EF25",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0034"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0034"
         },
         {
-          "id": "raep:Conduite_0035",
+          "id": "raep:Conduit_0035",
           "label": "EF25->EF30",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0035"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0035"
         },
         {
-          "id": "raep:Conduite_0036",
+          "id": "raep:Conduit_0036",
           "label": "EF25->EF30",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0036"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0036"
         },
         {
-          "id": "raep:Conduite_0037",
+          "id": "raep:Conduit_0037",
           "label": "EF19->EF14",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0037"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0037"
         },
         {
-          "id": "raep:Conduite_0038",
+          "id": "raep:Conduit_0038",
           "label": "EF19->EF14",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0038"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0038"
         },
         {
-          "id": "raep:Conduite_0039",
+          "id": "raep:Conduit_0039",
           "label": "EF19->EF14",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0039"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0039"
         },
         {
-          "id": "raep:Conduite_0040",
+          "id": "raep:Conduit_0040",
           "label": "FF2->FF3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0040"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0040"
         },
         {
-          "id": "raep:Conduite_0041",
+          "id": "raep:Conduit_0041",
           "label": "FF6->FF3",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0041"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0041"
         },
         {
-          "id": "raep:Conduite_0042",
+          "id": "raep:Conduit_0042",
           "label": "FF11->FF29",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0042"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0042"
         },
         {
-          "id": "raep:Conduite_0043",
+          "id": "raep:Conduit_0043",
           "label": "FF11->FF5",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0043"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0043"
         },
         {
-          "id": "raep:Conduite_0044",
+          "id": "raep:Conduit_0044",
           "label": "FF11->FF5",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0044"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0044"
         },
         {
-          "id": "raep:Conduite_0045",
+          "id": "raep:Conduit_0045",
           "label": "FF4->FF7",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0045"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0045"
         },
         {
-          "id": "raep:Conduite_0046",
+          "id": "raep:Conduit_0046",
           "label": "FF3->FF4",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0046"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0046"
         },
         {
-          "id": "raep:Conduite_0047",
+          "id": "raep:Conduit_0047",
           "label": "FF3->FF4",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0047"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0047"
         },
         {
-          "id": "raep:Conduite_0048",
+          "id": "raep:Conduit_0048",
           "label": "FF5->FF31",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0048"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0048"
         },
         {
-          "id": "raep:Conduite_0049",
+          "id": "raep:Conduit_0049",
           "label": "FF5->FF31",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0049"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0049"
         },
         {
-          "id": "raep:Conduite_0050",
+          "id": "raep:Conduit_0050",
           "label": "FF7->FF32",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0050"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0050"
         },
         {
-          "id": "raep:Conduite_0051",
+          "id": "raep:Conduit_0051",
           "label": "FF16->FF15",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0051"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0051"
         },
         {
-          "id": "raep:Conduite_0052",
+          "id": "raep:Conduit_0052",
           "label": "FF16->FF15",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0052"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0052"
         },
         {
-          "id": "raep:Conduite_0053",
+          "id": "raep:Conduit_0053",
           "label": "FF17->FF16",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0053"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0053"
         },
         {
-          "id": "raep:Conduite_0054",
+          "id": "raep:Conduit_0054",
           "label": "FF15->FF17",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0054"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0054"
         },
         {
-          "id": "raep:Conduite_0055",
+          "id": "raep:Conduit_0055",
           "label": "FF22->FF17",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0055"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0055"
         },
         {
-          "id": "raep:Conduite_0056",
+          "id": "raep:Conduit_0056",
           "label": "FF21->FF22",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0056"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0056"
         },
         {
-          "id": "raep:Conduite_0057",
+          "id": "raep:Conduit_0057",
           "label": "FF22->FF23",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0057"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0057"
         },
         {
-          "id": "raep:Conduite_0058",
+          "id": "raep:Conduit_0058",
           "label": "FF23->FF24",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0058"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0058"
         },
         {
-          "id": "raep:Conduite_0059",
+          "id": "raep:Conduit_0059",
           "label": "FF23->FF24",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0059"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0059"
         },
         {
-          "id": "raep:Conduite_0060",
+          "id": "raep:Conduit_0060",
           "label": "FF23->FF24",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0060"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0060"
         },
         {
-          "id": "raep:Conduite_0061",
+          "id": "raep:Conduit_0061",
           "label": "EG1->EF27",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0061"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0061"
         },
         {
-          "id": "raep:Conduite_0062",
+          "id": "raep:Conduit_0062",
           "label": "EG2->EF27",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0062"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0062"
         },
         {
-          "id": "raep:Conduite_0063",
+          "id": "raep:Conduit_0063",
           "label": "EG1->EG2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0063"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0063"
         },
         {
-          "id": "raep:Conduite_0064",
+          "id": "raep:Conduit_0064",
           "label": "EG11->EG1",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0064"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0064"
         },
         {
-          "id": "raep:Conduite_0065",
+          "id": "raep:Conduit_0065",
           "label": "EG11->EG2",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0065"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0065"
         },
         {
-          "id": "raep:Conduite_0066",
+          "id": "raep:Conduit_0066",
           "label": "EG15->EG10",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0066"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0066"
         },
         {
-          "id": "raep:Conduite_0067",
+          "id": "raep:Conduit_0067",
           "label": "EG7->EG41",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0067"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0067"
         },
         {
-          "id": "raep:Conduite_0068",
+          "id": "raep:Conduit_0068",
           "label": "EG41->EG6",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0068"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0068"
         },
         {
-          "id": "raep:Conduite_0069",
+          "id": "raep:Conduit_0069",
           "label": "EG6->EG8",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0069"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0069"
         },
         {
-          "id": "raep:Conduite_0070",
+          "id": "raep:Conduit_0070",
           "label": "EG8->EG5",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0070"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0070"
         },
         {
-          "id": "raep:Conduite_0071",
+          "id": "raep:Conduit_0071",
           "label": "EG4->EG5",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0071"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0071"
         },
         {
-          "id": "raep:Conduite_0072",
+          "id": "raep:Conduit_0072",
           "label": "EG3->EG32",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0072"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0072"
         },
         {
-          "id": "raep:Conduite_0073",
+          "id": "raep:Conduit_0073",
           "label": "EG32->EG4",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0073"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0073"
         },
         {
-          "id": "raep:Conduite_0074",
+          "id": "raep:Conduit_0074",
           "label": "EG32->EG4",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0074"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0074"
         },
         {
-          "id": "raep:Conduite_0075",
+          "id": "raep:Conduit_0075",
           "label": "EG39->EG31",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0075"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0075"
         },
         {
-          "id": "raep:Conduite_0076",
+          "id": "raep:Conduit_0076",
           "label": "EG34->EG33",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0076"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0076"
         },
         {
-          "id": "raep:Conduite_0077",
+          "id": "raep:Conduit_0077",
           "label": "EG10->EG16",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0077"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0077"
         },
         {
-          "id": "raep:Conduite_0078",
+          "id": "raep:Conduit_0078",
           "label": "EG7->EG36",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0078"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0078"
         },
         {
-          "id": "raep:Conduite_0079",
+          "id": "raep:Conduit_0079",
           "label": "EG39->EG37",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0079"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0079"
         },
         {
-          "id": "raep:Conduite_0080",
+          "id": "raep:Conduit_0080",
           "label": "EG36->EG17",
-          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduite_0080"
+          "iri": "http://www.semanticweb.org/hayit/ontologies/2026/5/raep-rhm/Conduit_0080"
         }
       ]
     }

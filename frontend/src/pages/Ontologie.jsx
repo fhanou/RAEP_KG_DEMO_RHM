@@ -18,8 +18,8 @@ WHERE {
   ?infrastructure rdf:type ?type ;
                   geo:hasGeometry/geo:asWKT ?wkt .
   OPTIONAL { ?infrastructure rdfs:label ?name . }
-  OPTIONAL { ?infrastructure raep:referenceBorne ?name . }
-  FILTER (?type IN (raep:Reservoir, raep:StationTraitement, raep:Captage, raep:Conduite, raep:NoeudJonction))
+  OPTIONAL { ?infrastructure raep:utilityReference ?name . }
+  FILTER (?type IN (raep:Reservoir, raep:WaterTreatmentPlant, raep:WaterIntake, raep:Conduit, raep:JunctionNode))
 }`;
 
 const VALID_TABS = new Set(['classes', 'object_properties', 'data_properties', 'individuals', 'sparql', 'graph']);
@@ -81,7 +81,7 @@ function sparqlFeatureStyle(feature) {
   if (type.includes('NOEUDJONCTION') || type.includes('JUNCTION')) {
     return { color: '#DB2777', weight: 2.5, opacity: 0.95, fillColor: '#F472B6', fillOpacity: 0.85 };
   }
-  if (type.includes('COMMUNE') || type.includes('MUNICIPALITY') || type.includes('QUARTIER') || type.includes('NEIGHBORHOOD')) {
+  if (type.includes('COMMUNE') || type.includes('MUNICIPALITY') || type.includes('QUARTIER') || type.includes('DISTRICT') || type.includes('NEIGHBORHOOD')) {
     return { color: '#D97706', weight: 2, dashArray: '4 4', fillColor: '#FDE68A', fillOpacity: 0.25 };
   }
   return { color: '#0EA5E9', weight: 3, opacity: 0.9, fillColor: '#38BDF8', fillOpacity: 0.3 };
@@ -419,34 +419,34 @@ function ConceptualGraph() {
     { id: 'GeoFeature', label: 'geo:Feature', x: 460, y: 20, group: 'external' },
     { id: 'AdministrativeArea', label: 'schema:AdministrativeArea', x: 60, y: 20, group: 'external' },
     { id: 'WaterInfrastructure', label: 's4watr:WaterInfrastructure', x: 820, y: 20, group: 'external' },
-    { id: 'AdministrativeEntity', label: 'EntiteAdministrative', x: 60, y: 120, group: 'admin' },
+    { id: 'AdministrativeEntity', label: 'AdministrativeEntity', x: 60, y: 120, group: 'admin' },
     { id: 'Region', label: 'Region (1)', x: 30, y: 240, group: 'admin' },
-    { id: 'Municipality', label: 'Commune (92)', x: 30, y: 360, group: 'admin' },
-    { id: 'Neighborhood', label: 'Quartier (787)', x: 30, y: 480, group: 'admin' },
-    { id: 'HydraulicInfrastructure', label: 'InfrastructureHydraulique', x: 560, y: 120, group: 'infra' },
-    { id: 'Conduit', label: 'Conduite (702) [s4watr:Pipe]', x: 330, y: 245, group: 'conduit' },
-    { id: 'NetworkNode', label: 'NoeudReseau [s4watr:WaterAsset]', x: 730, y: 245, group: 'infra' },
-    { id: 'WaterIntake', label: 'Captage (8) [s4watr:Intake]', x: 330, y: 390, group: 'node' },
-    { id: 'WaterTreatmentPlant', label: 'StationTraitement (3)', x: 540, y: 390, group: 'node' },
+    { id: 'Municipality', label: 'Municipality (92)', x: 30, y: 360, group: 'admin' },
+    { id: 'Neighborhood', label: 'District (787)', x: 30, y: 480, group: 'admin' },
+    { id: 'HydraulicInfrastructure', label: 'HydraulicInfrastructure', x: 560, y: 120, group: 'infra' },
+    { id: 'Conduit', label: 'Conduit (702) [s4watr:Pipe]', x: 330, y: 245, group: 'conduit' },
+    { id: 'NetworkNode', label: 'NetworkNode [s4watr:WaterAsset]', x: 730, y: 245, group: 'infra' },
+    { id: 'WaterIntake', label: 'WaterIntake (8) [s4watr:Intake]', x: 330, y: 390, group: 'node' },
+    { id: 'WaterTreatmentPlant', label: 'WaterTreatmentPlant (3)', x: 540, y: 390, group: 'node' },
     { id: 'WaterReservoir', label: 'Reservoir (6) [s4watr:Tank]', x: 750, y: 390, group: 'node' },
-    { id: 'DistributionPoint', label: 'PointDistribution (11,226)', x: 960, y: 390, group: 'node' },
-    { id: 'HydraulicNode', label: 'NoeudHydraulique (424)', x: 540, y: 510, group: 'node' },
-    { id: 'JunctionNode', label: 'NoeudJonction (178)', x: 770, y: 510, group: 'node' },
+    { id: 'DistributionPoint', label: 'DistributionPoint (11,226)', x: 960, y: 390, group: 'node' },
+    { id: 'HydraulicNode', label: 'HydraulicNode (424)', x: 540, y: 510, group: 'node' },
+    { id: 'JunctionNode', label: 'JunctionNode (178)', x: 770, y: 510, group: 'node' },
   ]);
   const edges = [
     ['AdministrativeEntity', 'AdministrativeArea', '', true, false],
     ['AdministrativeEntity', 'GeoFeature', '', true, false],
     ['HydraulicInfrastructure', 'WaterInfrastructure', '', true, false],
     ['HydraulicInfrastructure', 'GeoFeature', '', true, false],
-    ['HydraulicInfrastructure', 'AdministrativeEntity', 'seSitueDans (geo:sfWithin)', false, true],
-    ['Municipality', 'Region', 'appartientARegion', false, false],
-    ['Neighborhood', 'Municipality', 'appartientACommune', false, false],
+    ['HydraulicInfrastructure', 'AdministrativeEntity', 'isLocatedIn (geo:sfWithin)', false, true],
+    ['Municipality', 'Region', 'belongsToRegion', false, false],
+    ['Neighborhood', 'Municipality', 'belongsToMunicipality', false, false],
     ['Region', 'AdministrativeEntity', '', true, false],
     ['Municipality', 'AdministrativeEntity', '', true, false],
     ['Neighborhood', 'AdministrativeEntity', '', true, false],
     ['Conduit', 'HydraulicInfrastructure', '', true, false],
     ['NetworkNode', 'HydraulicInfrastructure', '', true, false],
-    ['Conduit', 'NetworkNode', 'noeudAmont / noeudAval', false, false],
+    ['Conduit', 'NetworkNode', 'upstreamNode / downstreamNode', false, false],
     ['WaterIntake', 'NetworkNode', '', true, false],
     ['WaterTreatmentPlant', 'NetworkNode', '', true, false],
     ['WaterReservoir', 'NetworkNode', '', true, false],
@@ -609,7 +609,7 @@ export default function Ontologie({ isVisible = true }) {
       const nextEntities = await entitiesResponse.json();
       setSummary(nextSummary);
       setEntities(nextEntities);
-      setSelectedClass((current) => current || nextEntities.classes?.find((item) => item.id === 'raep:Conduite' || item.id === 'raep:Commune') || nextEntities.classes?.[0]);
+      setSelectedClass((current) => current || nextEntities.classes?.find((item) => item.id === 'raep:Conduit' || item.id === 'raep:Municipality') || nextEntities.classes?.[0]);
       setSelectedObjectProperty((current) => current || nextEntities.object_properties?.[0]);
       setSelectedDataProperty((current) => current || nextEntities.data_properties?.[0]);
     } catch (error) {
